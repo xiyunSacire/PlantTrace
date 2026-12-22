@@ -1,0 +1,94 @@
+{
+  "task_id": "ai4i_001_weekly_health_diagnosis",
+  "asset_id": "AI4I-01",
+  "asset_type": "ai4i",
+  "period": {
+    "start": "2026-12-15",
+    "end": "2026-12-21"
+  },
+  "total_checks": 1740,
+  "total_passed": 1367,
+  "overall_pass_rate": 0.7856,
+  "mode_stats": [
+    {
+      "failure_mode_id": "ai4i.tool_wear_failure",
+      "failure_mode_name": "刀具磨损失效",
+      "checks": 348,
+      "passed": 302,
+      "pass_rate": 0.8678,
+      "failed_count": 46
+    },
+    {
+      "failure_mode_id": "ai4i.heat_dissipation_failure",
+      "failure_mode_name": "散热失效",
+      "checks": 348,
+      "passed": 233,
+      "pass_rate": 0.6695,
+      "failed_count": 115
+    },
+    {
+      "failure_mode_id": "ai4i.power_failure",
+      "failure_mode_name": "功率失效",
+      "checks": 348,
+      "passed": 253,
+      "pass_rate": 0.727,
+      "failed_count": 95
+    },
+    {
+      "failure_mode_id": "ai4i.overstrain_failure",
+      "failure_mode_name": "过载失效",
+      "checks": 348,
+      "passed": 250,
+      "pass_rate": 0.7184,
+      "failed_count": 98
+    },
+    {
+      "failure_mode_id": "ai4i.random_failure",
+      "failure_mode_name": "随机失效",
+      "checks": 348,
+      "passed": 329,
+      "pass_rate": 0.9454,
+      "failed_count": 19
+    }
+  ],
+  "high_risk_modes": [
+    {
+      "failure_mode_id": "ai4i.heat_dissipation_failure",
+      "failure_mode_name": "散热失效",
+      "checks": 348,
+      "passed": 233,
+      "pass_rate": 0.6695,
+      "failed_count": 115,
+      "evidence_dates": [
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-19"
+      ],
+      "reason": "通过率 67.0%，低于 70% 且点检 348 次。"
+    }
+  ],
+  "stable_modes": [
+    {
+      "failure_mode_id": "ai4i.random_failure",
+      "failure_mode_name": "随机失效",
+      "checks": 348,
+      "passed": 329,
+      "pass_rate": 0.9454
+    },
+    {
+      "failure_mode_id": "ai4i.tool_wear_failure",
+      "failure_mode_name": "刀具磨损失效",
+      "checks": 348,
+      "passed": 302,
+      "pass_rate": 0.8678
+    }
+  ],
+  "recommendations": [
+    {
+      "failure_mode_id": "ai4i.heat_dissipation_failure",
+      "action": "先复检散热失效的未通过点检项，再安排专项检修并复核。"
+    }
+  ],
+  "summary": "本周期共完成 1740 次点检，整体通过率 78.56%。高风险故障模式为：散热失效。"
+}

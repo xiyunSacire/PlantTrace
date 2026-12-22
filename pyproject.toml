@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "planttrace"
+version = "0.2.0"
+description = "PlantTrace: resetable, verifiable long-horizon equipment-health reasoning tasks for discrete manufacturing"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "PlantTrace contributors" }]
+keywords = ["agent", "long-horizon-reasoning", "equipment-health", "manufacturing", "dataset"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Science/Research",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+# Core PlantTrace only needs the Python standard library.
+dependencies = []
+
+[project.optional-dependencies]
+# Optional: OpenDCAI DataFlow integration uses pandas (and DataFlow itself is installed separately).
+dataflow = ["pandas>=2.0"]
+
+[project.scripts]
+planttrace = "planttrace.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/xiyunSacire/PlantTrace"
+Repository = "https://github.com/xiyunSacire/PlantTrace"
+
+[tool.setuptools]
+packages = ["planttrace", "integrations", "integrations.dataflow"]
+
+[tool.setuptools.package-data]
+planttrace = ["web/*.html", "web/*.css", "web/*.js"]
+
+[tool.setuptools.exclude-package-data]
+# nothing excluded; generated runs/exports/tests/_tmp are outside packages

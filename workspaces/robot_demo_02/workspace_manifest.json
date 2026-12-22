@@ -1,0 +1,175 @@
+{
+  "manifest_version": "1.0",
+  "workspace_id": "robot_demo_02",
+  "version": "1.0.0",
+  "title": "工业机器人设备健康分析工作空间（工业机器人 02）",
+  "asset_type": "robot",
+  "asset_type_label": "工业机器人",
+  "asset_id": "ROBOT-02",
+  "asset_name": "工业机器人 02",
+  "snapshot": "workspaces/robot_demo_02/snapshot",
+  "provenance": "workspaces/robot_demo_02/provenance.json",
+  "license": "CC0-1.0",
+  "source": {
+    "type": "synthetic",
+    "license": "CC0-1.0",
+    "provenance": "workspaces/robot_demo_02/provenance.json"
+  },
+  "paths": {
+    "failure_mode_graph": "failure_mode_graph.json",
+    "check_items": "check_items.csv",
+    "logs_dir": "logs",
+    "maintenance_history": "maintenance_history.csv",
+    "asset_profile": "asset_profile.json",
+    "inspection_standard": "inspection_standard/robot_inspection_standard.md",
+    "reports_dir": "reports",
+    "calendar": "calendar/maintenance_calendar.md",
+    "incoming_logs": "incoming/raw_logs_2026-12-22.jsonl"
+  },
+  "tasks": {
+    "weekly_health_diagnosis": {
+      "enabled": true,
+      "task_id": "robot_demo_02_001_weekly_health_diagnosis",
+      "difficulty": "easy",
+      "period": {
+        "start": "2026-12-15",
+        "end": "2026-12-21"
+      },
+      "min_checks_for_risk": 8,
+      "risk_threshold": 0.7,
+      "stable_threshold": 0.8
+    },
+    "coverage_gap": {
+      "enabled": true,
+      "task_id": "robot_demo_02_002_coverage_gap",
+      "difficulty": "easy",
+      "as_of": "2026-12-21",
+      "maintenance_window_days": 14
+    },
+    "daily_health_update": {
+      "enabled": true,
+      "task_id": "robot_demo_02_003_daily_health_update",
+      "difficulty": "medium",
+      "start_date": "2026-12-15",
+      "end_date": "2026-12-21",
+      "health_update_rate": 0.25
+    },
+    "maintenance_plan": {
+      "enabled": true,
+      "task_id": "robot_demo_02_004_maintenance_plan",
+      "difficulty": "medium",
+      "as_of": "2026-12-21",
+      "days": 7,
+      "maintenance_minutes_per_day": 30,
+      "min_coverage": 2,
+      "period": {
+        "start": "2026-12-15",
+        "end": "2026-12-21"
+      },
+      "min_checks_for_risk": 8,
+      "risk_threshold": 0.7,
+      "stable_threshold": 0.8
+    },
+    "source_log_qc": {
+      "enabled": true,
+      "task_id": "robot_demo_02_005_source_log_qc",
+      "difficulty": "medium",
+      "as_of": "2026-12-22",
+      "input_file": "incoming/raw_logs_2026-12-22.jsonl",
+      "expected_date": "2026-12-22"
+    },
+    "report_version": {
+      "enabled": true,
+      "task_id": "robot_demo_02_006_report_version",
+      "difficulty": "easy",
+      "as_of": "2026-12-21",
+      "required_claim_keywords": [
+        "关节电流",
+        "气路压力",
+        "减速机温度"
+      ]
+    },
+    "audit_countdown": {
+      "enabled": true,
+      "task_id": "robot_demo_02_007_audit_countdown",
+      "difficulty": "easy",
+      "as_of": "2026-12-21"
+    },
+    "manager_summary": {
+      "enabled": true,
+      "task_id": "robot_demo_02_008_manager_summary",
+      "difficulty": "medium",
+      "as_of": "2026-12-21",
+      "period": {
+        "start": "2026-12-15",
+        "end": "2026-12-21"
+      },
+      "maintenance_window_days": 14,
+      "min_checks_for_risk": 8,
+      "risk_threshold": 0.7,
+      "stable_threshold": 0.8
+    },
+    "maintenance_time_audit": {
+      "enabled": true,
+      "task_id": "robot_demo_02_009_maintenance_time_audit",
+      "difficulty": "medium",
+      "period": {
+        "start": "2026-12-15",
+        "end": "2026-12-21"
+      },
+      "slow_avg_duration_sec": 90,
+      "min_checks_for_risk": 8,
+      "risk_threshold": 0.7,
+      "stable_threshold": 0.8
+    },
+    "report_fact_check": {
+      "enabled": true,
+      "task_id": "robot_demo_02_010_report_fact_check",
+      "difficulty": "hard",
+      "as_of": "2026-12-21",
+      "period": {
+        "start": "2026-12-15",
+        "end": "2026-12-21"
+      },
+      "maintenance_window_days": 14,
+      "required_claim_keywords": [
+        "关节电流",
+        "气路压力",
+        "减速机温度"
+      ],
+      "min_checks_for_risk": 8,
+      "risk_threshold": 0.7,
+      "stable_threshold": 0.8
+    },
+    "quality_goal_gap": {
+      "enabled": true,
+      "task_id": "robot_demo_02_011_quality_goal_gap",
+      "difficulty": "medium",
+      "as_of": "2026-12-21",
+      "period": {
+        "start": "2026-12-15",
+        "end": "2026-12-21"
+      },
+      "target_mode_pass_rate": 0.8,
+      "target_overall_pass_rate": 0.85,
+      "focus_mode_count": 3,
+      "min_checks_for_risk": 8,
+      "risk_threshold": 0.7,
+      "stable_threshold": 0.8
+    },
+    "remediation_path": {
+      "enabled": true,
+      "task_id": "robot_demo_02_012_remediation_path",
+      "difficulty": "hard",
+      "as_of": "2026-12-21",
+      "period": {
+        "start": "2026-12-15",
+        "end": "2026-12-21"
+      },
+      "health_threshold": 0.75,
+      "min_checks_for_risk": 8,
+      "risk_threshold": 0.7,
+      "stable_threshold": 0.8
+    }
+  }
+}

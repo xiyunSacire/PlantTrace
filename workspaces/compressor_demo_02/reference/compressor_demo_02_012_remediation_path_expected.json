@@ -1,0 +1,98 @@
+{
+  "task_id": "compressor_demo_02_012_remediation_path",
+  "asset_id": "COMPRESSOR-02",
+  "asset_type": "compressor",
+  "as_of": "2026-12-21",
+  "period": {
+    "start": "2026-12-15",
+    "end": "2026-12-21"
+  },
+  "health_threshold": 0.75,
+  "min_checks_for_risk": 8,
+  "risk_threshold": 0.7,
+  "stable_threshold": 0.8,
+  "high_risk_mode_ids": [
+    "compressor.exhaust_temperature",
+    "compressor.motor_current",
+    "compressor.vibration",
+    "compressor.filter_pressure_diff"
+  ],
+  "prerequisite_gap_ids": [
+    "compressor.exhaust_temperature",
+    "compressor.oil_pressure"
+  ],
+  "target_failure_mode_ids": [
+    "compressor.exhaust_temperature",
+    "compressor.filter_pressure_diff",
+    "compressor.motor_current",
+    "compressor.oil_pressure",
+    "compressor.vibration"
+  ],
+  "remediation_sequence": [
+    {
+      "order": 1,
+      "failure_mode_id": "compressor.exhaust_temperature",
+      "failure_mode_name": "排气温度",
+      "reason": "high_risk+prerequisite_gap",
+      "health_index": 0.4,
+      "pass_rate": 0.4167,
+      "criticality": 0.16,
+      "prerequisites": [],
+      "blocked_by": []
+    },
+    {
+      "order": 2,
+      "failure_mode_id": "compressor.motor_current",
+      "failure_mode_name": "电机电流",
+      "reason": "high_risk",
+      "health_index": 0.62,
+      "pass_rate": 0.5,
+      "criticality": 0.14,
+      "prerequisites": [
+        "compressor.exhaust_temperature"
+      ],
+      "blocked_by": [
+        "compressor.exhaust_temperature"
+      ]
+    },
+    {
+      "order": 3,
+      "failure_mode_id": "compressor.oil_pressure",
+      "failure_mode_name": "油压",
+      "reason": "prerequisite_gap",
+      "health_index": 0.7,
+      "pass_rate": 0.75,
+      "criticality": 0.1,
+      "prerequisites": [],
+      "blocked_by": []
+    },
+    {
+      "order": 4,
+      "failure_mode_id": "compressor.filter_pressure_diff",
+      "failure_mode_name": "滤芯压差",
+      "reason": "high_risk",
+      "health_index": 0.8,
+      "pass_rate": 0.6667,
+      "criticality": 0.12,
+      "prerequisites": [
+        "compressor.oil_pressure"
+      ],
+      "blocked_by": [
+        "compressor.oil_pressure"
+      ]
+    },
+    {
+      "order": 5,
+      "failure_mode_id": "compressor.vibration",
+      "failure_mode_name": "振动",
+      "reason": "high_risk",
+      "health_index": 0.74,
+      "pass_rate": 0.5833,
+      "criticality": 0.1,
+      "prerequisites": [],
+      "blocked_by": []
+    }
+  ],
+  "total_targets": 5,
+  "summary": "共需关注 5 个故障模式（高风险 4 个，前置基础缺口 2 个）。建议处置顺序：排气温度 → 电机电流 → 油压 → 滤芯压差 → 振动。"
+}

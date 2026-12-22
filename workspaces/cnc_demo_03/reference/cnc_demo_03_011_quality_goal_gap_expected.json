@@ -1,0 +1,129 @@
+{
+  "task_id": "cnc_demo_03_011_quality_goal_gap",
+  "asset_id": "CNC-03",
+  "asset_type": "cnc",
+  "as_of": "2026-12-21",
+  "period": {
+    "start": "2026-12-15",
+    "end": "2026-12-21"
+  },
+  "target_mode_pass_rate": 0.8,
+  "target_overall_pass_rate": 0.85,
+  "focus_mode_count": 3,
+  "weighted_pass_rate": 0.6433,
+  "overall_gap": 0.2067,
+  "total_weighted_gap": 0.16,
+  "projected_weighted_pass_rate_if_targets_met": 0.8033,
+  "mode_gaps": [
+    {
+      "failure_mode_id": "cnc.spindle_vibration",
+      "failure_mode_name": "主轴振动",
+      "criticality": 0.16,
+      "checks": 12,
+      "passed": 5,
+      "pass_rate": 0.4167,
+      "health_index": 0.36,
+      "gap": 0.3833,
+      "weighted_gap": 0.0613,
+      "extra_passes_needed": 5,
+      "priority_rank": 1
+    },
+    {
+      "failure_mode_id": "cnc.tool_wear",
+      "failure_mode_name": "刀具磨损",
+      "criticality": 0.14,
+      "checks": 12,
+      "passed": 6,
+      "pass_rate": 0.5,
+      "health_index": 0.58,
+      "gap": 0.3,
+      "weighted_gap": 0.042,
+      "extra_passes_needed": 4,
+      "priority_rank": 2
+    },
+    {
+      "failure_mode_id": "cnc.guideway_lubrication",
+      "failure_mode_name": "导轨润滑",
+      "criticality": 0.1,
+      "checks": 12,
+      "passed": 7,
+      "pass_rate": 0.5833,
+      "health_index": 0.7,
+      "gap": 0.2167,
+      "weighted_gap": 0.0217,
+      "extra_passes_needed": 3,
+      "priority_rank": 3
+    },
+    {
+      "failure_mode_id": "cnc.servo_alarm",
+      "failure_mode_name": "伺服报警",
+      "criticality": 0.12,
+      "checks": 12,
+      "passed": 8,
+      "pass_rate": 0.6667,
+      "health_index": 0.76,
+      "gap": 0.1333,
+      "weighted_gap": 0.016,
+      "extra_passes_needed": 2,
+      "priority_rank": 4
+    },
+    {
+      "failure_mode_id": "cnc.positioning_accuracy",
+      "failure_mode_name": "定位精度",
+      "criticality": 0.14,
+      "checks": 12,
+      "passed": 9,
+      "pass_rate": 0.75,
+      "health_index": 0.56,
+      "gap": 0.05,
+      "weighted_gap": 0.007,
+      "extra_passes_needed": 1,
+      "priority_rank": 5
+    },
+    {
+      "failure_mode_id": "cnc.program_transfer",
+      "failure_mode_name": "程序传输",
+      "criticality": 0.14,
+      "checks": 12,
+      "passed": 9,
+      "pass_rate": 0.75,
+      "health_index": 0.72,
+      "gap": 0.05,
+      "weighted_gap": 0.007,
+      "extra_passes_needed": 1,
+      "priority_rank": 6
+    },
+    {
+      "failure_mode_id": "cnc.coolant_pressure",
+      "failure_mode_name": "冷却液压力",
+      "criticality": 0.1,
+      "checks": 12,
+      "passed": 9,
+      "pass_rate": 0.75,
+      "health_index": 0.66,
+      "gap": 0.05,
+      "weighted_gap": 0.005,
+      "extra_passes_needed": 1,
+      "priority_rank": 7
+    },
+    {
+      "failure_mode_id": "cnc.door_interlock",
+      "failure_mode_name": "防护门联锁",
+      "criticality": 0.1,
+      "checks": 12,
+      "passed": 10,
+      "pass_rate": 0.8333,
+      "health_index": 0.8,
+      "gap": 0.0,
+      "weighted_gap": 0.0,
+      "extra_passes_needed": 0,
+      "priority_rank": 8
+    }
+  ],
+  "focus_modes": [
+    "cnc.spindle_vibration",
+    "cnc.tool_wear",
+    "cnc.guideway_lubrication"
+  ],
+  "summary": "按点检标准权重计算的当前加权通过率为 64.33%，距目标 85% 还差 20.67 个百分点；优先补强：主轴振动、刀具磨损、导轨润滑。"
+}

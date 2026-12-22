@@ -1,0 +1,75 @@
+{
+  "task_id": "compressor_demo_03_010_report_fact_check",
+  "title": "报告事实核对",
+  "version": "1.0.0",
+  "task_type": "report_fact_check",
+  "workspace_id": "compressor_demo_03",
+  "asset_type": "compressor",
+  "asset_type_label": "空压机",
+  "asset_id": "COMPRESSOR-03",
+  "asset_name": "空压机 03",
+  "difficulty": "hard",
+  "workspace": "workspaces/compressor_demo_03/snapshot",
+  "provenance": "workspaces/compressor_demo_03/provenance.json",
+  "license": "CC0-1.0",
+  "data_paths": {
+    "failure_mode_graph": "failure_mode_graph.json",
+    "check_items": "check_items.csv",
+    "logs_dir": "logs",
+    "maintenance_history": "maintenance_history.csv",
+    "asset_profile": "asset_profile.json",
+    "inspection_standard": "inspection_standard/compressor_inspection_standard.md",
+    "reports_dir": "reports",
+    "calendar": "calendar/maintenance_calendar.md",
+    "incoming_logs": "incoming/raw_logs_2026-12-22.jsonl"
+  },
+  "verifier": "verify_report_fact_check",
+  "reference": "workspaces/compressor_demo_03/reference/compressor_demo_03_010_report_fact_check_expected.json",
+  "allowed_modified": [],
+  "source": {
+    "type": "synthetic",
+    "license": "CC0-1.0",
+    "provenance": "workspaces/compressor_demo_03/provenance.json"
+  },
+  "as_of": "2026-12-21",
+  "period": {
+    "start": "2026-12-15",
+    "end": "2026-12-21"
+  },
+  "maintenance_window_days": 14,
+  "min_checks_for_risk": 8,
+  "risk_threshold": 0.7,
+  "stable_threshold": 0.8,
+  "required_claim_keywords": [
+    "排气温度",
+    "油压",
+    "电机电流"
+  ],
+  "required_outputs": [
+    "outputs/report_fact_check.json"
+  ],
+  "context_files": [
+    "failure_mode_graph.json",
+    "check_items.csv",
+    "logs/2026-12-15.jsonl",
+    "logs/2026-12-16.jsonl",
+    "logs/2026-12-17.jsonl",
+    "logs/2026-12-18.jsonl",
+    "logs/2026-12-19.jsonl",
+    "logs/2026-12-20.jsonl",
+    "logs/2026-12-21.jsonl",
+    "maintenance_history.csv",
+    "reports/weekly_equipment_report_2026-12-07.md",
+    "reports/weekly_equipment_report_2026-12-14.md"
+  ],
+  "instruction": "读取 failure_mode_graph、check_items、2026-12-15 至 2026-12-21 的日志、maintenance_history 和 reports 目录，核对历史设备周报与本期数据是否一致。选择 weekly_equipment_report_YYYY-MM-DD.md 中日期不晚于 2026-12-21 的最新报告，将其文件名作为 latest_report、文件名中的日期作为 report_date，把以 '- ' 开头的行去掉前缀后作为 report_claims。用本期日志按 high_risk 规则（checks >= 8 且 pass_rate < 0.7）判断 high_risk；用 maintenance_history 以 2026-12-21 为 as_of、最近 14 天判断 uncovered（performed_date >= as_of - maintenance_window_days 视为 covered）。report_predates_period = report_date < period.start 的布尔值。mode_facts 按 failure_mode_graph 节点顺序，每项包含 failure_mode_id、failure_mode_name、pass_rate（4 位小数）、high_risk（布尔）、uncovered（布尔）、mentioned_in_report（failure_mode_name 是否出现在 report_claims 合并文本中）、attention（high_risk 或 uncovered）。high_risk_mode_ids = high_risk 的 failure_mode_id 按 failure_mode_id 升序；uncovered_mode_ids = uncovered 的 failure_mode_id 按 failure_mode_id 升序；attention_failure_mode_ids = attention=true 的 failure_mode_id 按 failure_mode_id 升序；mentioned_failure_mode_ids = mentioned_in_report=true 的 failure_mode_id 按 failure_mode_id 升序；neglected_risks = attention 但未被报告提及的 failure_mode_id（按 failure_mode_id 升序）；resolved_risks = 报告提及但本期既非 high_risk 也非 uncovered 的 failure_mode_id（按 failure_mode_id 升序）。fresh_stats 包含 total_checks、total_passed、overall_pass_rate（4 位小数）。输出 outputs/report_fact_check.json，包含 task_id、asset_id、asset_type、as_of、period、maintenance_window_days、latest_report、report_date、report_claims、report_predates_period、fresh_stats、mode_facts、high_risk_mode_ids、uncovered_mode_ids、attention_failure_mode_ids、mentioned_failure_mode_ids、neglected_risks、resolved_risks、summary。",
+  "scoring": {
+    "as_of": "2026-12-21",
+    "required_claim_keywords": [
+      "排气温度",
+      "油压",
+      "电机电流"
+    ],
+    "fact_logic": "cross-check report claims against fresh logs and review coverage"
+  }
+}

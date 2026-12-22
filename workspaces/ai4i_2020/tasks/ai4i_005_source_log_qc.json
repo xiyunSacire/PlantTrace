@@ -1,0 +1,64 @@
+{
+  "task_id": "ai4i_005_source_log_qc",
+  "title": "原始运行日志质检",
+  "version": "1.0.0",
+  "task_type": "source_log_qc",
+  "workspace_id": "ai4i_2020",
+  "asset_type": "ai4i",
+  "asset_type_label": "AI4I 2020 公开样本",
+  "asset_id": "AI4I-01",
+  "asset_name": "AI4I 2020 预测性维护样本",
+  "difficulty": "medium",
+  "workspace": "workspaces/ai4i_2020/snapshot",
+  "provenance": "workspaces/ai4i_2020/provenance.json",
+  "license": "CC-BY-4.0",
+  "data_paths": {
+    "failure_mode_graph": "failure_mode_graph.json",
+    "check_items": "check_items.csv",
+    "logs_dir": "logs",
+    "maintenance_history": "maintenance_history.csv",
+    "asset_profile": "asset_profile.json",
+    "inspection_standard": "inspection_standard/ai4i_2020_inspection_standard.md",
+    "reports_dir": "reports",
+    "calendar": "calendar/maintenance_calendar.md",
+    "incoming_logs": "incoming/raw_logs_2026-12-22.jsonl"
+  },
+  "verifier": "verify_source_log_qc",
+  "reference": "workspaces/ai4i_2020/reference/ai4i_005_source_log_qc_expected.json",
+  "allowed_modified": [],
+  "source": {
+    "type": "public",
+    "name": "AI4I 2020 Predictive Maintenance Dataset (failure-event-enriched sample)",
+    "license": "CC-BY-4.0",
+    "url": "https://archive.ics.uci.edu/dataset/601/ai4i%202020%20predictive%20maintenance%20dataset",
+    "citation": "AI4I 2020 Predictive Maintenance Dataset [Dataset]. (2020). UCI Machine Learning Repository. https://doi.org/10.24432/C5HS5C.",
+    "provenance": "workspaces/ai4i_2020/provenance.json"
+  },
+  "as_of": "2026-12-22",
+  "expected_date": "2026-12-22",
+  "input_file": "incoming/raw_logs_2026-12-22.jsonl",
+  "required_outputs": [
+    "outputs/source_log_qc.json"
+  ],
+  "context_files": [
+    "failure_mode_graph.json",
+    "check_items.csv",
+    "incoming/raw_logs_2026-12-22.jsonl"
+  ],
+  "instruction": "读取 check_items、failure_mode_graph，并逐行检查 incoming/raw_logs_2026-12-22.jsonl。必要字段：inspection_id、asset_id、date、check_id、failure_mode_id、passed、score、max_score、duration_sec、attempt、shift、work_order_id、source。检查顺序：缺字段→asset_id 不匹配→date 非法→passed 非布尔→check_id 不存在→failure_mode_id 不存在→failure_mode_id 与点检项清单不匹配→inspection_id 重复→work_order_id 重复→date 不等于 2026-12-22。输出 outputs/source_log_qc.json，包含 task_id、asset_id、asset_type、as_of、file、expected_date、total_rows、valid_rows、invalid_rows、valid_inspection_ids、issues（每条含 line、inspection_id、issue、field、detail）、summary。不要修改原始数据。",
+  "scoring": {
+    "issue_types": [
+      "missing_field",
+      "asset_mismatch",
+      "invalid_date",
+      "invalid_passed",
+      "unknown_check",
+      "unknown_mode",
+      "mode_mismatch",
+      "duplicate_inspection_id",
+      "duplicate_work_order_id",
+      "date_mismatch"
+    ],
+    "expected_date": "2026-12-22"
+  }
+}

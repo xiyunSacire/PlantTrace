@@ -1,0 +1,48 @@
+{
+  "version": "1.0.0",
+  "asset_type": "ai4i",
+  "description": "Independent AI4I 2020 public predictive-maintenance failure-event sample. The five mode columns are used as check outcomes; the source dataset and this workspace are synthetic.",
+  "nodes": [
+    {
+      "failure_mode_id": "ai4i.tool_wear_failure",
+      "name": "刀具磨损失效",
+      "subsystem": "刀具/主轴",
+      "criticality": 0.123324,
+      "prerequisites": [],
+      "check_type": "wear"
+    },
+    {
+      "failure_mode_id": "ai4i.heat_dissipation_failure",
+      "name": "散热失效",
+      "subsystem": "冷却/散热",
+      "criticality": 0.308311,
+      "prerequisites": [],
+      "check_type": "thermal"
+    },
+    {
+      "failure_mode_id": "ai4i.power_failure",
+      "name": "功率失效",
+      "subsystem": "电源/驱动",
+      "criticality": 0.254692,
+      "prerequisites": [],
+      "check_type": "power"
+    },
+    {
+      "failure_mode_id": "ai4i.overstrain_failure",
+      "name": "过载失效",
+      "subsystem": "传动/负载",
+      "criticality": 0.262735,
+      "prerequisites": [],
+      "check_type": "torque"
+    },
+    {
+      "failure_mode_id": "ai4i.random_failure",
+      "name": "随机失效",
+      "subsystem": "随机因素",
+      "criticality": 0.050938,
+      "prerequisites": [],
+      "check_type": "random"
+    }
+  ],
+  "edges": []
+}

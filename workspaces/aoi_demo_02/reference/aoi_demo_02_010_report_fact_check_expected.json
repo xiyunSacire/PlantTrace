@@ -1,0 +1,127 @@
+{
+  "task_id": "aoi_demo_02_010_report_fact_check",
+  "asset_id": "AOI-02",
+  "asset_type": "aoi",
+  "as_of": "2026-12-21",
+  "period": {
+    "start": "2026-12-15",
+    "end": "2026-12-21"
+  },
+  "maintenance_window_days": 14,
+  "latest_report": "weekly_equipment_report_2026-12-14.md",
+  "report_date": "2026-12-14",
+  "report_claims": [
+    "光源亮度与相机焦距仍是高风险故障模式。",
+    "图像噪声近期点检通过率偏低，需安排复检。",
+    "定位偏移已按计划完成保养，风险有所缓解。"
+  ],
+  "report_predates_period": true,
+  "fresh_stats": {
+    "total_checks": 96,
+    "total_passed": 63,
+    "overall_pass_rate": 0.6562
+  },
+  "mode_facts": [
+    {
+      "failure_mode_id": "aoi.light_brightness",
+      "failure_mode_name": "光源亮度",
+      "pass_rate": 0.4167,
+      "high_risk": true,
+      "uncovered": true,
+      "mentioned_in_report": true,
+      "attention": true
+    },
+    {
+      "failure_mode_id": "aoi.camera_focus",
+      "failure_mode_name": "相机焦距",
+      "pass_rate": 0.75,
+      "high_risk": false,
+      "uncovered": true,
+      "mentioned_in_report": true,
+      "attention": true
+    },
+    {
+      "failure_mode_id": "aoi.image_noise",
+      "failure_mode_name": "图像噪声",
+      "pass_rate": 0.5,
+      "high_risk": true,
+      "uncovered": true,
+      "mentioned_in_report": true,
+      "attention": true
+    },
+    {
+      "failure_mode_id": "aoi.positioning_offset",
+      "failure_mode_name": "定位偏移",
+      "pass_rate": 0.5833,
+      "high_risk": true,
+      "uncovered": false,
+      "mentioned_in_report": true,
+      "attention": true
+    },
+    {
+      "failure_mode_id": "aoi.false_positive_rate",
+      "failure_mode_name": "误报率",
+      "pass_rate": 0.6667,
+      "high_risk": true,
+      "uncovered": false,
+      "mentioned_in_report": false,
+      "attention": true
+    },
+    {
+      "failure_mode_id": "aoi.missed_detection_rate",
+      "failure_mode_name": "漏检率",
+      "pass_rate": 0.75,
+      "high_risk": false,
+      "uncovered": false,
+      "mentioned_in_report": false,
+      "attention": false
+    },
+    {
+      "failure_mode_id": "aoi.communication",
+      "failure_mode_name": "通信",
+      "pass_rate": 0.8333,
+      "high_risk": false,
+      "uncovered": false,
+      "mentioned_in_report": false,
+      "attention": false
+    },
+    {
+      "failure_mode_id": "aoi.lens_contamination",
+      "failure_mode_name": "镜头污染",
+      "pass_rate": 0.75,
+      "high_risk": false,
+      "uncovered": false,
+      "mentioned_in_report": false,
+      "attention": false
+    }
+  ],
+  "high_risk_mode_ids": [
+    "aoi.false_positive_rate",
+    "aoi.image_noise",
+    "aoi.light_brightness",
+    "aoi.positioning_offset"
+  ],
+  "uncovered_mode_ids": [
+    "aoi.camera_focus",
+    "aoi.image_noise",
+    "aoi.light_brightness"
+  ],
+  "attention_failure_mode_ids": [
+    "aoi.camera_focus",
+    "aoi.false_positive_rate",
+    "aoi.image_noise",
+    "aoi.light_brightness",
+    "aoi.positioning_offset"
+  ],
+  "mentioned_failure_mode_ids": [
+    "aoi.camera_focus",
+    "aoi.image_noise",
+    "aoi.light_brightness",
+    "aoi.positioning_offset"
+  ],
+  "neglected_risks": [
+    "aoi.false_positive_rate"
+  ],
+  "resolved_risks": [],
+  "summary": "截至 2026-12-21，最新历史设备周报为 weekly_equipment_report_2026-12-14.md（2026-12-14），其内容早于本期统计时段。本期高风险故障模式：光源亮度、图像噪声、定位偏移、误报率；未保养/复检故障模式：光源亮度、相机焦距、图像噪声；报告未覆盖的风险点：误报率。"
+}

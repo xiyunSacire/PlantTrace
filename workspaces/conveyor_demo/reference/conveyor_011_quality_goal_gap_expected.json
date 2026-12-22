@@ -1,0 +1,129 @@
+{
+  "task_id": "conveyor_011_quality_goal_gap",
+  "asset_id": "CONVEYOR-01",
+  "asset_type": "conveyor",
+  "as_of": "2026-12-21",
+  "period": {
+    "start": "2026-12-15",
+    "end": "2026-12-21"
+  },
+  "target_mode_pass_rate": 0.8,
+  "target_overall_pass_rate": 0.85,
+  "focus_mode_count": 3,
+  "weighted_pass_rate": 0.6433,
+  "overall_gap": 0.2067,
+  "total_weighted_gap": 0.16,
+  "projected_weighted_pass_rate_if_targets_met": 0.8033,
+  "mode_gaps": [
+    {
+      "failure_mode_id": "conveyor.belt_deviation",
+      "failure_mode_name": "皮带跑偏",
+      "criticality": 0.16,
+      "checks": 12,
+      "passed": 5,
+      "pass_rate": 0.4167,
+      "health_index": 0.38,
+      "gap": 0.3833,
+      "weighted_gap": 0.0613,
+      "extra_passes_needed": 5,
+      "priority_rank": 1
+    },
+    {
+      "failure_mode_id": "conveyor.motor_temperature",
+      "failure_mode_name": "电机温度",
+      "criticality": 0.14,
+      "checks": 12,
+      "passed": 6,
+      "pass_rate": 0.5,
+      "health_index": 0.6,
+      "gap": 0.3,
+      "weighted_gap": 0.042,
+      "extra_passes_needed": 4,
+      "priority_rank": 2
+    },
+    {
+      "failure_mode_id": "conveyor.bearing_vibration",
+      "failure_mode_name": "轴承振动",
+      "criticality": 0.1,
+      "checks": 12,
+      "passed": 7,
+      "pass_rate": 0.5833,
+      "health_index": 0.72,
+      "gap": 0.2167,
+      "weighted_gap": 0.0217,
+      "extra_passes_needed": 3,
+      "priority_rank": 3
+    },
+    {
+      "failure_mode_id": "conveyor.material_blockage",
+      "failure_mode_name": "物料堵塞",
+      "criticality": 0.12,
+      "checks": 12,
+      "passed": 8,
+      "pass_rate": 0.6667,
+      "health_index": 0.78,
+      "gap": 0.1333,
+      "weighted_gap": 0.016,
+      "extra_passes_needed": 2,
+      "priority_rank": 4
+    },
+    {
+      "failure_mode_id": "conveyor.tension",
+      "failure_mode_name": "张紧",
+      "criticality": 0.14,
+      "checks": 12,
+      "passed": 9,
+      "pass_rate": 0.75,
+      "health_index": 0.58,
+      "gap": 0.05,
+      "weighted_gap": 0.007,
+      "extra_passes_needed": 1,
+      "priority_rank": 5
+    },
+    {
+      "failure_mode_id": "conveyor.vfd_alarm",
+      "failure_mode_name": "变频器报警",
+      "criticality": 0.14,
+      "checks": 12,
+      "passed": 9,
+      "pass_rate": 0.75,
+      "health_index": 0.74,
+      "gap": 0.05,
+      "weighted_gap": 0.007,
+      "extra_passes_needed": 1,
+      "priority_rank": 6
+    },
+    {
+      "failure_mode_id": "conveyor.photoelectric_detection",
+      "failure_mode_name": "光电检测",
+      "criticality": 0.1,
+      "checks": 12,
+      "passed": 9,
+      "pass_rate": 0.75,
+      "health_index": 0.68,
+      "gap": 0.05,
+      "weighted_gap": 0.005,
+      "extra_passes_needed": 1,
+      "priority_rank": 7
+    },
+    {
+      "failure_mode_id": "conveyor.emergency_stop",
+      "failure_mode_name": "急停",
+      "criticality": 0.1,
+      "checks": 12,
+      "passed": 10,
+      "pass_rate": 0.8333,
+      "health_index": 0.82,
+      "gap": 0.0,
+      "weighted_gap": 0.0,
+      "extra_passes_needed": 0,
+      "priority_rank": 8
+    }
+  ],
+  "focus_modes": [
+    "conveyor.belt_deviation",
+    "conveyor.motor_temperature",
+    "conveyor.bearing_vibration"
+  ],
+  "summary": "按点检标准权重计算的当前加权通过率为 64.33%，距目标 85% 还差 20.67 个百分点；优先补强：皮带跑偏、电机温度、轴承振动。"
+}

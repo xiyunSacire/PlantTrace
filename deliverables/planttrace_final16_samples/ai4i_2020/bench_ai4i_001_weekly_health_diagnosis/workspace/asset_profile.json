@@ -1,0 +1,19 @@
+{
+  "asset_id": "AI4I-01",
+  "asset_name": "AI4I 2020 预测性维护样本",
+  "asset_type": "ai4i",
+  "line_id": "PUBLIC-AI4I",
+  "model": "AI4I-2020",
+  "audit_title": "AI4I 2020 公开样本审核/保养",
+  "last_updated": "2026-12-21",
+  "preferred_maintenance_minutes_per_day": 30,
+  "health_index": {
+    "ai4i.tool_wear_failure": 0.867816,
+    "ai4i.heat_dissipation_failure": 0.66954,
+    "ai4i.power_failure": 0.727011,
+    "ai4i.overstrain_failure": 0.718391,
+    "ai4i.random_failure": 0.945402
+  },
+  "history": [],
+  "notes": "Public AI4I 2020 failure-event-enriched sample with a synthetic task overlay; no real enterprise, employee, or production data."
+}

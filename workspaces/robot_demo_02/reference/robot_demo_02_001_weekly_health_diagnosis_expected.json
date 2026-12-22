@@ -1,0 +1,172 @@
+{
+  "task_id": "robot_demo_02_001_weekly_health_diagnosis",
+  "asset_id": "ROBOT-02",
+  "asset_type": "robot",
+  "period": {
+    "start": "2026-12-15",
+    "end": "2026-12-21"
+  },
+  "total_checks": 96,
+  "total_passed": 63,
+  "overall_pass_rate": 0.6562,
+  "mode_stats": [
+    {
+      "failure_mode_id": "robot.joint_current",
+      "failure_mode_name": "关节电流",
+      "checks": 12,
+      "passed": 5,
+      "pass_rate": 0.4167,
+      "failed_count": 7
+    },
+    {
+      "failure_mode_id": "robot.air_pressure",
+      "failure_mode_name": "气路压力",
+      "checks": 12,
+      "passed": 9,
+      "pass_rate": 0.75,
+      "failed_count": 3
+    },
+    {
+      "failure_mode_id": "robot.gearbox_temperature",
+      "failure_mode_name": "减速机温度",
+      "checks": 12,
+      "passed": 6,
+      "pass_rate": 0.5,
+      "failed_count": 6
+    },
+    {
+      "failure_mode_id": "robot.vision_calibration",
+      "failure_mode_name": "视觉标定",
+      "checks": 12,
+      "passed": 7,
+      "pass_rate": 0.5833,
+      "failed_count": 5
+    },
+    {
+      "failure_mode_id": "robot.gripper_state",
+      "failure_mode_name": "夹具状态",
+      "checks": 12,
+      "passed": 8,
+      "pass_rate": 0.6667,
+      "failed_count": 4
+    },
+    {
+      "failure_mode_id": "robot.end_effector_positioning",
+      "failure_mode_name": "末端定位",
+      "checks": 12,
+      "passed": 9,
+      "pass_rate": 0.75,
+      "failed_count": 3
+    },
+    {
+      "failure_mode_id": "robot.safety_light_curtain",
+      "failure_mode_name": "安全光栅",
+      "checks": 12,
+      "passed": 10,
+      "pass_rate": 0.8333,
+      "failed_count": 2
+    },
+    {
+      "failure_mode_id": "robot.emergency_stop_loop",
+      "failure_mode_name": "急停回路",
+      "checks": 12,
+      "passed": 9,
+      "pass_rate": 0.75,
+      "failed_count": 3
+    }
+  ],
+  "high_risk_modes": [
+    {
+      "failure_mode_id": "robot.joint_current",
+      "failure_mode_name": "关节电流",
+      "checks": 12,
+      "passed": 5,
+      "pass_rate": 0.4167,
+      "failed_count": 7,
+      "evidence_dates": [
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-19",
+        "2026-12-21"
+      ],
+      "reason": "通过率 41.7%，低于 70% 且点检 12 次。"
+    },
+    {
+      "failure_mode_id": "robot.gearbox_temperature",
+      "failure_mode_name": "减速机温度",
+      "checks": 12,
+      "passed": 6,
+      "pass_rate": 0.5,
+      "failed_count": 6,
+      "evidence_dates": [
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-19",
+        "2026-12-21"
+      ],
+      "reason": "通过率 50.0%，低于 70% 且点检 12 次。"
+    },
+    {
+      "failure_mode_id": "robot.vision_calibration",
+      "failure_mode_name": "视觉标定",
+      "checks": 12,
+      "passed": 7,
+      "pass_rate": 0.5833,
+      "failed_count": 5,
+      "evidence_dates": [
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-20"
+      ],
+      "reason": "通过率 58.3%，低于 70% 且点检 12 次。"
+    },
+    {
+      "failure_mode_id": "robot.gripper_state",
+      "failure_mode_name": "夹具状态",
+      "checks": 12,
+      "passed": 8,
+      "pass_rate": 0.6667,
+      "failed_count": 4,
+      "evidence_dates": [
+        "2026-12-16",
+        "2026-12-18",
+        "2026-12-19",
+        "2026-12-21"
+      ],
+      "reason": "通过率 66.7%，低于 70% 且点检 12 次。"
+    }
+  ],
+  "stable_modes": [
+    {
+      "failure_mode_id": "robot.safety_light_curtain",
+      "failure_mode_name": "安全光栅",
+      "checks": 12,
+      "passed": 10,
+      "pass_rate": 0.8333
+    }
+  ],
+  "recommendations": [
+    {
+      "failure_mode_id": "robot.joint_current",
+      "action": "先复检关节电流的未通过点检项，再安排专项检修并复核。"
+    },
+    {
+      "failure_mode_id": "robot.gearbox_temperature",
+      "action": "先复检减速机温度的未通过点检项，再安排专项检修并复核。"
+    },
+    {
+      "failure_mode_id": "robot.vision_calibration",
+      "action": "先复检视觉标定的未通过点检项，再安排专项检修并复核。"
+    },
+    {
+      "failure_mode_id": "robot.gripper_state",
+      "action": "先复检夹具状态的未通过点检项，再安排专项检修并复核。"
+    }
+  ],
+  "summary": "本周期共完成 96 次点检，整体通过率 65.62%。高风险故障模式为：关节电流、减速机温度、视觉标定、夹具状态。"
+}

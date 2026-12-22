@@ -1,0 +1,172 @@
+{
+  "task_id": "conveyor_demo_02_001_weekly_health_diagnosis",
+  "asset_id": "CONVEYOR-02",
+  "asset_type": "conveyor",
+  "period": {
+    "start": "2026-12-15",
+    "end": "2026-12-21"
+  },
+  "total_checks": 96,
+  "total_passed": 63,
+  "overall_pass_rate": 0.6562,
+  "mode_stats": [
+    {
+      "failure_mode_id": "conveyor.belt_deviation",
+      "failure_mode_name": "皮带跑偏",
+      "checks": 12,
+      "passed": 5,
+      "pass_rate": 0.4167,
+      "failed_count": 7
+    },
+    {
+      "failure_mode_id": "conveyor.photoelectric_detection",
+      "failure_mode_name": "光电检测",
+      "checks": 12,
+      "passed": 9,
+      "pass_rate": 0.75,
+      "failed_count": 3
+    },
+    {
+      "failure_mode_id": "conveyor.motor_temperature",
+      "failure_mode_name": "电机温度",
+      "checks": 12,
+      "passed": 6,
+      "pass_rate": 0.5,
+      "failed_count": 6
+    },
+    {
+      "failure_mode_id": "conveyor.bearing_vibration",
+      "failure_mode_name": "轴承振动",
+      "checks": 12,
+      "passed": 7,
+      "pass_rate": 0.5833,
+      "failed_count": 5
+    },
+    {
+      "failure_mode_id": "conveyor.material_blockage",
+      "failure_mode_name": "物料堵塞",
+      "checks": 12,
+      "passed": 8,
+      "pass_rate": 0.6667,
+      "failed_count": 4
+    },
+    {
+      "failure_mode_id": "conveyor.tension",
+      "failure_mode_name": "张紧",
+      "checks": 12,
+      "passed": 9,
+      "pass_rate": 0.75,
+      "failed_count": 3
+    },
+    {
+      "failure_mode_id": "conveyor.emergency_stop",
+      "failure_mode_name": "急停",
+      "checks": 12,
+      "passed": 10,
+      "pass_rate": 0.8333,
+      "failed_count": 2
+    },
+    {
+      "failure_mode_id": "conveyor.vfd_alarm",
+      "failure_mode_name": "变频器报警",
+      "checks": 12,
+      "passed": 9,
+      "pass_rate": 0.75,
+      "failed_count": 3
+    }
+  ],
+  "high_risk_modes": [
+    {
+      "failure_mode_id": "conveyor.belt_deviation",
+      "failure_mode_name": "皮带跑偏",
+      "checks": 12,
+      "passed": 5,
+      "pass_rate": 0.4167,
+      "failed_count": 7,
+      "evidence_dates": [
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-19",
+        "2026-12-21"
+      ],
+      "reason": "通过率 41.7%，低于 70% 且点检 12 次。"
+    },
+    {
+      "failure_mode_id": "conveyor.motor_temperature",
+      "failure_mode_name": "电机温度",
+      "checks": 12,
+      "passed": 6,
+      "pass_rate": 0.5,
+      "failed_count": 6,
+      "evidence_dates": [
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-19",
+        "2026-12-21"
+      ],
+      "reason": "通过率 50.0%，低于 70% 且点检 12 次。"
+    },
+    {
+      "failure_mode_id": "conveyor.bearing_vibration",
+      "failure_mode_name": "轴承振动",
+      "checks": 12,
+      "passed": 7,
+      "pass_rate": 0.5833,
+      "failed_count": 5,
+      "evidence_dates": [
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-20"
+      ],
+      "reason": "通过率 58.3%，低于 70% 且点检 12 次。"
+    },
+    {
+      "failure_mode_id": "conveyor.material_blockage",
+      "failure_mode_name": "物料堵塞",
+      "checks": 12,
+      "passed": 8,
+      "pass_rate": 0.6667,
+      "failed_count": 4,
+      "evidence_dates": [
+        "2026-12-16",
+        "2026-12-18",
+        "2026-12-19",
+        "2026-12-21"
+      ],
+      "reason": "通过率 66.7%，低于 70% 且点检 12 次。"
+    }
+  ],
+  "stable_modes": [
+    {
+      "failure_mode_id": "conveyor.emergency_stop",
+      "failure_mode_name": "急停",
+      "checks": 12,
+      "passed": 10,
+      "pass_rate": 0.8333
+    }
+  ],
+  "recommendations": [
+    {
+      "failure_mode_id": "conveyor.belt_deviation",
+      "action": "先复检皮带跑偏的未通过点检项，再安排专项检修并复核。"
+    },
+    {
+      "failure_mode_id": "conveyor.motor_temperature",
+      "action": "先复检电机温度的未通过点检项，再安排专项检修并复核。"
+    },
+    {
+      "failure_mode_id": "conveyor.bearing_vibration",
+      "action": "先复检轴承振动的未通过点检项，再安排专项检修并复核。"
+    },
+    {
+      "failure_mode_id": "conveyor.material_blockage",
+      "action": "先复检物料堵塞的未通过点检项，再安排专项检修并复核。"
+    }
+  ],
+  "summary": "本周期共完成 96 次点检，整体通过率 65.62%。高风险故障模式为：皮带跑偏、电机温度、轴承振动、物料堵塞。"
+}

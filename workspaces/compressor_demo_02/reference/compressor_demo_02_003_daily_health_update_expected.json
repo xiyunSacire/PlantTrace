@@ -1,0 +1,563 @@
+{
+  "task_id": "compressor_demo_02_003_daily_health_update",
+  "asset_id": "COMPRESSOR-02",
+  "asset_type": "compressor",
+  "start_date": "2026-12-15",
+  "end_date": "2026-12-21",
+  "health_update_rate": 0.25,
+  "days": [
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-21"
+  ],
+  "daily_health": {
+    "2026-12-15": {
+      "compressor.air_tank_pressure": 0.82,
+      "compressor.cooling_water": 0.88,
+      "compressor.exhaust_temperature": 0.3,
+      "compressor.filter_pressure_diff": 0.85,
+      "compressor.leakage": 0.575,
+      "compressor.motor_current": 0.465,
+      "compressor.oil_pressure": 0.775,
+      "compressor.vibration": 0.68
+    },
+    "2026-12-16": {
+      "compressor.air_tank_pressure": 0.74,
+      "compressor.cooling_water": 0.785,
+      "compressor.exhaust_temperature": 0.35,
+      "compressor.filter_pressure_diff": 0.7625,
+      "compressor.leakage": 0.55625,
+      "compressor.motor_current": 0.47375,
+      "compressor.oil_pressure": 0.83125,
+      "compressor.vibration": 0.635
+    },
+    "2026-12-17": {
+      "compressor.air_tank_pressure": 0.805,
+      "compressor.cooling_water": 0.71375,
+      "compressor.exhaust_temperature": 0.3875,
+      "compressor.filter_pressure_diff": 0.821875,
+      "compressor.leakage": 0.667188,
+      "compressor.motor_current": 0.480313,
+      "compressor.oil_pressure": 0.873438,
+      "compressor.vibration": 0.60125
+    },
+    "2026-12-18": {
+      "compressor.air_tank_pressure": 0.72875,
+      "compressor.cooling_water": 0.785312,
+      "compressor.exhaust_temperature": 0.415625,
+      "compressor.filter_pressure_diff": 0.741406,
+      "compressor.leakage": 0.750391,
+      "compressor.motor_current": 0.610235,
+      "compressor.oil_pressure": 0.780079,
+      "compressor.vibration": 0.575937
+    },
+    "2026-12-19": {
+      "compressor.air_tank_pressure": 0.796563,
+      "compressor.cooling_water": 0.838984,
+      "compressor.exhaust_temperature": 0.436719,
+      "compressor.filter_pressure_diff": 0.681055,
+      "compressor.leakage": 0.687793,
+      "compressor.motor_current": 0.582676,
+      "compressor.oil_pressure": 0.710059,
+      "compressor.vibration": 0.681953
+    },
+    "2026-12-20": {
+      "compressor.air_tank_pressure": 0.597422,
+      "compressor.cooling_water": 0.879238,
+      "compressor.exhaust_temperature": 0.577539,
+      "compressor.filter_pressure_diff": 0.760791,
+      "compressor.leakage": 0.765845,
+      "compressor.motor_current": 0.687007,
+      "compressor.oil_pressure": 0.782544,
+      "compressor.vibration": 0.511465
+    },
+    "2026-12-21": {
+      "compressor.air_tank_pressure": 0.698067,
+      "compressor.cooling_water": 0.909428,
+      "compressor.exhaust_temperature": 0.433154,
+      "compressor.filter_pressure_diff": 0.570593,
+      "compressor.leakage": 0.824384,
+      "compressor.motor_current": 0.515255,
+      "compressor.oil_pressure": 0.586908,
+      "compressor.vibration": 0.633599
+    }
+  },
+  "daily_updates": {
+    "2026-12-15": [
+      {
+        "failure_mode_id": "compressor.exhaust_temperature",
+        "checks": 2,
+        "passed": 0,
+        "observed_pass_rate": 0.0,
+        "health_before": 0.4,
+        "health_after": 0.3
+      },
+      {
+        "failure_mode_id": "compressor.oil_pressure",
+        "checks": 2,
+        "passed": 2,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.7,
+        "health_after": 0.775
+      },
+      {
+        "failure_mode_id": "compressor.motor_current",
+        "checks": 2,
+        "passed": 0,
+        "observed_pass_rate": 0.0,
+        "health_before": 0.62,
+        "health_after": 0.465
+      },
+      {
+        "failure_mode_id": "compressor.vibration",
+        "checks": 2,
+        "passed": 1,
+        "observed_pass_rate": 0.5,
+        "health_before": 0.74,
+        "health_after": 0.68
+      },
+      {
+        "failure_mode_id": "compressor.filter_pressure_diff",
+        "checks": 2,
+        "passed": 2,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.8,
+        "health_after": 0.85
+      },
+      {
+        "failure_mode_id": "compressor.leakage",
+        "checks": 2,
+        "passed": 1,
+        "observed_pass_rate": 0.5,
+        "health_before": 0.6,
+        "health_after": 0.575
+      },
+      {
+        "failure_mode_id": "compressor.cooling_water",
+        "checks": 2,
+        "passed": 2,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.84,
+        "health_after": 0.88
+      },
+      {
+        "failure_mode_id": "compressor.air_tank_pressure",
+        "checks": 2,
+        "passed": 2,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.76,
+        "health_after": 0.82
+      }
+    ],
+    "2026-12-16": [
+      {
+        "failure_mode_id": "compressor.exhaust_temperature",
+        "checks": 2,
+        "passed": 1,
+        "observed_pass_rate": 0.5,
+        "health_before": 0.3,
+        "health_after": 0.35
+      },
+      {
+        "failure_mode_id": "compressor.oil_pressure",
+        "checks": 2,
+        "passed": 2,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.775,
+        "health_after": 0.83125
+      },
+      {
+        "failure_mode_id": "compressor.motor_current",
+        "checks": 2,
+        "passed": 1,
+        "observed_pass_rate": 0.5,
+        "health_before": 0.465,
+        "health_after": 0.47375
+      },
+      {
+        "failure_mode_id": "compressor.vibration",
+        "checks": 2,
+        "passed": 1,
+        "observed_pass_rate": 0.5,
+        "health_before": 0.68,
+        "health_after": 0.635
+      },
+      {
+        "failure_mode_id": "compressor.filter_pressure_diff",
+        "checks": 2,
+        "passed": 1,
+        "observed_pass_rate": 0.5,
+        "health_before": 0.85,
+        "health_after": 0.7625
+      },
+      {
+        "failure_mode_id": "compressor.leakage",
+        "checks": 2,
+        "passed": 1,
+        "observed_pass_rate": 0.5,
+        "health_before": 0.575,
+        "health_after": 0.55625
+      },
+      {
+        "failure_mode_id": "compressor.cooling_water",
+        "checks": 2,
+        "passed": 1,
+        "observed_pass_rate": 0.5,
+        "health_before": 0.88,
+        "health_after": 0.785
+      },
+      {
+        "failure_mode_id": "compressor.air_tank_pressure",
+        "checks": 2,
+        "passed": 1,
+        "observed_pass_rate": 0.5,
+        "health_before": 0.82,
+        "health_after": 0.74
+      }
+    ],
+    "2026-12-17": [
+      {
+        "failure_mode_id": "compressor.exhaust_temperature",
+        "checks": 2,
+        "passed": 1,
+        "observed_pass_rate": 0.5,
+        "health_before": 0.35,
+        "health_after": 0.3875
+      },
+      {
+        "failure_mode_id": "compressor.oil_pressure",
+        "checks": 2,
+        "passed": 2,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.83125,
+        "health_after": 0.873438
+      },
+      {
+        "failure_mode_id": "compressor.motor_current",
+        "checks": 2,
+        "passed": 1,
+        "observed_pass_rate": 0.5,
+        "health_before": 0.47375,
+        "health_after": 0.480313
+      },
+      {
+        "failure_mode_id": "compressor.vibration",
+        "checks": 2,
+        "passed": 1,
+        "observed_pass_rate": 0.5,
+        "health_before": 0.635,
+        "health_after": 0.60125
+      },
+      {
+        "failure_mode_id": "compressor.filter_pressure_diff",
+        "checks": 2,
+        "passed": 2,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.7625,
+        "health_after": 0.821875
+      },
+      {
+        "failure_mode_id": "compressor.leakage",
+        "checks": 2,
+        "passed": 2,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.55625,
+        "health_after": 0.667188
+      },
+      {
+        "failure_mode_id": "compressor.cooling_water",
+        "checks": 2,
+        "passed": 1,
+        "observed_pass_rate": 0.5,
+        "health_before": 0.785,
+        "health_after": 0.71375
+      },
+      {
+        "failure_mode_id": "compressor.air_tank_pressure",
+        "checks": 2,
+        "passed": 2,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.74,
+        "health_after": 0.805
+      }
+    ],
+    "2026-12-18": [
+      {
+        "failure_mode_id": "compressor.exhaust_temperature",
+        "checks": 2,
+        "passed": 1,
+        "observed_pass_rate": 0.5,
+        "health_before": 0.3875,
+        "health_after": 0.415625
+      },
+      {
+        "failure_mode_id": "compressor.oil_pressure",
+        "checks": 2,
+        "passed": 1,
+        "observed_pass_rate": 0.5,
+        "health_before": 0.873438,
+        "health_after": 0.780079
+      },
+      {
+        "failure_mode_id": "compressor.motor_current",
+        "checks": 2,
+        "passed": 2,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.480313,
+        "health_after": 0.610235
+      },
+      {
+        "failure_mode_id": "compressor.vibration",
+        "checks": 2,
+        "passed": 1,
+        "observed_pass_rate": 0.5,
+        "health_before": 0.60125,
+        "health_after": 0.575937
+      },
+      {
+        "failure_mode_id": "compressor.filter_pressure_diff",
+        "checks": 2,
+        "passed": 1,
+        "observed_pass_rate": 0.5,
+        "health_before": 0.821875,
+        "health_after": 0.741406
+      },
+      {
+        "failure_mode_id": "compressor.leakage",
+        "checks": 2,
+        "passed": 2,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.667188,
+        "health_after": 0.750391
+      },
+      {
+        "failure_mode_id": "compressor.cooling_water",
+        "checks": 2,
+        "passed": 2,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.71375,
+        "health_after": 0.785312
+      },
+      {
+        "failure_mode_id": "compressor.air_tank_pressure",
+        "checks": 2,
+        "passed": 1,
+        "observed_pass_rate": 0.5,
+        "health_before": 0.805,
+        "health_after": 0.72875
+      }
+    ],
+    "2026-12-19": [
+      {
+        "failure_mode_id": "compressor.exhaust_temperature",
+        "checks": 2,
+        "passed": 1,
+        "observed_pass_rate": 0.5,
+        "health_before": 0.415625,
+        "health_after": 0.436719
+      },
+      {
+        "failure_mode_id": "compressor.oil_pressure",
+        "checks": 2,
+        "passed": 1,
+        "observed_pass_rate": 0.5,
+        "health_before": 0.780079,
+        "health_after": 0.710059
+      },
+      {
+        "failure_mode_id": "compressor.motor_current",
+        "checks": 2,
+        "passed": 1,
+        "observed_pass_rate": 0.5,
+        "health_before": 0.610235,
+        "health_after": 0.582676
+      },
+      {
+        "failure_mode_id": "compressor.vibration",
+        "checks": 2,
+        "passed": 2,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.575937,
+        "health_after": 0.681953
+      },
+      {
+        "failure_mode_id": "compressor.filter_pressure_diff",
+        "checks": 2,
+        "passed": 1,
+        "observed_pass_rate": 0.5,
+        "health_before": 0.741406,
+        "health_after": 0.681055
+      },
+      {
+        "failure_mode_id": "compressor.leakage",
+        "checks": 2,
+        "passed": 1,
+        "observed_pass_rate": 0.5,
+        "health_before": 0.750391,
+        "health_after": 0.687793
+      },
+      {
+        "failure_mode_id": "compressor.cooling_water",
+        "checks": 2,
+        "passed": 2,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.785312,
+        "health_after": 0.838984
+      },
+      {
+        "failure_mode_id": "compressor.air_tank_pressure",
+        "checks": 2,
+        "passed": 2,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.72875,
+        "health_after": 0.796563
+      }
+    ],
+    "2026-12-20": [
+      {
+        "failure_mode_id": "compressor.exhaust_temperature",
+        "checks": 1,
+        "passed": 1,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.436719,
+        "health_after": 0.577539
+      },
+      {
+        "failure_mode_id": "compressor.oil_pressure",
+        "checks": 1,
+        "passed": 1,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.710059,
+        "health_after": 0.782544
+      },
+      {
+        "failure_mode_id": "compressor.motor_current",
+        "checks": 1,
+        "passed": 1,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.582676,
+        "health_after": 0.687007
+      },
+      {
+        "failure_mode_id": "compressor.vibration",
+        "checks": 1,
+        "passed": 0,
+        "observed_pass_rate": 0.0,
+        "health_before": 0.681953,
+        "health_after": 0.511465
+      },
+      {
+        "failure_mode_id": "compressor.filter_pressure_diff",
+        "checks": 1,
+        "passed": 1,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.681055,
+        "health_after": 0.760791
+      },
+      {
+        "failure_mode_id": "compressor.leakage",
+        "checks": 1,
+        "passed": 1,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.687793,
+        "health_after": 0.765845
+      },
+      {
+        "failure_mode_id": "compressor.cooling_water",
+        "checks": 1,
+        "passed": 1,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.838984,
+        "health_after": 0.879238
+      },
+      {
+        "failure_mode_id": "compressor.air_tank_pressure",
+        "checks": 1,
+        "passed": 0,
+        "observed_pass_rate": 0.0,
+        "health_before": 0.796563,
+        "health_after": 0.597422
+      }
+    ],
+    "2026-12-21": [
+      {
+        "failure_mode_id": "compressor.exhaust_temperature",
+        "checks": 1,
+        "passed": 0,
+        "observed_pass_rate": 0.0,
+        "health_before": 0.577539,
+        "health_after": 0.433154
+      },
+      {
+        "failure_mode_id": "compressor.oil_pressure",
+        "checks": 1,
+        "passed": 0,
+        "observed_pass_rate": 0.0,
+        "health_before": 0.782544,
+        "health_after": 0.586908
+      },
+      {
+        "failure_mode_id": "compressor.motor_current",
+        "checks": 1,
+        "passed": 0,
+        "observed_pass_rate": 0.0,
+        "health_before": 0.687007,
+        "health_after": 0.515255
+      },
+      {
+        "failure_mode_id": "compressor.vibration",
+        "checks": 1,
+        "passed": 1,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.511465,
+        "health_after": 0.633599
+      },
+      {
+        "failure_mode_id": "compressor.filter_pressure_diff",
+        "checks": 1,
+        "passed": 0,
+        "observed_pass_rate": 0.0,
+        "health_before": 0.760791,
+        "health_after": 0.570593
+      },
+      {
+        "failure_mode_id": "compressor.leakage",
+        "checks": 1,
+        "passed": 1,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.765845,
+        "health_after": 0.824384
+      },
+      {
+        "failure_mode_id": "compressor.cooling_water",
+        "checks": 1,
+        "passed": 1,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.879238,
+        "health_after": 0.909428
+      },
+      {
+        "failure_mode_id": "compressor.air_tank_pressure",
+        "checks": 1,
+        "passed": 1,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.597422,
+        "health_after": 0.698067
+      }
+    ]
+  },
+  "final_health": {
+    "compressor.air_tank_pressure": 0.698067,
+    "compressor.cooling_water": 0.909428,
+    "compressor.exhaust_temperature": 0.433154,
+    "compressor.filter_pressure_diff": 0.570593,
+    "compressor.leakage": 0.824384,
+    "compressor.motor_current": 0.515255,
+    "compressor.oil_pressure": 0.586908,
+    "compressor.vibration": 0.633599
+  }
+}

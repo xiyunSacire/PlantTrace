@@ -1,0 +1,50 @@
+{
+  "task_id": "cnc_001_weekly_health_diagnosis",
+  "workspace_id": "cnc_demo",
+  "session": "demo_20261222_054840",
+  "run_id": "cnc_001_weekly_health_diagnosis",
+  "asset_type": "cnc",
+  "asset_type_label": "CNC 加工中心",
+  "asset_id": "CNC-01",
+  "asset_name": "CNC 加工中心 01",
+  "task_version": "1.0.0",
+  "exported_at": "2026-12-22T05:48:40+00:00",
+  "snapshot_hash": {
+    "asset_profile.json": "f379b49d2b4826e86a5cbfd17903074c40fdf2e6320edc2db6819c2227780f89",
+    "calendar/maintenance_calendar.md": "1f8c287184be4ae5467205321cc925d27ebb334df82d2b4bf1c86f6a6341f70c",
+    "check_items.csv": "03b30bf10b4207740bcf40f6406b30b3803040052d15204e7414844ff2c8f93b",
+    "failure_mode_graph.json": "eda52b6db35690a7f3f36b17b1250860b1b754e1b013b59c3e33bada7cc8a9cf",
+    "incoming/raw_logs_2026-12-22.jsonl": "163fcf5ba3f79516c8bf64b2711527292465ac0fd0f83c8e1f6272632f5a28bb",
+    "inspection_standard/cnc_inspection_standard.md": "a16be61d29f5c0f0315b044b6dc56906e0b50eb5c4ffe552c3980e82a1b07022",
+    "logs/2026-12-15.jsonl": "eb64506ae06e49178beea2a85456df27abccce8943e3a27e7ce83625081427a9",
+    "logs/2026-12-16.jsonl": "46815f392e4bc414cb1f8dac98e562c0f40fe14c02005422349dc31cd836a94d",
+    "logs/2026-12-17.jsonl": "9defd4bd717103ef9bdcb8b7c15f3a3db591e84c9d239f32076fa0d0cdca578b",
+    "logs/2026-12-18.jsonl": "6d0777b8448130afa224c0b95eef2dd379b6cefb45f7c52e4375b571f0b78a7f",
+    "logs/2026-12-19.jsonl": "149147e1113fba04f74071d4761b3d0af5d8393bd9c1c1316a3a1959cc8dbfc4",
+    "logs/2026-12-20.jsonl": "c0a761dfd792f2970f2d4f03bfc9ab1393baae5aff8c8998c14aea99aa0f7e55",
+    "logs/2026-12-21.jsonl": "4df9eff45e7e02cbf403a4d7c1d2293b6bb18f238617c10bcc3ee8857fdf6b09",
+    "maintenance_history.csv": "a0410c132551ef8b1322d783460995e207a310fa523a2e7b8cdfb6c10e38af26",
+    "README.md": "f88d9f3d89ff3a45abc7653a96cb6557f5cb900a9e8ecaad0464540774077fd1",
+    "reports/weekly_equipment_report_2026-12-07.md": "c72868200308c21a80e2ac920760e6ebbe6f5b7f9180f4ade8d5b386ab7bac82",
+    "reports/weekly_equipment_report_2026-12-14.md": "e5e32aa16f76f8a194149a54608abe769de05df9721ba7cb68b94f2b298ff8ad"
+  },
+  "required_outputs": [
+    "outputs/weekly_health_diagnosis.json"
+  ],
+  "verifier": "verify_weekly_health_diagnosis",
+  "reference": "reference/expected.json",
+  "license": "CC0-1.0",
+  "source": {
+    "type": "synthetic",
+    "license": "CC0-1.0",
+    "provenance": "workspaces/cnc_demo/provenance.json"
+  },
+  "provenance": "provenance.json",
+  "task_file": "task.json",
+  "self_contained": true,
+  "paths": {
+    "workspace": "workspace/",
+    "reference": "reference/expected.json",
+    "provenance": "provenance.json"
+  }
+}

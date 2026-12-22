@@ -1,0 +1,98 @@
+{
+  "task_id": "conveyor_demo_02_012_remediation_path",
+  "asset_id": "CONVEYOR-02",
+  "asset_type": "conveyor",
+  "as_of": "2026-12-21",
+  "period": {
+    "start": "2026-12-15",
+    "end": "2026-12-21"
+  },
+  "health_threshold": 0.75,
+  "min_checks_for_risk": 8,
+  "risk_threshold": 0.7,
+  "stable_threshold": 0.8,
+  "high_risk_mode_ids": [
+    "conveyor.belt_deviation",
+    "conveyor.motor_temperature",
+    "conveyor.bearing_vibration",
+    "conveyor.material_blockage"
+  ],
+  "prerequisite_gap_ids": [
+    "conveyor.belt_deviation",
+    "conveyor.photoelectric_detection"
+  ],
+  "target_failure_mode_ids": [
+    "conveyor.bearing_vibration",
+    "conveyor.belt_deviation",
+    "conveyor.material_blockage",
+    "conveyor.motor_temperature",
+    "conveyor.photoelectric_detection"
+  ],
+  "remediation_sequence": [
+    {
+      "order": 1,
+      "failure_mode_id": "conveyor.belt_deviation",
+      "failure_mode_name": "皮带跑偏",
+      "reason": "high_risk+prerequisite_gap",
+      "health_index": 0.4,
+      "pass_rate": 0.4167,
+      "criticality": 0.16,
+      "prerequisites": [],
+      "blocked_by": []
+    },
+    {
+      "order": 2,
+      "failure_mode_id": "conveyor.motor_temperature",
+      "failure_mode_name": "电机温度",
+      "reason": "high_risk",
+      "health_index": 0.62,
+      "pass_rate": 0.5,
+      "criticality": 0.14,
+      "prerequisites": [
+        "conveyor.belt_deviation"
+      ],
+      "blocked_by": [
+        "conveyor.belt_deviation"
+      ]
+    },
+    {
+      "order": 3,
+      "failure_mode_id": "conveyor.photoelectric_detection",
+      "failure_mode_name": "光电检测",
+      "reason": "prerequisite_gap",
+      "health_index": 0.7,
+      "pass_rate": 0.75,
+      "criticality": 0.1,
+      "prerequisites": [],
+      "blocked_by": []
+    },
+    {
+      "order": 4,
+      "failure_mode_id": "conveyor.material_blockage",
+      "failure_mode_name": "物料堵塞",
+      "reason": "high_risk",
+      "health_index": 0.8,
+      "pass_rate": 0.6667,
+      "criticality": 0.12,
+      "prerequisites": [
+        "conveyor.photoelectric_detection"
+      ],
+      "blocked_by": [
+        "conveyor.photoelectric_detection"
+      ]
+    },
+    {
+      "order": 5,
+      "failure_mode_id": "conveyor.bearing_vibration",
+      "failure_mode_name": "轴承振动",
+      "reason": "high_risk",
+      "health_index": 0.74,
+      "pass_rate": 0.5833,
+      "criticality": 0.1,
+      "prerequisites": [],
+      "blocked_by": []
+    }
+  ],
+  "total_targets": 5,
+  "summary": "共需关注 5 个故障模式（高风险 4 个，前置基础缺口 2 个）。建议处置顺序：皮带跑偏 → 电机温度 → 光电检测 → 物料堵塞 → 轴承振动。"
+}

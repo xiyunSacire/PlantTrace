@@ -1,0 +1,16 @@
+maintenance_id,asset_id,failure_mode_id,performed_date,action,work_order_id,duration_min,note
+CM0001,CNC-03,cnc.spindle_vibration,2026-11-19,主轴振动复检,WO-M-0001,30,synthetic maintenance record
+CM0002,CNC-03,cnc.spindle_vibration,2026-11-26,主轴振动复检,WO-M-0002,35,synthetic maintenance record
+CM0003,CNC-03,cnc.spindle_vibration,2026-11-29,主轴振动复检,WO-M-0003,40,synthetic maintenance record
+CM0004,CNC-03,cnc.coolant_pressure,2026-11-22,冷却液压力复检,WO-M-0004,25,synthetic maintenance record
+CM0005,CNC-03,cnc.coolant_pressure,2026-12-05,冷却液压力复检,WO-M-0005,30,synthetic maintenance record
+CM0006,CNC-03,cnc.tool_wear,2026-11-25,刀具磨损更换,WO-M-0006,35,synthetic maintenance record
+CM0007,CNC-03,cnc.tool_wear,2026-12-06,刀具磨损更换,WO-M-0007,40,synthetic maintenance record
+CM0008,CNC-03,cnc.guideway_lubrication,2026-11-26,导轨润滑保养,WO-M-0008,25,synthetic maintenance record
+CM0009,CNC-03,cnc.guideway_lubrication,2026-12-11,导轨润滑保养,WO-M-0009,30,synthetic maintenance record
+CM0010,CNC-03,cnc.servo_alarm,2026-11-30,伺服报警复位,WO-M-0010,35,synthetic maintenance record
+CM0011,CNC-03,cnc.servo_alarm,2026-12-20,伺服报警复位,WO-M-0011,40,synthetic maintenance record
+CM0012,CNC-03,cnc.positioning_accuracy,2026-12-19,定位精度校准,WO-M-0012,25,synthetic maintenance record
+CM0013,CNC-03,cnc.door_interlock,2026-12-21,防护门联锁测试,WO-M-0013,30,synthetic maintenance record
+CM0014,CNC-03,cnc.program_transfer,2026-12-01,程序传输复检,WO-M-0014,35,synthetic maintenance record
+CM0015,CNC-03,cnc.program_transfer,2026-12-16,程序传输复检,WO-M-0015,40,synthetic maintenance record

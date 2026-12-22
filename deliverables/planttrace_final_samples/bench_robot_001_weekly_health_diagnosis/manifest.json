@@ -1,0 +1,50 @@
+{
+  "task_id": "robot_001_weekly_health_diagnosis",
+  "workspace_id": "robot_demo",
+  "session": "demo_robot_demo_20261222_064154",
+  "run_id": "robot_001_weekly_health_diagnosis",
+  "asset_type": "robot",
+  "asset_type_label": "工业机器人",
+  "asset_id": "ROBOT-01",
+  "asset_name": "工业机器人 01",
+  "task_version": "1.0.0",
+  "exported_at": "2026-12-22T06:41:54+00:00",
+  "snapshot_hash": {
+    "asset_profile.json": "1074f22c361ca7fa65d0545d4975b8b1a519c7a0fd2b0f0004892045372607b7",
+    "calendar/maintenance_calendar.md": "98ee3456b50d8fa71f1a09e01cb838aa012753dade17f4c48564f4ceb97d291e",
+    "check_items.csv": "8d816d3c35f3d052c21da9d3b9f5b41dab3630ee0afe93326ee3171d0b46b861",
+    "failure_mode_graph.json": "59d0cad73d7225dc11fdcea9e24489995f8fb2e91242c2bef54229920be7662a",
+    "incoming/raw_logs_2026-12-22.jsonl": "8bca0887a2d2c76c797102101b56d945000e2c445c705a20c3a45160a750b14d",
+    "inspection_standard/robot_inspection_standard.md": "5956116fe8e6d2083eb82fbbac7b2a538f337cd7f35c9070b65307d603f13703",
+    "logs/2026-12-15.jsonl": "7574005ef6aeeba81bfcdb5010afe1224482e3e35b0e903001dc0f472c9da503",
+    "logs/2026-12-16.jsonl": "b7bcba9169d9bb9aa41044304c932d9240a70329ab2024fbe147b4b2f3e15c92",
+    "logs/2026-12-17.jsonl": "0e6dd2b3620f3c7500a2d5855c0da3b8b34a7c6a18342d58b03bbf6c7211f093",
+    "logs/2026-12-18.jsonl": "02b7929e2a872c54076df3b2094868bfba1353f1c6baba01b029fab8b4cb687a",
+    "logs/2026-12-19.jsonl": "030cf519e91e250853f760bf0edee01a3470baf39a78fcd73b5be861e88c8ed4",
+    "logs/2026-12-20.jsonl": "848a2f0cecd33e7f0445b1ca26b41c328d9d33629eeeafbc099de4a5e16cc26d",
+    "logs/2026-12-21.jsonl": "2353f56363128a22960deca8fced1c41b9d93173966a1012c4fa0f420898d42d",
+    "maintenance_history.csv": "27ebb6b3443f3c6510774cb34bf56f33cd3fd9ae6e77bdf6152ba09ebcb8ca1c",
+    "README.md": "d431e045d3cc7fe9792421d486c4dbe1af5f8dd176d7c53900bd446486dd5fe7",
+    "reports/weekly_equipment_report_2026-12-07.md": "87ebdd5d9bef4c6531b822df2eaf1efd1f79ab4ffc05d98936a259604d7f3b7e",
+    "reports/weekly_equipment_report_2026-12-14.md": "8c6d2bfc1e15a21881e59d35f5ec6f0d738db48799643f5bd8bbf711b5adfe66"
+  },
+  "required_outputs": [
+    "outputs/weekly_health_diagnosis.json"
+  ],
+  "verifier": "verify_weekly_health_diagnosis",
+  "reference": "reference/expected.json",
+  "license": "CC0-1.0",
+  "source": {
+    "type": "synthetic",
+    "license": "CC0-1.0",
+    "provenance": "workspaces/robot_demo/provenance.json"
+  },
+  "provenance": "provenance.json",
+  "task_file": "task.json",
+  "self_contained": true,
+  "paths": {
+    "workspace": "workspace/",
+    "reference": "reference/expected.json",
+    "provenance": "provenance.json"
+  }
+}

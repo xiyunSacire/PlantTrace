@@ -1,0 +1,107 @@
+{
+  "version": "1.0.0",
+  "asset_type": "conveyor",
+  "description": "Automated conveyor line failure mode graph",
+  "nodes": [
+    {
+      "failure_mode_id": "conveyor.belt_deviation",
+      "name": "皮带跑偏",
+      "subsystem": "皮带系统",
+      "criticality": 0.16,
+      "prerequisites": [],
+      "check_type": "alignment"
+    },
+    {
+      "failure_mode_id": "conveyor.photoelectric_detection",
+      "name": "光电检测",
+      "subsystem": "检测系统",
+      "criticality": 0.1,
+      "prerequisites": [],
+      "check_type": "sensor"
+    },
+    {
+      "failure_mode_id": "conveyor.motor_temperature",
+      "name": "电机温度",
+      "subsystem": "驱动系统",
+      "criticality": 0.14,
+      "prerequisites": [
+        "conveyor.belt_deviation"
+      ],
+      "check_type": "temperature"
+    },
+    {
+      "failure_mode_id": "conveyor.bearing_vibration",
+      "name": "轴承振动",
+      "subsystem": "传动系统",
+      "criticality": 0.1,
+      "prerequisites": [],
+      "check_type": "vibration"
+    },
+    {
+      "failure_mode_id": "conveyor.material_blockage",
+      "name": "物料堵塞",
+      "subsystem": "物料输送",
+      "criticality": 0.12,
+      "prerequisites": [
+        "conveyor.photoelectric_detection"
+      ],
+      "check_type": "blockage"
+    },
+    {
+      "failure_mode_id": "conveyor.tension",
+      "name": "张紧",
+      "subsystem": "皮带张紧",
+      "criticality": 0.14,
+      "prerequisites": [
+        "conveyor.bearing_vibration",
+        "conveyor.material_blockage"
+      ],
+      "check_type": "tension"
+    },
+    {
+      "failure_mode_id": "conveyor.emergency_stop",
+      "name": "急停",
+      "subsystem": "安全系统",
+      "criticality": 0.1,
+      "prerequisites": [],
+      "check_type": "safety"
+    },
+    {
+      "failure_mode_id": "conveyor.vfd_alarm",
+      "name": "变频器报警",
+      "subsystem": "电气驱动",
+      "criticality": 0.14,
+      "prerequisites": [
+        "conveyor.material_blockage"
+      ],
+      "check_type": "drive_alarm"
+    }
+  ],
+  "edges": [
+    {
+      "from": "conveyor.belt_deviation",
+      "to": "conveyor.motor_temperature",
+      "relation": "prerequisite"
+    },
+    {
+      "from": "conveyor.photoelectric_detection",
+      "to": "conveyor.material_blockage",
+      "relation": "prerequisite"
+    },
+    {
+      "from": "conveyor.bearing_vibration",
+      "to": "conveyor.tension",
+      "relation": "prerequisite"
+    },
+    {
+      "from": "conveyor.material_blockage",
+      "to": "conveyor.tension",
+      "relation": "prerequisite"
+    },
+    {
+      "from": "conveyor.material_blockage",
+      "to": "conveyor.vfd_alarm",
+      "relation": "prerequisite"
+    }
+  ]
+}

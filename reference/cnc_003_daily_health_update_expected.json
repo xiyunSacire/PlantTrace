@@ -1,0 +1,563 @@
+{
+  "task_id": "cnc_003_daily_health_update",
+  "asset_id": "CNC-01",
+  "asset_type": "cnc",
+  "start_date": "2026-12-15",
+  "end_date": "2026-12-21",
+  "health_update_rate": 0.25,
+  "days": [
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-21"
+  ],
+  "daily_health": {
+    "2026-12-15": {
+      "cnc.coolant_pressure": 0.635,
+      "cnc.door_interlock": 0.74,
+      "cnc.guideway_lubrication": 0.79,
+      "cnc.positioning_accuracy": 0.56,
+      "cnc.program_transfer": 0.805,
+      "cnc.servo_alarm": 0.835,
+      "cnc.spindle_vibration": 0.535,
+      "cnc.tool_wear": 0.7
+    },
+    "2026-12-16": {
+      "cnc.coolant_pressure": 0.72625,
+      "cnc.door_interlock": 0.805,
+      "cnc.guideway_lubrication": 0.7175,
+      "cnc.positioning_accuracy": 0.67,
+      "cnc.program_transfer": 0.85375,
+      "cnc.servo_alarm": 0.87625,
+      "cnc.spindle_vibration": 0.40125,
+      "cnc.tool_wear": 0.65
+    },
+    "2026-12-17": {
+      "cnc.coolant_pressure": 0.544687,
+      "cnc.door_interlock": 0.85375,
+      "cnc.guideway_lubrication": 0.788125,
+      "cnc.positioning_accuracy": 0.6275,
+      "cnc.program_transfer": 0.765313,
+      "cnc.servo_alarm": 0.782188,
+      "cnc.spindle_vibration": 0.425937,
+      "cnc.tool_wear": 0.4875
+    },
+    "2026-12-18": {
+      "cnc.coolant_pressure": 0.658515,
+      "cnc.door_interlock": 0.765313,
+      "cnc.guideway_lubrication": 0.591094,
+      "cnc.positioning_accuracy": 0.720625,
+      "cnc.program_transfer": 0.698985,
+      "cnc.servo_alarm": 0.711641,
+      "cnc.spindle_vibration": 0.444453,
+      "cnc.tool_wear": 0.615625
+    },
+    "2026-12-19": {
+      "cnc.coolant_pressure": 0.743886,
+      "cnc.door_interlock": 0.823985,
+      "cnc.guideway_lubrication": 0.693321,
+      "cnc.positioning_accuracy": 0.665469,
+      "cnc.program_transfer": 0.774239,
+      "cnc.servo_alarm": 0.533731,
+      "cnc.spindle_vibration": 0.45834,
+      "cnc.tool_wear": 0.586719
+    },
+    "2026-12-20": {
+      "cnc.coolant_pressure": 0.807915,
+      "cnc.door_interlock": 0.867989,
+      "cnc.guideway_lubrication": 0.519991,
+      "cnc.positioning_accuracy": 0.749102,
+      "cnc.program_transfer": 0.580679,
+      "cnc.servo_alarm": 0.650298,
+      "cnc.spindle_vibration": 0.343755,
+      "cnc.tool_wear": 0.440039
+    },
+    "2026-12-21": {
+      "cnc.coolant_pressure": 0.855936,
+      "cnc.door_interlock": 0.900992,
+      "cnc.guideway_lubrication": 0.389993,
+      "cnc.positioning_accuracy": 0.811827,
+      "cnc.program_transfer": 0.685509,
+      "cnc.servo_alarm": 0.737723,
+      "cnc.spindle_vibration": 0.257816,
+      "cnc.tool_wear": 0.330029
+    }
+  },
+  "daily_updates": {
+    "2026-12-15": [
+      {
+        "failure_mode_id": "cnc.spindle_vibration",
+        "checks": 2,
+        "passed": 2,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.38,
+        "health_after": 0.535
+      },
+      {
+        "failure_mode_id": "cnc.coolant_pressure",
+        "checks": 2,
+        "passed": 1,
+        "observed_pass_rate": 0.5,
+        "health_before": 0.68,
+        "health_after": 0.635
+      },
+      {
+        "failure_mode_id": "cnc.tool_wear",
+        "checks": 2,
+        "passed": 2,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.6,
+        "health_after": 0.7
+      },
+      {
+        "failure_mode_id": "cnc.guideway_lubrication",
+        "checks": 2,
+        "passed": 2,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.72,
+        "health_after": 0.79
+      },
+      {
+        "failure_mode_id": "cnc.servo_alarm",
+        "checks": 2,
+        "passed": 2,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.78,
+        "health_after": 0.835
+      },
+      {
+        "failure_mode_id": "cnc.positioning_accuracy",
+        "checks": 2,
+        "passed": 1,
+        "observed_pass_rate": 0.5,
+        "health_before": 0.58,
+        "health_after": 0.56
+      },
+      {
+        "failure_mode_id": "cnc.door_interlock",
+        "checks": 2,
+        "passed": 1,
+        "observed_pass_rate": 0.5,
+        "health_before": 0.82,
+        "health_after": 0.74
+      },
+      {
+        "failure_mode_id": "cnc.program_transfer",
+        "checks": 2,
+        "passed": 2,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.74,
+        "health_after": 0.805
+      }
+    ],
+    "2026-12-16": [
+      {
+        "failure_mode_id": "cnc.spindle_vibration",
+        "checks": 2,
+        "passed": 0,
+        "observed_pass_rate": 0.0,
+        "health_before": 0.535,
+        "health_after": 0.40125
+      },
+      {
+        "failure_mode_id": "cnc.coolant_pressure",
+        "checks": 2,
+        "passed": 2,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.635,
+        "health_after": 0.72625
+      },
+      {
+        "failure_mode_id": "cnc.tool_wear",
+        "checks": 2,
+        "passed": 1,
+        "observed_pass_rate": 0.5,
+        "health_before": 0.7,
+        "health_after": 0.65
+      },
+      {
+        "failure_mode_id": "cnc.guideway_lubrication",
+        "checks": 2,
+        "passed": 1,
+        "observed_pass_rate": 0.5,
+        "health_before": 0.79,
+        "health_after": 0.7175
+      },
+      {
+        "failure_mode_id": "cnc.servo_alarm",
+        "checks": 2,
+        "passed": 2,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.835,
+        "health_after": 0.87625
+      },
+      {
+        "failure_mode_id": "cnc.positioning_accuracy",
+        "checks": 2,
+        "passed": 2,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.56,
+        "health_after": 0.67
+      },
+      {
+        "failure_mode_id": "cnc.door_interlock",
+        "checks": 2,
+        "passed": 2,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.74,
+        "health_after": 0.805
+      },
+      {
+        "failure_mode_id": "cnc.program_transfer",
+        "checks": 2,
+        "passed": 2,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.805,
+        "health_after": 0.85375
+      }
+    ],
+    "2026-12-17": [
+      {
+        "failure_mode_id": "cnc.spindle_vibration",
+        "checks": 2,
+        "passed": 1,
+        "observed_pass_rate": 0.5,
+        "health_before": 0.40125,
+        "health_after": 0.425937
+      },
+      {
+        "failure_mode_id": "cnc.coolant_pressure",
+        "checks": 2,
+        "passed": 0,
+        "observed_pass_rate": 0.0,
+        "health_before": 0.72625,
+        "health_after": 0.544687
+      },
+      {
+        "failure_mode_id": "cnc.tool_wear",
+        "checks": 2,
+        "passed": 0,
+        "observed_pass_rate": 0.0,
+        "health_before": 0.65,
+        "health_after": 0.4875
+      },
+      {
+        "failure_mode_id": "cnc.guideway_lubrication",
+        "checks": 2,
+        "passed": 2,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.7175,
+        "health_after": 0.788125
+      },
+      {
+        "failure_mode_id": "cnc.servo_alarm",
+        "checks": 2,
+        "passed": 1,
+        "observed_pass_rate": 0.5,
+        "health_before": 0.87625,
+        "health_after": 0.782188
+      },
+      {
+        "failure_mode_id": "cnc.positioning_accuracy",
+        "checks": 2,
+        "passed": 1,
+        "observed_pass_rate": 0.5,
+        "health_before": 0.67,
+        "health_after": 0.6275
+      },
+      {
+        "failure_mode_id": "cnc.door_interlock",
+        "checks": 2,
+        "passed": 2,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.805,
+        "health_after": 0.85375
+      },
+      {
+        "failure_mode_id": "cnc.program_transfer",
+        "checks": 2,
+        "passed": 1,
+        "observed_pass_rate": 0.5,
+        "health_before": 0.85375,
+        "health_after": 0.765313
+      }
+    ],
+    "2026-12-18": [
+      {
+        "failure_mode_id": "cnc.spindle_vibration",
+        "checks": 2,
+        "passed": 1,
+        "observed_pass_rate": 0.5,
+        "health_before": 0.425937,
+        "health_after": 0.444453
+      },
+      {
+        "failure_mode_id": "cnc.coolant_pressure",
+        "checks": 2,
+        "passed": 2,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.544687,
+        "health_after": 0.658515
+      },
+      {
+        "failure_mode_id": "cnc.tool_wear",
+        "checks": 2,
+        "passed": 2,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.4875,
+        "health_after": 0.615625
+      },
+      {
+        "failure_mode_id": "cnc.guideway_lubrication",
+        "checks": 2,
+        "passed": 0,
+        "observed_pass_rate": 0.0,
+        "health_before": 0.788125,
+        "health_after": 0.591094
+      },
+      {
+        "failure_mode_id": "cnc.servo_alarm",
+        "checks": 2,
+        "passed": 1,
+        "observed_pass_rate": 0.5,
+        "health_before": 0.782188,
+        "health_after": 0.711641
+      },
+      {
+        "failure_mode_id": "cnc.positioning_accuracy",
+        "checks": 2,
+        "passed": 2,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.6275,
+        "health_after": 0.720625
+      },
+      {
+        "failure_mode_id": "cnc.door_interlock",
+        "checks": 2,
+        "passed": 1,
+        "observed_pass_rate": 0.5,
+        "health_before": 0.85375,
+        "health_after": 0.765313
+      },
+      {
+        "failure_mode_id": "cnc.program_transfer",
+        "checks": 2,
+        "passed": 1,
+        "observed_pass_rate": 0.5,
+        "health_before": 0.765313,
+        "health_after": 0.698985
+      }
+    ],
+    "2026-12-19": [
+      {
+        "failure_mode_id": "cnc.spindle_vibration",
+        "checks": 2,
+        "passed": 1,
+        "observed_pass_rate": 0.5,
+        "health_before": 0.444453,
+        "health_after": 0.45834
+      },
+      {
+        "failure_mode_id": "cnc.coolant_pressure",
+        "checks": 2,
+        "passed": 2,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.658515,
+        "health_after": 0.743886
+      },
+      {
+        "failure_mode_id": "cnc.tool_wear",
+        "checks": 2,
+        "passed": 1,
+        "observed_pass_rate": 0.5,
+        "health_before": 0.615625,
+        "health_after": 0.586719
+      },
+      {
+        "failure_mode_id": "cnc.guideway_lubrication",
+        "checks": 2,
+        "passed": 2,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.591094,
+        "health_after": 0.693321
+      },
+      {
+        "failure_mode_id": "cnc.servo_alarm",
+        "checks": 2,
+        "passed": 0,
+        "observed_pass_rate": 0.0,
+        "health_before": 0.711641,
+        "health_after": 0.533731
+      },
+      {
+        "failure_mode_id": "cnc.positioning_accuracy",
+        "checks": 2,
+        "passed": 1,
+        "observed_pass_rate": 0.5,
+        "health_before": 0.720625,
+        "health_after": 0.665469
+      },
+      {
+        "failure_mode_id": "cnc.door_interlock",
+        "checks": 2,
+        "passed": 2,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.765313,
+        "health_after": 0.823985
+      },
+      {
+        "failure_mode_id": "cnc.program_transfer",
+        "checks": 2,
+        "passed": 2,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.698985,
+        "health_after": 0.774239
+      }
+    ],
+    "2026-12-20": [
+      {
+        "failure_mode_id": "cnc.spindle_vibration",
+        "checks": 1,
+        "passed": 0,
+        "observed_pass_rate": 0.0,
+        "health_before": 0.45834,
+        "health_after": 0.343755
+      },
+      {
+        "failure_mode_id": "cnc.coolant_pressure",
+        "checks": 1,
+        "passed": 1,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.743886,
+        "health_after": 0.807915
+      },
+      {
+        "failure_mode_id": "cnc.tool_wear",
+        "checks": 1,
+        "passed": 0,
+        "observed_pass_rate": 0.0,
+        "health_before": 0.586719,
+        "health_after": 0.440039
+      },
+      {
+        "failure_mode_id": "cnc.guideway_lubrication",
+        "checks": 1,
+        "passed": 0,
+        "observed_pass_rate": 0.0,
+        "health_before": 0.693321,
+        "health_after": 0.519991
+      },
+      {
+        "failure_mode_id": "cnc.servo_alarm",
+        "checks": 1,
+        "passed": 1,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.533731,
+        "health_after": 0.650298
+      },
+      {
+        "failure_mode_id": "cnc.positioning_accuracy",
+        "checks": 1,
+        "passed": 1,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.665469,
+        "health_after": 0.749102
+      },
+      {
+        "failure_mode_id": "cnc.door_interlock",
+        "checks": 1,
+        "passed": 1,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.823985,
+        "health_after": 0.867989
+      },
+      {
+        "failure_mode_id": "cnc.program_transfer",
+        "checks": 1,
+        "passed": 0,
+        "observed_pass_rate": 0.0,
+        "health_before": 0.774239,
+        "health_after": 0.580679
+      }
+    ],
+    "2026-12-21": [
+      {
+        "failure_mode_id": "cnc.spindle_vibration",
+        "checks": 1,
+        "passed": 0,
+        "observed_pass_rate": 0.0,
+        "health_before": 0.343755,
+        "health_after": 0.257816
+      },
+      {
+        "failure_mode_id": "cnc.coolant_pressure",
+        "checks": 1,
+        "passed": 1,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.807915,
+        "health_after": 0.855936
+      },
+      {
+        "failure_mode_id": "cnc.tool_wear",
+        "checks": 1,
+        "passed": 0,
+        "observed_pass_rate": 0.0,
+        "health_before": 0.440039,
+        "health_after": 0.330029
+      },
+      {
+        "failure_mode_id": "cnc.guideway_lubrication",
+        "checks": 1,
+        "passed": 0,
+        "observed_pass_rate": 0.0,
+        "health_before": 0.519991,
+        "health_after": 0.389993
+      },
+      {
+        "failure_mode_id": "cnc.servo_alarm",
+        "checks": 1,
+        "passed": 1,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.650298,
+        "health_after": 0.737723
+      },
+      {
+        "failure_mode_id": "cnc.positioning_accuracy",
+        "checks": 1,
+        "passed": 1,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.749102,
+        "health_after": 0.811827
+      },
+      {
+        "failure_mode_id": "cnc.door_interlock",
+        "checks": 1,
+        "passed": 1,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.867989,
+        "health_after": 0.900992
+      },
+      {
+        "failure_mode_id": "cnc.program_transfer",
+        "checks": 1,
+        "passed": 1,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.580679,
+        "health_after": 0.685509
+      }
+    ]
+  },
+  "final_health": {
+    "cnc.coolant_pressure": 0.855936,
+    "cnc.door_interlock": 0.900992,
+    "cnc.guideway_lubrication": 0.389993,
+    "cnc.positioning_accuracy": 0.811827,
+    "cnc.program_transfer": 0.685509,
+    "cnc.servo_alarm": 0.737723,
+    "cnc.spindle_vibration": 0.257816,
+    "cnc.tool_wear": 0.330029
+  }
+}

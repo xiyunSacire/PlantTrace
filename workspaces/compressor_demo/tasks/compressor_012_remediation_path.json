@@ -1,0 +1,63 @@
+{
+  "task_id": "compressor_012_remediation_path",
+  "title": "故障处置路径",
+  "version": "1.0.0",
+  "task_type": "remediation_path",
+  "workspace_id": "compressor_demo",
+  "asset_type": "compressor",
+  "asset_type_label": "空压机",
+  "asset_id": "COMPRESSOR-01",
+  "asset_name": "空压机 01",
+  "difficulty": "hard",
+  "workspace": "workspaces/compressor_demo/snapshot",
+  "provenance": "workspaces/compressor_demo/provenance.json",
+  "license": "CC0-1.0",
+  "data_paths": {
+    "failure_mode_graph": "failure_mode_graph.json",
+    "check_items": "check_items.csv",
+    "logs_dir": "logs",
+    "maintenance_history": "maintenance_history.csv",
+    "asset_profile": "asset_profile.json",
+    "inspection_standard": "inspection_standard/compressor_inspection_standard.md",
+    "reports_dir": "reports",
+    "calendar": "calendar/maintenance_calendar.md",
+    "incoming_logs": "incoming/raw_logs_2026-12-22.jsonl"
+  },
+  "verifier": "verify_remediation_path",
+  "reference": "workspaces/compressor_demo/reference/compressor_012_remediation_path_expected.json",
+  "allowed_modified": [],
+  "source": {
+    "type": "synthetic",
+    "license": "CC0-1.0",
+    "provenance": "workspaces/compressor_demo/provenance.json"
+  },
+  "as_of": "2026-12-21",
+  "period": {
+    "start": "2026-12-15",
+    "end": "2026-12-21"
+  },
+  "health_threshold": 0.75,
+  "min_checks_for_risk": 8,
+  "risk_threshold": 0.7,
+  "stable_threshold": 0.8,
+  "required_outputs": [
+    "outputs/remediation_path.json"
+  ],
+  "context_files": [
+    "failure_mode_graph.json",
+    "check_items.csv",
+    "logs/2026-12-15.jsonl",
+    "logs/2026-12-16.jsonl",
+    "logs/2026-12-17.jsonl",
+    "logs/2026-12-18.jsonl",
+    "logs/2026-12-19.jsonl",
+    "logs/2026-12-20.jsonl",
+    "logs/2026-12-21.jsonl",
+    "asset_profile.json"
+  ],
+  "instruction": "读取 failure_mode_graph、check_items、2026-12-15 至 2026-12-21 的日志和 asset_profile，生成前置依赖下的故障处置路径。先按 high_risk 规则（checks >= 8 且 pass_rate < 0.7）找出 high_risk。对每个 high_risk 故障模式，沿 failure_mode_graph.prerequisites 收集全部传递前置故障模式；其中 asset_profile.health_index 低于 0.75 的前置故障模式记为 prerequisite_gap。targets = high_risk 与 prerequisite_gaps 的并集。排序规则：反复从尚未安排的 targets 中选择“所有仍待安排的直接前置都已完成”的故障模式，按 criticality 降序、health_index 升序、failure_mode_id 升序选择下一个；不在 targets 中的前置视为已满足。若出现环，则把剩余 targets 按同一优先级依次追加。remediation_sequence 每项按 order 从 1 开始，包含 order、failure_mode_id、failure_mode_name、reason（high_risk、prerequisite_gap 或 high_risk+prerequisite_gap）、health_index、pass_rate（4 位小数）、criticality、prerequisites（该故障模式在图中的直接前置 failure_mode_id 列表）、blocked_by（直接前置中属于 targets 的 failure_mode_id 列表）。high_risk_mode_ids 按 high_risk 排序（pass_rate 升序、failed_count 降序、failure_mode_id 升序）；prerequisite_gap_ids 按 failure_mode_id 升序；target_failure_mode_ids 按 failure_mode_id 升序。输出字段中的 health_threshold、min_checks_for_risk、risk_threshold、stable_threshold 必须原样写入任务参数值：health_threshold=0.75、min_checks_for_risk=8、risk_threshold=0.7、stable_threshold=0.8。输出 outputs/remediation_path.json，包含 task_id、asset_id、asset_type、as_of、period、health_threshold、min_checks_for_risk、risk_threshold、stable_threshold、high_risk_mode_ids、prerequisite_gap_ids、target_failure_mode_ids、remediation_sequence、total_targets、summary。",
+  "scoring": {
+    "health_threshold": 0.75,
+    "algorithm": "prerequisite-aware Kahn topological order with criticality/health_index/failure_mode_id tie-breaks"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "task_id": "ai4i_006_report_version",
+  "asset_id": "AI4I-01",
+  "asset_type": "ai4i",
+  "as_of": "2026-12-21",
+  "latest_report": "weekly_equipment_report_2026-12-14.md",
+  "report_date": "2026-12-14",
+  "superseded_reports": [
+    "weekly_equipment_report_2026-12-07.md"
+  ],
+  "required_claim_keywords": [
+    "刀具磨损失效",
+    "散热失效",
+    "功率失效",
+    "过载失效",
+    "随机失效"
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "version": "1.0.0",
+  "asset_type": "cnc",
+  "description": "CNC machining-centre failure mode graph",
+  "nodes": [
+    {
+      "failure_mode_id": "cnc.spindle_vibration",
+      "name": "主轴振动",
+      "subsystem": "主轴系统",
+      "criticality": 0.16,
+      "prerequisites": [],
+      "check_type": "vibration"
+    },
+    {
+      "failure_mode_id": "cnc.coolant_pressure",
+      "name": "冷却液压力",
+      "subsystem": "冷却系统",
+      "criticality": 0.1,
+      "prerequisites": [],
+      "check_type": "pressure"
+    },
+    {
+      "failure_mode_id": "cnc.tool_wear",
+      "name": "刀具磨损",
+      "subsystem": "刀具系统",
+      "criticality": 0.14,
+      "prerequisites": [
+        "cnc.spindle_vibration"
+      ],
+      "check_type": "wear"
+    },
+    {
+      "failure_mode_id": "cnc.guideway_lubrication",
+      "name": "导轨润滑",
+      "subsystem": "进给系统",
+      "criticality": 0.1,
+      "prerequisites": [],
+      "check_type": "lubrication"
+    },
+    {
+      "failure_mode_id": "cnc.servo_alarm",
+      "name": "伺服报警",
+      "subsystem": "伺服系统",
+      "criticality": 0.12,
+      "prerequisites": [
+        "cnc.coolant_pressure"
+      ],
+      "check_type": "alarm"
+    },
+    {
+      "failure_mode_id": "cnc.positioning_accuracy",
+      "name": "定位精度",
+      "subsystem": "进给系统",
+      "criticality": 0.14,
+      "prerequisites": [
+        "cnc.guideway_lubrication",
+        "cnc.servo_alarm"
+      ],
+      "check_type": "accuracy"
+    },
+    {
+      "failure_mode_id": "cnc.door_interlock",
+      "name": "防护门联锁",
+      "subsystem": "安全系统",
+      "criticality": 0.1,
+      "prerequisites": [],
+      "check_type": "interlock"
+    },
+    {
+      "failure_mode_id": "cnc.program_transfer",
+      "name": "程序传输",
+      "subsystem": "数控系统",
+      "criticality": 0.14,
+      "prerequisites": [
+        "cnc.servo_alarm"
+      ],
+      "check_type": "communication"
+    }
+  ],
+  "edges": [
+    {
+      "from": "cnc.spindle_vibration",
+      "to": "cnc.tool_wear",
+      "relation": "prerequisite"
+    },
+    {
+      "from": "cnc.coolant_pressure",
+      "to": "cnc.servo_alarm",
+      "relation": "prerequisite"
+    },
+    {
+      "from": "cnc.guideway_lubrication",
+      "to": "cnc.positioning_accuracy",
+      "relation": "prerequisite"
+    },
+    {
+      "from": "cnc.servo_alarm",
+      "to": "cnc.positioning_accuracy",
+      "relation": "prerequisite"
+    },
+    {
+      "from": "cnc.servo_alarm",
+      "to": "cnc.program_transfer",
+      "relation": "prerequisite"
+    }
+  ]
+}

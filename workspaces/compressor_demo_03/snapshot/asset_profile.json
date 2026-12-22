@@ -1,0 +1,22 @@
+{
+  "asset_id": "COMPRESSOR-03",
+  "asset_name": "空压机 03",
+  "asset_type": "compressor",
+  "line_id": "LINE-COMP-03",
+  "model": "AC-160",
+  "audit_title": "客户审核 / 年度保养（空压机 03）",
+  "last_updated": "2026-12-21",
+  "preferred_maintenance_minutes_per_day": 35,
+  "health_index": {
+    "compressor.exhaust_temperature": 0.36,
+    "compressor.oil_pressure": 0.66,
+    "compressor.motor_current": 0.58,
+    "compressor.vibration": 0.7,
+    "compressor.filter_pressure_diff": 0.76,
+    "compressor.leakage": 0.56,
+    "compressor.cooling_water": 0.8,
+    "compressor.air_tank_pressure": 0.72
+  },
+  "history": [],
+  "notes": "Synthetic Compressor equipment profile; no real production or employee data."
+}

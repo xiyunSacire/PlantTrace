@@ -1,0 +1,45 @@
+{
+  "task_id": "ai4i_002_coverage_gap",
+  "asset_id": "AI4I-01",
+  "asset_type": "ai4i",
+  "as_of": "2026-12-21",
+  "maintenance_window_days": 14,
+  "uncovered_modes": [
+    {
+      "failure_mode_id": "ai4i.tool_wear_failure",
+      "failure_mode_name": "刀具磨损失效",
+      "last_performed": "2026-11-20",
+      "days_since_maintenance": 31,
+      "priority": "high"
+    },
+    {
+      "failure_mode_id": "ai4i.random_failure",
+      "failure_mode_name": "随机失效",
+      "last_performed": "2026-11-28",
+      "days_since_maintenance": 23,
+      "priority": "high"
+    },
+    {
+      "failure_mode_id": "ai4i.power_failure",
+      "failure_mode_name": "功率失效",
+      "last_performed": "2026-12-03",
+      "days_since_maintenance": 18,
+      "priority": "medium"
+    }
+  ],
+  "covered_modes": [
+    {
+      "failure_mode_id": "ai4i.heat_dissipation_failure",
+      "failure_mode_name": "散热失效",
+      "last_performed": "2026-12-19",
+      "days_since_maintenance": 2
+    },
+    {
+      "failure_mode_id": "ai4i.overstrain_failure",
+      "failure_mode_name": "过载失效",
+      "last_performed": "2026-12-16",
+      "days_since_maintenance": 5
+    }
+  ],
+  "summary": "截至 2026-12-21，最近 14 天内有保养/复检记录的故障模式 2 个，未覆盖点检项 3 个：刀具磨损失效、随机失效、功率失效。"
+}

@@ -1,0 +1,19 @@
+{
+  "description": "Local Ollama baseline profiles. These do not use a real API key (auth=none) and are authorized for free local testing; network/API models still require explicit user approval.",
+  "profiles": [
+    {
+      "name": "ollama-qwen35-2b",
+      "provider": "ollama",
+      "kind": "local",
+      "model": "planttrace-qwen35-2b",
+      "base_url": "http://127.0.0.1:11434/v1",
+      "auth": "none",
+      "api_key_env": [],
+      "reasoning_effort": "none",
+      "max_tokens": 4096,
+      "temperature": 0.0,
+      "timeout": 300,
+      "note": "Local weak-model reference baseline: qwen3.5:2b (2.3B, Q8_0), 16k context derived model, thinking disabled via reasoning_effort=none"
+    }
+  ]
+}

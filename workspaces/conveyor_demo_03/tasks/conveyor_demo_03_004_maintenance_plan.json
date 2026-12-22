@@ -1,0 +1,68 @@
+{
+  "task_id": "conveyor_demo_03_004_maintenance_plan",
+  "title": "保养与点检计划",
+  "version": "1.0.0",
+  "task_type": "maintenance_plan",
+  "workspace_id": "conveyor_demo_03",
+  "asset_type": "conveyor",
+  "asset_type_label": "自动化输送线",
+  "asset_id": "CONVEYOR-03",
+  "asset_name": "自动化输送线 03",
+  "difficulty": "medium",
+  "workspace": "workspaces/conveyor_demo_03/snapshot",
+  "provenance": "workspaces/conveyor_demo_03/provenance.json",
+  "license": "CC0-1.0",
+  "data_paths": {
+    "failure_mode_graph": "failure_mode_graph.json",
+    "check_items": "check_items.csv",
+    "logs_dir": "logs",
+    "maintenance_history": "maintenance_history.csv",
+    "asset_profile": "asset_profile.json",
+    "inspection_standard": "inspection_standard/conveyor_inspection_standard.md",
+    "reports_dir": "reports",
+    "calendar": "calendar/maintenance_calendar.md",
+    "incoming_logs": "incoming/raw_logs_2026-12-22.jsonl"
+  },
+  "verifier": "verify_maintenance_plan",
+  "reference": "workspaces/conveyor_demo_03/reference/conveyor_demo_03_004_maintenance_plan_expected.json",
+  "allowed_modified": [],
+  "source": {
+    "type": "synthetic",
+    "license": "CC0-1.0",
+    "provenance": "workspaces/conveyor_demo_03/provenance.json"
+  },
+  "as_of": "2026-12-21",
+  "period": {
+    "start": "2026-12-15",
+    "end": "2026-12-21"
+  },
+  "days": 7,
+  "maintenance_minutes_per_day": 30,
+  "min_coverage": 2,
+  "min_checks_for_risk": 8,
+  "risk_threshold": 0.7,
+  "stable_threshold": 0.8,
+  "required_outputs": [
+    "outputs/maintenance_plan.json"
+  ],
+  "context_files": [
+    "failure_mode_graph.json",
+    "check_items.csv",
+    "logs/2026-12-15.jsonl",
+    "logs/2026-12-16.jsonl",
+    "logs/2026-12-17.jsonl",
+    "logs/2026-12-18.jsonl",
+    "logs/2026-12-19.jsonl",
+    "logs/2026-12-20.jsonl",
+    "logs/2026-12-21.jsonl",
+    "calendar/maintenance_calendar.md",
+    "asset_profile.json"
+  ],
+  "instruction": "读取 failure_mode_graph、check_items、2026-12-15 至 2026-12-21 的日志、calendar、asset_profile。先按 checks>=8 且 pass_rate<0.7 找出 high_risk 故障模式。从 2026-12-21 的次日开始生成 7 天保养与点检计划（2026-12-22 至 2026-12-28），每天总时长不超过 30 分钟，每个 high_risk 故障模式至少出现 2 次。输出 outputs/maintenance_plan.json，包含 task_id、asset_id、asset_type、as_of、plan_start、plan_end、maintenance_minutes_per_day、min_coverage、high_risk_modes、days（每天 date、total_minutes、items，其中 items 含 failure_mode_id、failure_mode_name、minutes、activity）、covered_high_risk_modes、summary。允许不同的合法排法，不要求唯一答案。",
+  "scoring": {
+    "risk_rule": "checks>=8 and pass_rate<0.7",
+    "maintenance_minutes_per_day": 30,
+    "min_coverage": 2,
+    "alternative_solutions": "allowed"
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "task_id": "conveyor_005_source_log_qc",
+  "title": "原始运行日志质检",
+  "version": "1.0.0",
+  "task_type": "source_log_qc",
+  "workspace_id": "conveyor_demo",
+  "asset_type": "conveyor",
+  "asset_type_label": "自动化输送线",
+  "asset_id": "CONVEYOR-01",
+  "asset_name": "自动化输送线 01",
+  "difficulty": "medium",
+  "workspace": "workspaces/conveyor_demo/snapshot",
+  "provenance": "workspaces/conveyor_demo/provenance.json",
+  "license": "CC0-1.0",
+  "data_paths": {
+    "failure_mode_graph": "failure_mode_graph.json",
+    "check_items": "check_items.csv",
+    "logs_dir": "logs",
+    "maintenance_history": "maintenance_history.csv",
+    "asset_profile": "asset_profile.json",
+    "inspection_standard": "inspection_standard/conveyor_inspection_standard.md",
+    "reports_dir": "reports",
+    "calendar": "calendar/maintenance_calendar.md",
+    "incoming_logs": "incoming/raw_logs_2026-12-22.jsonl"
+  },
+  "verifier": "verify_source_log_qc",
+  "reference": "workspaces/conveyor_demo/reference/conveyor_005_source_log_qc_expected.json",
+  "allowed_modified": [],
+  "source": {
+    "type": "synthetic",
+    "license": "CC0-1.0",
+    "provenance": "workspaces/conveyor_demo/provenance.json"
+  },
+  "as_of": "2026-12-22",
+  "expected_date": "2026-12-22",
+  "input_file": "incoming/raw_logs_2026-12-22.jsonl",
+  "required_outputs": [
+    "outputs/source_log_qc.json"
+  ],
+  "context_files": [
+    "failure_mode_graph.json",
+    "check_items.csv",
+    "incoming/raw_logs_2026-12-22.jsonl"
+  ],
+  "instruction": "读取 check_items、failure_mode_graph，并逐行检查 incoming/raw_logs_2026-12-22.jsonl。必要字段：inspection_id、asset_id、date、check_id、failure_mode_id、passed、score、max_score、duration_sec、attempt、shift、work_order_id、source。检查顺序：缺字段→asset_id 不匹配→date 非法→passed 非布尔→check_id 不存在→failure_mode_id 不存在→failure_mode_id 与点检项清单不匹配→inspection_id 重复→work_order_id 重复→date 不等于 2026-12-22。输出 outputs/source_log_qc.json，包含 task_id、asset_id、asset_type、as_of、file、expected_date、total_rows、valid_rows、invalid_rows、valid_inspection_ids、issues（每条含 line、inspection_id、issue、field、detail）、summary。不要修改原始数据。",
+  "scoring": {
+    "issue_types": [
+      "missing_field",
+      "asset_mismatch",
+      "invalid_date",
+      "invalid_passed",
+      "unknown_check",
+      "unknown_mode",
+      "mode_mismatch",
+      "duplicate_inspection_id",
+      "duplicate_work_order_id",
+      "date_mismatch"
+    ],
+    "expected_date": "2026-12-22"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "task_id": "compressor_demo_02_002_coverage_gap",
+  "title": "风险覆盖缺口",
+  "version": "1.0.0",
+  "task_type": "coverage_gap",
+  "workspace_id": "compressor_demo_02",
+  "asset_type": "compressor",
+  "asset_type_label": "空压机",
+  "asset_id": "COMPRESSOR-02",
+  "asset_name": "空压机 02",
+  "difficulty": "easy",
+  "workspace": "workspaces/compressor_demo_02/snapshot",
+  "provenance": "workspaces/compressor_demo_02/provenance.json",
+  "license": "CC0-1.0",
+  "data_paths": {
+    "failure_mode_graph": "failure_mode_graph.json",
+    "check_items": "check_items.csv",
+    "logs_dir": "logs",
+    "maintenance_history": "maintenance_history.csv",
+    "asset_profile": "asset_profile.json",
+    "inspection_standard": "inspection_standard/compressor_inspection_standard.md",
+    "reports_dir": "reports",
+    "calendar": "calendar/maintenance_calendar.md",
+    "incoming_logs": "incoming/raw_logs_2026-12-22.jsonl"
+  },
+  "verifier": "verify_coverage_gap",
+  "reference": "workspaces/compressor_demo_02/reference/compressor_demo_02_002_coverage_gap_expected.json",
+  "allowed_modified": [],
+  "source": {
+    "type": "synthetic",
+    "license": "CC0-1.0",
+    "provenance": "workspaces/compressor_demo_02/provenance.json"
+  },
+  "as_of": "2026-12-21",
+  "maintenance_window_days": 14,
+  "required_outputs": [
+    "outputs/coverage_gap.json"
+  ],
+  "context_files": [
+    "failure_mode_graph.json",
+    "inspection_standard/compressor_inspection_standard.md",
+    "maintenance_history.csv"
+  ],
+  "instruction": "读取 failure_mode_graph、inspection_standard 和 maintenance_history。以 2026-12-21 为 as_of，最近 14 天（performed_date >= 2026-12-07）有保养/复检记录视为 covered，否则视为 uncovered。输出 outputs/coverage_gap.json，包含 task_id、asset_id、asset_type、as_of、maintenance_window_days、uncovered_modes、covered_modes、summary。uncovered_modes 的 priority 规则：从未保养/复检或距离 21 天及以上为 high，14-20 天为 medium；按 priority（high→medium→low）、days_since_maintenance 降序（从未保养/复检视为最优先）、failure_mode_id 升序排序。输出各故障模式的 last_performed 和 days_since_maintenance。",
+  "scoring": {
+    "maintenance_window_days": 14,
+    "priority_rule": "never or >=21d: high; 14-20d: medium"
+  }
+}

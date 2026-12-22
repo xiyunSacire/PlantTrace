@@ -1,0 +1,19 @@
+{
+  "description": "Network LLM baseline profile. User rule (2026-12-21): only deepseek-flash in low-thinking mode; no other network models are tested. API keys are read from environment variables and are never stored here.",
+  "profiles": [
+    {
+      "name": "deepseek-flash-low",
+      "provider": "deepseek",
+      "kind": "lite",
+      "model": "deepseek-flash",
+      "base_url": "https://api.deepseek.com",
+      "api_key_env": ["PLANTRACE_LLM_API_KEY", "DEEPSEEK_API_KEY"],
+      "reasoning_effort": "low",
+      "thinking": "enabled",
+      "max_tokens": 16384,
+      "temperature": 0.0,
+      "timeout": 180,
+      "note": "唯一网络基线：DeepSeek flash 低思考模式（reasoning_effort=low）；真实场景只使用这一个模型"
+    }
+  ]
+}

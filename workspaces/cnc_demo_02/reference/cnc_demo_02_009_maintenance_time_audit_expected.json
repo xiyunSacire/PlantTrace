@@ -1,0 +1,196 @@
+{
+  "task_id": "cnc_demo_02_009_maintenance_time_audit",
+  "asset_id": "CNC-02",
+  "asset_type": "cnc",
+  "period": {
+    "start": "2026-12-15",
+    "end": "2026-12-21"
+  },
+  "total_checks": 96,
+  "total_passed": 63,
+  "overall_pass_rate": 0.6562,
+  "total_duration_sec": 8543,
+  "total_duration_minutes": 142.4,
+  "avg_duration_per_check_sec": 89.0,
+  "mode_time": [
+    {
+      "failure_mode_id": "cnc.spindle_vibration",
+      "failure_mode_name": "主轴振动",
+      "checks": 12,
+      "passed": 5,
+      "pass_rate": 0.4167,
+      "total_duration_sec": 1532,
+      "avg_duration_sec": 127.7,
+      "seconds_per_pass": 306.4,
+      "time_share": 0.1793
+    },
+    {
+      "failure_mode_id": "cnc.coolant_pressure",
+      "failure_mode_name": "冷却液压力",
+      "checks": 12,
+      "passed": 9,
+      "pass_rate": 0.75,
+      "total_duration_sec": 867,
+      "avg_duration_sec": 72.2,
+      "seconds_per_pass": 96.3,
+      "time_share": 0.1015
+    },
+    {
+      "failure_mode_id": "cnc.tool_wear",
+      "failure_mode_name": "刀具磨损",
+      "checks": 12,
+      "passed": 6,
+      "pass_rate": 0.5,
+      "total_duration_sec": 1068,
+      "avg_duration_sec": 89.0,
+      "seconds_per_pass": 178.0,
+      "time_share": 0.125
+    },
+    {
+      "failure_mode_id": "cnc.guideway_lubrication",
+      "failure_mode_name": "导轨润滑",
+      "checks": 12,
+      "passed": 7,
+      "pass_rate": 0.5833,
+      "total_duration_sec": 1099,
+      "avg_duration_sec": 91.6,
+      "seconds_per_pass": 157.0,
+      "time_share": 0.1286
+    },
+    {
+      "failure_mode_id": "cnc.servo_alarm",
+      "failure_mode_name": "伺服报警",
+      "checks": 12,
+      "passed": 8,
+      "pass_rate": 0.6667,
+      "total_duration_sec": 1374,
+      "avg_duration_sec": 114.5,
+      "seconds_per_pass": 171.8,
+      "time_share": 0.1608
+    },
+    {
+      "failure_mode_id": "cnc.positioning_accuracy",
+      "failure_mode_name": "定位精度",
+      "checks": 12,
+      "passed": 9,
+      "pass_rate": 0.75,
+      "total_duration_sec": 832,
+      "avg_duration_sec": 69.3,
+      "seconds_per_pass": 92.4,
+      "time_share": 0.0974
+    },
+    {
+      "failure_mode_id": "cnc.door_interlock",
+      "failure_mode_name": "防护门联锁",
+      "checks": 12,
+      "passed": 10,
+      "pass_rate": 0.8333,
+      "total_duration_sec": 783,
+      "avg_duration_sec": 65.2,
+      "seconds_per_pass": 78.3,
+      "time_share": 0.0917
+    },
+    {
+      "failure_mode_id": "cnc.program_transfer",
+      "failure_mode_name": "程序传输",
+      "checks": 12,
+      "passed": 9,
+      "pass_rate": 0.75,
+      "total_duration_sec": 988,
+      "avg_duration_sec": 82.3,
+      "seconds_per_pass": 109.8,
+      "time_share": 0.1157
+    }
+  ],
+  "day_duration": [
+    {
+      "date": "2026-12-15",
+      "checks": 16,
+      "passed": 10,
+      "pass_rate": 0.625,
+      "total_duration_sec": 1407,
+      "avg_duration_sec": 87.9
+    },
+    {
+      "date": "2026-12-16",
+      "checks": 16,
+      "passed": 9,
+      "pass_rate": 0.5625,
+      "total_duration_sec": 1388,
+      "avg_duration_sec": 86.8
+    },
+    {
+      "date": "2026-12-17",
+      "checks": 16,
+      "passed": 12,
+      "pass_rate": 0.75,
+      "total_duration_sec": 1317,
+      "avg_duration_sec": 82.3
+    },
+    {
+      "date": "2026-12-18",
+      "checks": 16,
+      "passed": 11,
+      "pass_rate": 0.6875,
+      "total_duration_sec": 1453,
+      "avg_duration_sec": 90.8
+    },
+    {
+      "date": "2026-12-19",
+      "checks": 16,
+      "passed": 11,
+      "pass_rate": 0.6875,
+      "total_duration_sec": 1410,
+      "avg_duration_sec": 88.1
+    },
+    {
+      "date": "2026-12-20",
+      "checks": 8,
+      "passed": 6,
+      "pass_rate": 0.75,
+      "total_duration_sec": 735,
+      "avg_duration_sec": 91.9
+    },
+    {
+      "date": "2026-12-21",
+      "checks": 8,
+      "passed": 4,
+      "pass_rate": 0.5,
+      "total_duration_sec": 833,
+      "avg_duration_sec": 104.1
+    }
+  ],
+  "slow_modes": [
+    "cnc.spindle_vibration",
+    "cnc.servo_alarm",
+    "cnc.guideway_lubrication"
+  ],
+  "slow_and_high_risk": [
+    "cnc.spindle_vibration",
+    "cnc.servo_alarm",
+    "cnc.guideway_lubrication"
+  ],
+  "slowest_mode": {
+    "failure_mode_id": "cnc.spindle_vibration",
+    "failure_mode_name": "主轴振动",
+    "avg_duration_sec": 127.7
+  },
+  "fastest_mode": {
+    "failure_mode_id": "cnc.door_interlock",
+    "failure_mode_name": "防护门联锁",
+    "avg_duration_sec": 65.2
+  },
+  "maintenance_minutes_by_mode": {
+    "cnc.spindle_vibration": 105,
+    "cnc.coolant_pressure": 55,
+    "cnc.tool_wear": 75,
+    "cnc.guideway_lubrication": 55,
+    "cnc.servo_alarm": 75,
+    "cnc.positioning_accuracy": 25,
+    "cnc.door_interlock": 30,
+    "cnc.program_transfer": 75
+  },
+  "maintenance_sessions": 15,
+  "maintenance_minutes_total": 495,
+  "summary": "本周期共完成 96 次点检，累计用时 142.4 分钟，平均每次点检 89.0 秒；用时最长的故障模式是主轴振动（平均 127.7 秒）。"
+}

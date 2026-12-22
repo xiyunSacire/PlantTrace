@@ -1,0 +1,82 @@
+{
+  "task_id": "ai4i_005_source_log_qc",
+  "asset_id": "AI4I-01",
+  "asset_type": "ai4i",
+  "as_of": "2026-12-22",
+  "file": "incoming/raw_logs_2026-12-22.jsonl",
+  "expected_date": "2026-12-22",
+  "total_rows": 12,
+  "valid_rows": 3,
+  "invalid_rows": 9,
+  "valid_inspection_ids": [
+    "AI-IN-001",
+    "AI-IN-002",
+    "AI-IN-003"
+  ],
+  "issues": [
+    {
+      "line": 4,
+      "inspection_id": "AI-IN-004",
+      "issue": "missing_field",
+      "field": "passed",
+      "detail": "missing required field: passed"
+    },
+    {
+      "line": 5,
+      "inspection_id": "AI-IN-005",
+      "issue": "asset_mismatch",
+      "field": "asset_id",
+      "detail": "expected AI4I-01"
+    },
+    {
+      "line": 6,
+      "inspection_id": "AI-IN-006",
+      "issue": "invalid_date",
+      "field": "date",
+      "detail": "2026-13-01"
+    },
+    {
+      "line": 7,
+      "inspection_id": "AI-IN-007",
+      "issue": "invalid_passed",
+      "field": "passed",
+      "detail": "'yes'"
+    },
+    {
+      "line": 8,
+      "inspection_id": "AI-IN-008",
+      "issue": "unknown_check",
+      "field": "check_id",
+      "detail": "AI4I-CHK-999"
+    },
+    {
+      "line": 9,
+      "inspection_id": "AI-IN-009",
+      "issue": "unknown_mode",
+      "field": "failure_mode_id",
+      "detail": "ai4i.unknown"
+    },
+    {
+      "line": 10,
+      "inspection_id": "AI-IN-010",
+      "issue": "mode_mismatch",
+      "field": "failure_mode_id",
+      "detail": "AI4I-CHK-001 belongs to ai4i.tool_wear_failure"
+    },
+    {
+      "line": 11,
+      "inspection_id": "AI-IN-011",
+      "issue": "date_mismatch",
+      "field": "date",
+      "detail": "expected 2026-12-22"
+    },
+    {
+      "line": 12,
+      "inspection_id": "AI-IN-012",
+      "issue": "duplicate_work_order_id",
+      "field": "work_order_id",
+      "detail": "work_order_id already seen"
+    }
+  ],
+  "summary": "共检查 12 行，有效 3 行，异常 9 行；异常类型包括：asset_mismatch, date_mismatch, duplicate_work_order_id, invalid_date, invalid_passed, missing_field, mode_mismatch, unknown_check, unknown_mode。"
+}

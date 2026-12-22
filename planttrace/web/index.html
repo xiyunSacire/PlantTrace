@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PlantTrace · 设备健康与生产质量工作台</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="logo">PT</span>
+      <div>
+        <strong>PlantTrace</strong>
+        <small>设备健康与生产质量工作台</small>
+      </div>
+    </div>
+    <div class="top-actions">
+      <label class="workspace-picker" title="设备组 / 设备 / 工作空间">
+        <span>设备组/设备</span>
+        <select id="workspace-select" aria-label="选择设备组与设备"></select>
+      </label>
+      <span id="mode-label" class="pill">加载中</span>
+      <button id="toggle-mode" class="btn ghost" type="button">开发者模式</button>
+      <span id="user-label" class="pill hidden"></span>
+      <button id="logout-button" class="btn ghost hidden" type="button">退出</button>
+    </div>
+  </header>
+  <nav id="nav" class="nav" aria-label="主导航"></nav>
+  <main id="app" class="container">
+    <div class="empty">正在加载数据…</div>
+  </main>
+  <div id="toast" class="toast hidden" role="status"></div>
+  <script src="/static/charts.js"></script>
+  <script src="/static/app.js"></script>
+</body>
+</html>

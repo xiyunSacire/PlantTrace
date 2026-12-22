@@ -1,0 +1,22 @@
+{
+  "asset_id": "AOI-02",
+  "asset_name": "AOI 视觉检测 02",
+  "asset_type": "aoi",
+  "line_id": "LINE-AOI-02",
+  "model": "AOI-X500",
+  "audit_title": "客户审核 / 年度保养（AOI 视觉检测 02）",
+  "last_updated": "2026-12-21",
+  "preferred_maintenance_minutes_per_day": 25,
+  "health_index": {
+    "aoi.light_brightness": 0.4,
+    "aoi.camera_focus": 0.7,
+    "aoi.image_noise": 0.62,
+    "aoi.positioning_offset": 0.74,
+    "aoi.false_positive_rate": 0.8,
+    "aoi.missed_detection_rate": 0.6,
+    "aoi.communication": 0.84,
+    "aoi.lens_contamination": 0.76
+  },
+  "history": [],
+  "notes": "Synthetic AOI equipment profile; no real production or employee data."
+}

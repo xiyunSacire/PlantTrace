@@ -1,0 +1,113 @@
+{
+  "task_id": "aoi_demo_03_012_remediation_path",
+  "asset_id": "AOI-03",
+  "asset_type": "aoi",
+  "as_of": "2026-12-21",
+  "period": {
+    "start": "2026-12-15",
+    "end": "2026-12-21"
+  },
+  "health_threshold": 0.75,
+  "min_checks_for_risk": 8,
+  "risk_threshold": 0.7,
+  "stable_threshold": 0.8,
+  "high_risk_mode_ids": [
+    "aoi.light_brightness",
+    "aoi.image_noise",
+    "aoi.positioning_offset",
+    "aoi.false_positive_rate"
+  ],
+  "prerequisite_gap_ids": [
+    "aoi.camera_focus",
+    "aoi.lens_contamination",
+    "aoi.light_brightness"
+  ],
+  "target_failure_mode_ids": [
+    "aoi.camera_focus",
+    "aoi.false_positive_rate",
+    "aoi.image_noise",
+    "aoi.lens_contamination",
+    "aoi.light_brightness",
+    "aoi.positioning_offset"
+  ],
+  "remediation_sequence": [
+    {
+      "order": 1,
+      "failure_mode_id": "aoi.light_brightness",
+      "failure_mode_name": "光源亮度",
+      "reason": "high_risk+prerequisite_gap",
+      "health_index": 0.36,
+      "pass_rate": 0.4167,
+      "criticality": 0.16,
+      "prerequisites": [],
+      "blocked_by": []
+    },
+    {
+      "order": 2,
+      "failure_mode_id": "aoi.image_noise",
+      "failure_mode_name": "图像噪声",
+      "reason": "high_risk",
+      "health_index": 0.58,
+      "pass_rate": 0.5,
+      "criticality": 0.14,
+      "prerequisites": [
+        "aoi.light_brightness"
+      ],
+      "blocked_by": [
+        "aoi.light_brightness"
+      ]
+    },
+    {
+      "order": 3,
+      "failure_mode_id": "aoi.lens_contamination",
+      "failure_mode_name": "镜头污染",
+      "reason": "prerequisite_gap",
+      "health_index": 0.72,
+      "pass_rate": 0.75,
+      "criticality": 0.14,
+      "prerequisites": [],
+      "blocked_by": []
+    },
+    {
+      "order": 4,
+      "failure_mode_id": "aoi.camera_focus",
+      "failure_mode_name": "相机焦距",
+      "reason": "prerequisite_gap",
+      "health_index": 0.66,
+      "pass_rate": 0.75,
+      "criticality": 0.1,
+      "prerequisites": [],
+      "blocked_by": []
+    },
+    {
+      "order": 5,
+      "failure_mode_id": "aoi.false_positive_rate",
+      "failure_mode_name": "误报率",
+      "reason": "high_risk",
+      "health_index": 0.76,
+      "pass_rate": 0.6667,
+      "criticality": 0.12,
+      "prerequisites": [
+        "aoi.camera_focus",
+        "aoi.lens_contamination"
+      ],
+      "blocked_by": [
+        "aoi.camera_focus",
+        "aoi.lens_contamination"
+      ]
+    },
+    {
+      "order": 6,
+      "failure_mode_id": "aoi.positioning_offset",
+      "failure_mode_name": "定位偏移",
+      "reason": "high_risk",
+      "health_index": 0.7,
+      "pass_rate": 0.5833,
+      "criticality": 0.1,
+      "prerequisites": [],
+      "blocked_by": []
+    }
+  ],
+  "total_targets": 6,
+  "summary": "共需关注 6 个故障模式（高风险 4 个，前置基础缺口 3 个）。建议处置顺序：光源亮度 → 图像噪声 → 镜头污染 → 相机焦距 → 误报率 → 定位偏移。"
+}

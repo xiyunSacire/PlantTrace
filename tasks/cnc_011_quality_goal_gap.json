@@ -1,0 +1,66 @@
+{
+  "task_id": "cnc_011_quality_goal_gap",
+  "title": "质量目标差距",
+  "version": "1.0.0",
+  "task_type": "quality_goal_gap",
+  "workspace_id": "cnc_demo",
+  "asset_type": "cnc",
+  "asset_type_label": "CNC 加工中心",
+  "asset_id": "CNC-01",
+  "asset_name": "CNC 加工中心 01",
+  "difficulty": "medium",
+  "workspace": "workspaces/cnc_demo/snapshot",
+  "provenance": "workspaces/cnc_demo/provenance.json",
+  "license": "CC0-1.0",
+  "data_paths": {
+    "failure_mode_graph": "failure_mode_graph.json",
+    "check_items": "check_items.csv",
+    "logs_dir": "logs",
+    "maintenance_history": "maintenance_history.csv",
+    "asset_profile": "asset_profile.json",
+    "inspection_standard": "inspection_standard/cnc_inspection_standard.md",
+    "reports_dir": "reports",
+    "calendar": "calendar/maintenance_calendar.md",
+    "incoming_logs": "incoming/raw_logs_2026-12-22.jsonl"
+  },
+  "verifier": "verify_quality_goal_gap",
+  "reference": "reference/cnc_011_quality_goal_gap_expected.json",
+  "allowed_modified": [],
+  "source": {
+    "type": "synthetic",
+    "license": "CC0-1.0",
+    "provenance": "workspaces/cnc_demo/provenance.json"
+  },
+  "as_of": "2026-12-21",
+  "period": {
+    "start": "2026-12-15",
+    "end": "2026-12-21"
+  },
+  "target_mode_pass_rate": 0.8,
+  "target_overall_pass_rate": 0.85,
+  "focus_mode_count": 3,
+  "min_checks_for_risk": 8,
+  "risk_threshold": 0.7,
+  "stable_threshold": 0.8,
+  "required_outputs": [
+    "outputs/quality_goal_gap.json"
+  ],
+  "context_files": [
+    "failure_mode_graph.json",
+    "check_items.csv",
+    "logs/2026-12-15.jsonl",
+    "logs/2026-12-16.jsonl",
+    "logs/2026-12-17.jsonl",
+    "logs/2026-12-18.jsonl",
+    "logs/2026-12-19.jsonl",
+    "logs/2026-12-20.jsonl",
+    "logs/2026-12-21.jsonl",
+    "asset_profile.json"
+  ],
+  "instruction": "读取 failure_mode_graph、check_items、2026-12-15 至 2026-12-21 的日志和 asset_profile，计算当前水平与质量目标的差距。对每个故障模式：checks、passed 来自本期日志；pass_rate = round(passed/checks, 4)（无点检为 0）；criticality 与 health_index 分别取 failure_mode_graph 和 asset_profile.health_index（缺失按 0）；gap = round(max(0, 0.8 - pass_rate), 4)；weighted_gap = round(criticality * gap, 4)；extra_passes_needed = ceil(gap * checks)（整数）。按 weighted_gap 降序、pass_rate 升序、failure_mode_id 升序排序并给出 1 开始的 priority_rank。weighted_pass_rate = round(sum(criticality * pass_rate), 4)；overall_gap = round(max(0, 0.85 - weighted_pass_rate), 4)；total_weighted_gap = round(sum(weighted_gap), 4)；projected_weighted_pass_rate_if_targets_met = round(min(1.0, weighted_pass_rate + total_weighted_gap), 4)；focus_modes = 优先级前 3 名的 failure_mode_id 列表。输出 outputs/quality_goal_gap.json，包含 task_id、asset_id、asset_type、as_of、period、target_mode_pass_rate、target_overall_pass_rate、focus_mode_count、weighted_pass_rate、overall_gap、total_weighted_gap、projected_weighted_pass_rate_if_targets_met、mode_gaps（每项含 failure_mode_id、failure_mode_name、criticality、checks、passed、pass_rate、health_index、gap、weighted_gap、extra_passes_needed、priority_rank）、focus_modes、summary。",
+  "scoring": {
+    "target_mode_pass_rate": 0.8,
+    "target_overall_pass_rate": 0.85,
+    "priority_rule": "weighted_gap desc, pass_rate asc, failure_mode_id asc"
+  }
+}

@@ -1,0 +1,9 @@
+FROM qwen3.5:2b
+PARAMETER num_ctx 16384
+PARAMETER temperature 0
+
+# PlantTrace 本地参考模型：
+#   ollama create planttrace-qwen35-2b -f configs/ollama/Modelfile.qwen35-2b
+# 说明：qwen3.5:2b 直接运行时会分配 262144 的超大 KV cache（11GB，部分 CPU offload）；
+# 这里固定 16384 上下文（约 4.4GB，8GB 显存可完全 GPU 运行）。
+# Ollama 的 OpenAI 兼容端用 reasoning_effort=none 关闭 thinking（见 configs/ollama_profiles.json）。

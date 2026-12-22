@@ -1,0 +1,16 @@
+maintenance_id,asset_id,failure_mode_id,performed_date,action,work_order_id,duration_min,note
+CM0001,CONVEYOR-01,conveyor.belt_deviation,2026-11-18,皮带跑偏调整,WO-M-0001,30,synthetic maintenance record
+CM0002,CONVEYOR-01,conveyor.belt_deviation,2026-11-25,皮带跑偏调整,WO-M-0002,35,synthetic maintenance record
+CM0003,CONVEYOR-01,conveyor.belt_deviation,2026-11-28,皮带跑偏调整,WO-M-0003,40,synthetic maintenance record
+CM0004,CONVEYOR-01,conveyor.photoelectric_detection,2026-11-21,光电检测复检,WO-M-0004,25,synthetic maintenance record
+CM0005,CONVEYOR-01,conveyor.photoelectric_detection,2026-12-04,光电检测复检,WO-M-0005,30,synthetic maintenance record
+CM0006,CONVEYOR-01,conveyor.motor_temperature,2026-11-24,电机温度复检,WO-M-0006,35,synthetic maintenance record
+CM0007,CONVEYOR-01,conveyor.motor_temperature,2026-12-05,电机温度复检,WO-M-0007,40,synthetic maintenance record
+CM0008,CONVEYOR-01,conveyor.bearing_vibration,2026-11-25,轴承振动复检,WO-M-0008,25,synthetic maintenance record
+CM0009,CONVEYOR-01,conveyor.bearing_vibration,2026-12-10,轴承振动复检,WO-M-0009,30,synthetic maintenance record
+CM0010,CONVEYOR-01,conveyor.material_blockage,2026-11-29,物料堵塞清理,WO-M-0010,35,synthetic maintenance record
+CM0011,CONVEYOR-01,conveyor.material_blockage,2026-12-19,物料堵塞清理,WO-M-0011,40,synthetic maintenance record
+CM0012,CONVEYOR-01,conveyor.tension,2026-12-18,皮带张紧调整,WO-M-0012,25,synthetic maintenance record
+CM0013,CONVEYOR-01,conveyor.emergency_stop,2026-12-20,急停测试,WO-M-0013,30,synthetic maintenance record
+CM0014,CONVEYOR-01,conveyor.vfd_alarm,2026-11-30,变频器报警复位,WO-M-0014,35,synthetic maintenance record
+CM0015,CONVEYOR-01,conveyor.vfd_alarm,2026-12-15,变频器报警复位,WO-M-0015,40,synthetic maintenance record

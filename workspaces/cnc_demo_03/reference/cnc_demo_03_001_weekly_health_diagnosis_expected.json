@@ -1,0 +1,169 @@
+{
+  "task_id": "cnc_demo_03_001_weekly_health_diagnosis",
+  "asset_id": "CNC-03",
+  "asset_type": "cnc",
+  "period": {
+    "start": "2026-12-15",
+    "end": "2026-12-21"
+  },
+  "total_checks": 96,
+  "total_passed": 63,
+  "overall_pass_rate": 0.6562,
+  "mode_stats": [
+    {
+      "failure_mode_id": "cnc.spindle_vibration",
+      "failure_mode_name": "主轴振动",
+      "checks": 12,
+      "passed": 5,
+      "pass_rate": 0.4167,
+      "failed_count": 7
+    },
+    {
+      "failure_mode_id": "cnc.coolant_pressure",
+      "failure_mode_name": "冷却液压力",
+      "checks": 12,
+      "passed": 9,
+      "pass_rate": 0.75,
+      "failed_count": 3
+    },
+    {
+      "failure_mode_id": "cnc.tool_wear",
+      "failure_mode_name": "刀具磨损",
+      "checks": 12,
+      "passed": 6,
+      "pass_rate": 0.5,
+      "failed_count": 6
+    },
+    {
+      "failure_mode_id": "cnc.guideway_lubrication",
+      "failure_mode_name": "导轨润滑",
+      "checks": 12,
+      "passed": 7,
+      "pass_rate": 0.5833,
+      "failed_count": 5
+    },
+    {
+      "failure_mode_id": "cnc.servo_alarm",
+      "failure_mode_name": "伺服报警",
+      "checks": 12,
+      "passed": 8,
+      "pass_rate": 0.6667,
+      "failed_count": 4
+    },
+    {
+      "failure_mode_id": "cnc.positioning_accuracy",
+      "failure_mode_name": "定位精度",
+      "checks": 12,
+      "passed": 9,
+      "pass_rate": 0.75,
+      "failed_count": 3
+    },
+    {
+      "failure_mode_id": "cnc.door_interlock",
+      "failure_mode_name": "防护门联锁",
+      "checks": 12,
+      "passed": 10,
+      "pass_rate": 0.8333,
+      "failed_count": 2
+    },
+    {
+      "failure_mode_id": "cnc.program_transfer",
+      "failure_mode_name": "程序传输",
+      "checks": 12,
+      "passed": 9,
+      "pass_rate": 0.75,
+      "failed_count": 3
+    }
+  ],
+  "high_risk_modes": [
+    {
+      "failure_mode_id": "cnc.spindle_vibration",
+      "failure_mode_name": "主轴振动",
+      "checks": 12,
+      "passed": 5,
+      "pass_rate": 0.4167,
+      "failed_count": 7,
+      "evidence_dates": [
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-21"
+      ],
+      "reason": "通过率 41.7%，低于 70% 且点检 12 次。"
+    },
+    {
+      "failure_mode_id": "cnc.tool_wear",
+      "failure_mode_name": "刀具磨损",
+      "checks": 12,
+      "passed": 6,
+      "pass_rate": 0.5,
+      "failed_count": 6,
+      "evidence_dates": [
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-19",
+        "2026-12-20"
+      ],
+      "reason": "通过率 50.0%，低于 70% 且点检 12 次。"
+    },
+    {
+      "failure_mode_id": "cnc.guideway_lubrication",
+      "failure_mode_name": "导轨润滑",
+      "checks": 12,
+      "passed": 7,
+      "pass_rate": 0.5833,
+      "failed_count": 5,
+      "evidence_dates": [
+        "2026-12-15",
+        "2026-12-17",
+        "2026-12-20",
+        "2026-12-21"
+      ],
+      "reason": "通过率 58.3%，低于 70% 且点检 12 次。"
+    },
+    {
+      "failure_mode_id": "cnc.servo_alarm",
+      "failure_mode_name": "伺服报警",
+      "checks": 12,
+      "passed": 8,
+      "pass_rate": 0.6667,
+      "failed_count": 4,
+      "evidence_dates": [
+        "2026-12-15",
+        "2026-12-17",
+        "2026-12-20"
+      ],
+      "reason": "通过率 66.7%，低于 70% 且点检 12 次。"
+    }
+  ],
+  "stable_modes": [
+    {
+      "failure_mode_id": "cnc.door_interlock",
+      "failure_mode_name": "防护门联锁",
+      "checks": 12,
+      "passed": 10,
+      "pass_rate": 0.8333
+    }
+  ],
+  "recommendations": [
+    {
+      "failure_mode_id": "cnc.spindle_vibration",
+      "action": "先复检主轴振动的未通过点检项，再安排专项检修并复核。"
+    },
+    {
+      "failure_mode_id": "cnc.tool_wear",
+      "action": "先复检刀具磨损的未通过点检项，再安排专项检修并复核。"
+    },
+    {
+      "failure_mode_id": "cnc.guideway_lubrication",
+      "action": "先复检导轨润滑的未通过点检项，再安排专项检修并复核。"
+    },
+    {
+      "failure_mode_id": "cnc.servo_alarm",
+      "action": "先复检伺服报警的未通过点检项，再安排专项检修并复核。"
+    }
+  ],
+  "summary": "本周期共完成 96 次点检，整体通过率 65.62%。高风险故障模式为：主轴振动、刀具磨损、导轨润滑、伺服报警。"
+}

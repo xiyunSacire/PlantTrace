@@ -1,0 +1,27 @@
+{
+  "task_id": "cnc_demo_03_008_manager_summary",
+  "asset_id": "CNC-03",
+  "asset_type": "cnc",
+  "period": {
+    "start": "2026-12-15",
+    "end": "2026-12-21"
+  },
+  "as_of": "2026-12-21",
+  "total_checks": 96,
+  "total_passed": 63,
+  "overall_pass_rate": 0.6562,
+  "high_risk_mode_ids": [
+    "cnc.spindle_vibration",
+    "cnc.tool_wear",
+    "cnc.guideway_lubrication",
+    "cnc.servo_alarm"
+  ],
+  "stable_mode_ids": [
+    "cnc.door_interlock"
+  ],
+  "uncovered_mode_ids": [
+    "cnc.spindle_vibration",
+    "cnc.coolant_pressure",
+    "cnc.tool_wear"
+  ]
+}

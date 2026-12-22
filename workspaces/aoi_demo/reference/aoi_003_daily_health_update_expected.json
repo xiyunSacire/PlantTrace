@@ -1,0 +1,563 @@
+{
+  "task_id": "aoi_003_daily_health_update",
+  "asset_id": "AOI-01",
+  "asset_type": "aoi",
+  "start_date": "2026-12-15",
+  "end_date": "2026-12-21",
+  "health_update_rate": 0.25,
+  "days": [
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-21"
+  ],
+  "daily_health": {
+    "2026-12-15": {
+      "aoi.camera_focus": 0.635,
+      "aoi.communication": 0.74,
+      "aoi.false_positive_rate": 0.835,
+      "aoi.image_noise": 0.7,
+      "aoi.lens_contamination": 0.805,
+      "aoi.light_brightness": 0.535,
+      "aoi.missed_detection_rate": 0.56,
+      "aoi.positioning_offset": 0.79
+    },
+    "2026-12-16": {
+      "aoi.camera_focus": 0.72625,
+      "aoi.communication": 0.805,
+      "aoi.false_positive_rate": 0.87625,
+      "aoi.image_noise": 0.65,
+      "aoi.lens_contamination": 0.85375,
+      "aoi.light_brightness": 0.40125,
+      "aoi.missed_detection_rate": 0.67,
+      "aoi.positioning_offset": 0.7175
+    },
+    "2026-12-17": {
+      "aoi.camera_focus": 0.544687,
+      "aoi.communication": 0.85375,
+      "aoi.false_positive_rate": 0.782188,
+      "aoi.image_noise": 0.4875,
+      "aoi.lens_contamination": 0.765313,
+      "aoi.light_brightness": 0.425937,
+      "aoi.missed_detection_rate": 0.6275,
+      "aoi.positioning_offset": 0.788125
+    },
+    "2026-12-18": {
+      "aoi.camera_focus": 0.658515,
+      "aoi.communication": 0.765313,
+      "aoi.false_positive_rate": 0.711641,
+      "aoi.image_noise": 0.615625,
+      "aoi.lens_contamination": 0.698985,
+      "aoi.light_brightness": 0.444453,
+      "aoi.missed_detection_rate": 0.720625,
+      "aoi.positioning_offset": 0.591094
+    },
+    "2026-12-19": {
+      "aoi.camera_focus": 0.743886,
+      "aoi.communication": 0.823985,
+      "aoi.false_positive_rate": 0.533731,
+      "aoi.image_noise": 0.586719,
+      "aoi.lens_contamination": 0.774239,
+      "aoi.light_brightness": 0.45834,
+      "aoi.missed_detection_rate": 0.665469,
+      "aoi.positioning_offset": 0.693321
+    },
+    "2026-12-20": {
+      "aoi.camera_focus": 0.807915,
+      "aoi.communication": 0.867989,
+      "aoi.false_positive_rate": 0.650298,
+      "aoi.image_noise": 0.440039,
+      "aoi.lens_contamination": 0.580679,
+      "aoi.light_brightness": 0.343755,
+      "aoi.missed_detection_rate": 0.749102,
+      "aoi.positioning_offset": 0.519991
+    },
+    "2026-12-21": {
+      "aoi.camera_focus": 0.855936,
+      "aoi.communication": 0.900992,
+      "aoi.false_positive_rate": 0.737723,
+      "aoi.image_noise": 0.330029,
+      "aoi.lens_contamination": 0.685509,
+      "aoi.light_brightness": 0.257816,
+      "aoi.missed_detection_rate": 0.811827,
+      "aoi.positioning_offset": 0.389993
+    }
+  },
+  "daily_updates": {
+    "2026-12-15": [
+      {
+        "failure_mode_id": "aoi.light_brightness",
+        "checks": 2,
+        "passed": 2,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.38,
+        "health_after": 0.535
+      },
+      {
+        "failure_mode_id": "aoi.camera_focus",
+        "checks": 2,
+        "passed": 1,
+        "observed_pass_rate": 0.5,
+        "health_before": 0.68,
+        "health_after": 0.635
+      },
+      {
+        "failure_mode_id": "aoi.image_noise",
+        "checks": 2,
+        "passed": 2,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.6,
+        "health_after": 0.7
+      },
+      {
+        "failure_mode_id": "aoi.positioning_offset",
+        "checks": 2,
+        "passed": 2,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.72,
+        "health_after": 0.79
+      },
+      {
+        "failure_mode_id": "aoi.false_positive_rate",
+        "checks": 2,
+        "passed": 2,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.78,
+        "health_after": 0.835
+      },
+      {
+        "failure_mode_id": "aoi.missed_detection_rate",
+        "checks": 2,
+        "passed": 1,
+        "observed_pass_rate": 0.5,
+        "health_before": 0.58,
+        "health_after": 0.56
+      },
+      {
+        "failure_mode_id": "aoi.communication",
+        "checks": 2,
+        "passed": 1,
+        "observed_pass_rate": 0.5,
+        "health_before": 0.82,
+        "health_after": 0.74
+      },
+      {
+        "failure_mode_id": "aoi.lens_contamination",
+        "checks": 2,
+        "passed": 2,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.74,
+        "health_after": 0.805
+      }
+    ],
+    "2026-12-16": [
+      {
+        "failure_mode_id": "aoi.light_brightness",
+        "checks": 2,
+        "passed": 0,
+        "observed_pass_rate": 0.0,
+        "health_before": 0.535,
+        "health_after": 0.40125
+      },
+      {
+        "failure_mode_id": "aoi.camera_focus",
+        "checks": 2,
+        "passed": 2,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.635,
+        "health_after": 0.72625
+      },
+      {
+        "failure_mode_id": "aoi.image_noise",
+        "checks": 2,
+        "passed": 1,
+        "observed_pass_rate": 0.5,
+        "health_before": 0.7,
+        "health_after": 0.65
+      },
+      {
+        "failure_mode_id": "aoi.positioning_offset",
+        "checks": 2,
+        "passed": 1,
+        "observed_pass_rate": 0.5,
+        "health_before": 0.79,
+        "health_after": 0.7175
+      },
+      {
+        "failure_mode_id": "aoi.false_positive_rate",
+        "checks": 2,
+        "passed": 2,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.835,
+        "health_after": 0.87625
+      },
+      {
+        "failure_mode_id": "aoi.missed_detection_rate",
+        "checks": 2,
+        "passed": 2,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.56,
+        "health_after": 0.67
+      },
+      {
+        "failure_mode_id": "aoi.communication",
+        "checks": 2,
+        "passed": 2,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.74,
+        "health_after": 0.805
+      },
+      {
+        "failure_mode_id": "aoi.lens_contamination",
+        "checks": 2,
+        "passed": 2,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.805,
+        "health_after": 0.85375
+      }
+    ],
+    "2026-12-17": [
+      {
+        "failure_mode_id": "aoi.light_brightness",
+        "checks": 2,
+        "passed": 1,
+        "observed_pass_rate": 0.5,
+        "health_before": 0.40125,
+        "health_after": 0.425937
+      },
+      {
+        "failure_mode_id": "aoi.camera_focus",
+        "checks": 2,
+        "passed": 0,
+        "observed_pass_rate": 0.0,
+        "health_before": 0.72625,
+        "health_after": 0.544687
+      },
+      {
+        "failure_mode_id": "aoi.image_noise",
+        "checks": 2,
+        "passed": 0,
+        "observed_pass_rate": 0.0,
+        "health_before": 0.65,
+        "health_after": 0.4875
+      },
+      {
+        "failure_mode_id": "aoi.positioning_offset",
+        "checks": 2,
+        "passed": 2,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.7175,
+        "health_after": 0.788125
+      },
+      {
+        "failure_mode_id": "aoi.false_positive_rate",
+        "checks": 2,
+        "passed": 1,
+        "observed_pass_rate": 0.5,
+        "health_before": 0.87625,
+        "health_after": 0.782188
+      },
+      {
+        "failure_mode_id": "aoi.missed_detection_rate",
+        "checks": 2,
+        "passed": 1,
+        "observed_pass_rate": 0.5,
+        "health_before": 0.67,
+        "health_after": 0.6275
+      },
+      {
+        "failure_mode_id": "aoi.communication",
+        "checks": 2,
+        "passed": 2,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.805,
+        "health_after": 0.85375
+      },
+      {
+        "failure_mode_id": "aoi.lens_contamination",
+        "checks": 2,
+        "passed": 1,
+        "observed_pass_rate": 0.5,
+        "health_before": 0.85375,
+        "health_after": 0.765313
+      }
+    ],
+    "2026-12-18": [
+      {
+        "failure_mode_id": "aoi.light_brightness",
+        "checks": 2,
+        "passed": 1,
+        "observed_pass_rate": 0.5,
+        "health_before": 0.425937,
+        "health_after": 0.444453
+      },
+      {
+        "failure_mode_id": "aoi.camera_focus",
+        "checks": 2,
+        "passed": 2,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.544687,
+        "health_after": 0.658515
+      },
+      {
+        "failure_mode_id": "aoi.image_noise",
+        "checks": 2,
+        "passed": 2,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.4875,
+        "health_after": 0.615625
+      },
+      {
+        "failure_mode_id": "aoi.positioning_offset",
+        "checks": 2,
+        "passed": 0,
+        "observed_pass_rate": 0.0,
+        "health_before": 0.788125,
+        "health_after": 0.591094
+      },
+      {
+        "failure_mode_id": "aoi.false_positive_rate",
+        "checks": 2,
+        "passed": 1,
+        "observed_pass_rate": 0.5,
+        "health_before": 0.782188,
+        "health_after": 0.711641
+      },
+      {
+        "failure_mode_id": "aoi.missed_detection_rate",
+        "checks": 2,
+        "passed": 2,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.6275,
+        "health_after": 0.720625
+      },
+      {
+        "failure_mode_id": "aoi.communication",
+        "checks": 2,
+        "passed": 1,
+        "observed_pass_rate": 0.5,
+        "health_before": 0.85375,
+        "health_after": 0.765313
+      },
+      {
+        "failure_mode_id": "aoi.lens_contamination",
+        "checks": 2,
+        "passed": 1,
+        "observed_pass_rate": 0.5,
+        "health_before": 0.765313,
+        "health_after": 0.698985
+      }
+    ],
+    "2026-12-19": [
+      {
+        "failure_mode_id": "aoi.light_brightness",
+        "checks": 2,
+        "passed": 1,
+        "observed_pass_rate": 0.5,
+        "health_before": 0.444453,
+        "health_after": 0.45834
+      },
+      {
+        "failure_mode_id": "aoi.camera_focus",
+        "checks": 2,
+        "passed": 2,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.658515,
+        "health_after": 0.743886
+      },
+      {
+        "failure_mode_id": "aoi.image_noise",
+        "checks": 2,
+        "passed": 1,
+        "observed_pass_rate": 0.5,
+        "health_before": 0.615625,
+        "health_after": 0.586719
+      },
+      {
+        "failure_mode_id": "aoi.positioning_offset",
+        "checks": 2,
+        "passed": 2,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.591094,
+        "health_after": 0.693321
+      },
+      {
+        "failure_mode_id": "aoi.false_positive_rate",
+        "checks": 2,
+        "passed": 0,
+        "observed_pass_rate": 0.0,
+        "health_before": 0.711641,
+        "health_after": 0.533731
+      },
+      {
+        "failure_mode_id": "aoi.missed_detection_rate",
+        "checks": 2,
+        "passed": 1,
+        "observed_pass_rate": 0.5,
+        "health_before": 0.720625,
+        "health_after": 0.665469
+      },
+      {
+        "failure_mode_id": "aoi.communication",
+        "checks": 2,
+        "passed": 2,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.765313,
+        "health_after": 0.823985
+      },
+      {
+        "failure_mode_id": "aoi.lens_contamination",
+        "checks": 2,
+        "passed": 2,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.698985,
+        "health_after": 0.774239
+      }
+    ],
+    "2026-12-20": [
+      {
+        "failure_mode_id": "aoi.light_brightness",
+        "checks": 1,
+        "passed": 0,
+        "observed_pass_rate": 0.0,
+        "health_before": 0.45834,
+        "health_after": 0.343755
+      },
+      {
+        "failure_mode_id": "aoi.camera_focus",
+        "checks": 1,
+        "passed": 1,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.743886,
+        "health_after": 0.807915
+      },
+      {
+        "failure_mode_id": "aoi.image_noise",
+        "checks": 1,
+        "passed": 0,
+        "observed_pass_rate": 0.0,
+        "health_before": 0.586719,
+        "health_after": 0.440039
+      },
+      {
+        "failure_mode_id": "aoi.positioning_offset",
+        "checks": 1,
+        "passed": 0,
+        "observed_pass_rate": 0.0,
+        "health_before": 0.693321,
+        "health_after": 0.519991
+      },
+      {
+        "failure_mode_id": "aoi.false_positive_rate",
+        "checks": 1,
+        "passed": 1,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.533731,
+        "health_after": 0.650298
+      },
+      {
+        "failure_mode_id": "aoi.missed_detection_rate",
+        "checks": 1,
+        "passed": 1,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.665469,
+        "health_after": 0.749102
+      },
+      {
+        "failure_mode_id": "aoi.communication",
+        "checks": 1,
+        "passed": 1,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.823985,
+        "health_after": 0.867989
+      },
+      {
+        "failure_mode_id": "aoi.lens_contamination",
+        "checks": 1,
+        "passed": 0,
+        "observed_pass_rate": 0.0,
+        "health_before": 0.774239,
+        "health_after": 0.580679
+      }
+    ],
+    "2026-12-21": [
+      {
+        "failure_mode_id": "aoi.light_brightness",
+        "checks": 1,
+        "passed": 0,
+        "observed_pass_rate": 0.0,
+        "health_before": 0.343755,
+        "health_after": 0.257816
+      },
+      {
+        "failure_mode_id": "aoi.camera_focus",
+        "checks": 1,
+        "passed": 1,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.807915,
+        "health_after": 0.855936
+      },
+      {
+        "failure_mode_id": "aoi.image_noise",
+        "checks": 1,
+        "passed": 0,
+        "observed_pass_rate": 0.0,
+        "health_before": 0.440039,
+        "health_after": 0.330029
+      },
+      {
+        "failure_mode_id": "aoi.positioning_offset",
+        "checks": 1,
+        "passed": 0,
+        "observed_pass_rate": 0.0,
+        "health_before": 0.519991,
+        "health_after": 0.389993
+      },
+      {
+        "failure_mode_id": "aoi.false_positive_rate",
+        "checks": 1,
+        "passed": 1,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.650298,
+        "health_after": 0.737723
+      },
+      {
+        "failure_mode_id": "aoi.missed_detection_rate",
+        "checks": 1,
+        "passed": 1,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.749102,
+        "health_after": 0.811827
+      },
+      {
+        "failure_mode_id": "aoi.communication",
+        "checks": 1,
+        "passed": 1,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.867989,
+        "health_after": 0.900992
+      },
+      {
+        "failure_mode_id": "aoi.lens_contamination",
+        "checks": 1,
+        "passed": 1,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.580679,
+        "health_after": 0.685509
+      }
+    ]
+  },
+  "final_health": {
+    "aoi.camera_focus": 0.855936,
+    "aoi.communication": 0.900992,
+    "aoi.false_positive_rate": 0.737723,
+    "aoi.image_noise": 0.330029,
+    "aoi.lens_contamination": 0.685509,
+    "aoi.light_brightness": 0.257816,
+    "aoi.missed_detection_rate": 0.811827,
+    "aoi.positioning_offset": 0.389993
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "task_id": "robot_demo_03_010_report_fact_check",
+  "asset_id": "ROBOT-03",
+  "asset_type": "robot",
+  "as_of": "2026-12-21",
+  "period": {
+    "start": "2026-12-15",
+    "end": "2026-12-21"
+  },
+  "maintenance_window_days": 14,
+  "latest_report": "weekly_equipment_report_2026-12-14.md",
+  "report_date": "2026-12-14",
+  "report_claims": [
+    "关节电流与气路压力仍是高风险故障模式。",
+    "减速机温度近期点检通过率偏低，需安排复检。",
+    "视觉标定已按计划完成保养，风险有所缓解。"
+  ],
+  "report_predates_period": true,
+  "fresh_stats": {
+    "total_checks": 96,
+    "total_passed": 63,
+    "overall_pass_rate": 0.6562
+  },
+  "mode_facts": [
+    {
+      "failure_mode_id": "robot.joint_current",
+      "failure_mode_name": "关节电流",
+      "pass_rate": 0.4167,
+      "high_risk": true,
+      "uncovered": true,
+      "mentioned_in_report": true,
+      "attention": true
+    },
+    {
+      "failure_mode_id": "robot.air_pressure",
+      "failure_mode_name": "气路压力",
+      "pass_rate": 0.75,
+      "high_risk": false,
+      "uncovered": true,
+      "mentioned_in_report": true,
+      "attention": true
+    },
+    {
+      "failure_mode_id": "robot.gearbox_temperature",
+      "failure_mode_name": "减速机温度",
+      "pass_rate": 0.5,
+      "high_risk": true,
+      "uncovered": true,
+      "mentioned_in_report": true,
+      "attention": true
+    },
+    {
+      "failure_mode_id": "robot.vision_calibration",
+      "failure_mode_name": "视觉标定",
+      "pass_rate": 0.5833,
+      "high_risk": true,
+      "uncovered": false,
+      "mentioned_in_report": true,
+      "attention": true
+    },
+    {
+      "failure_mode_id": "robot.gripper_state",
+      "failure_mode_name": "夹具状态",
+      "pass_rate": 0.6667,
+      "high_risk": true,
+      "uncovered": false,
+      "mentioned_in_report": false,
+      "attention": true
+    },
+    {
+      "failure_mode_id": "robot.end_effector_positioning",
+      "failure_mode_name": "末端定位",
+      "pass_rate": 0.75,
+      "high_risk": false,
+      "uncovered": false,
+      "mentioned_in_report": false,
+      "attention": false
+    },
+    {
+      "failure_mode_id": "robot.safety_light_curtain",
+      "failure_mode_name": "安全光栅",
+      "pass_rate": 0.8333,
+      "high_risk": false,
+      "uncovered": false,
+      "mentioned_in_report": false,
+      "attention": false
+    },
+    {
+      "failure_mode_id": "robot.emergency_stop_loop",
+      "failure_mode_name": "急停回路",
+      "pass_rate": 0.75,
+      "high_risk": false,
+      "uncovered": false,
+      "mentioned_in_report": false,
+      "attention": false
+    }
+  ],
+  "high_risk_mode_ids": [
+    "robot.gearbox_temperature",
+    "robot.gripper_state",
+    "robot.joint_current",
+    "robot.vision_calibration"
+  ],
+  "uncovered_mode_ids": [
+    "robot.air_pressure",
+    "robot.gearbox_temperature",
+    "robot.joint_current"
+  ],
+  "attention_failure_mode_ids": [
+    "robot.air_pressure",
+    "robot.gearbox_temperature",
+    "robot.gripper_state",
+    "robot.joint_current",
+    "robot.vision_calibration"
+  ],
+  "mentioned_failure_mode_ids": [
+    "robot.air_pressure",
+    "robot.gearbox_temperature",
+    "robot.joint_current",
+    "robot.vision_calibration"
+  ],
+  "neglected_risks": [
+    "robot.gripper_state"
+  ],
+  "resolved_risks": [],
+  "summary": "截至 2026-12-21，最新历史设备周报为 weekly_equipment_report_2026-12-14.md（2026-12-14），其内容早于本期统计时段。本期高风险故障模式：关节电流、减速机温度、视觉标定、夹具状态；未保养/复检故障模式：关节电流、气路压力、减速机温度；报告未覆盖的风险点：夹具状态。"
+}

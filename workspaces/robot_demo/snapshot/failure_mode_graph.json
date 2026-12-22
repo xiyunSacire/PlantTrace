@@ -1,0 +1,107 @@
+{
+  "version": "1.0.0",
+  "asset_type": "robot",
+  "description": "Industrial robot failure mode graph",
+  "nodes": [
+    {
+      "failure_mode_id": "robot.joint_current",
+      "name": "关节电流",
+      "subsystem": "关节驱动",
+      "criticality": 0.16,
+      "prerequisites": [],
+      "check_type": "current"
+    },
+    {
+      "failure_mode_id": "robot.air_pressure",
+      "name": "气路压力",
+      "subsystem": "气动系统",
+      "criticality": 0.1,
+      "prerequisites": [],
+      "check_type": "pressure"
+    },
+    {
+      "failure_mode_id": "robot.gearbox_temperature",
+      "name": "减速机温度",
+      "subsystem": "减速机",
+      "criticality": 0.14,
+      "prerequisites": [
+        "robot.joint_current"
+      ],
+      "check_type": "temperature"
+    },
+    {
+      "failure_mode_id": "robot.vision_calibration",
+      "name": "视觉标定",
+      "subsystem": "视觉系统",
+      "criticality": 0.1,
+      "prerequisites": [],
+      "check_type": "calibration"
+    },
+    {
+      "failure_mode_id": "robot.gripper_state",
+      "name": "夹具状态",
+      "subsystem": "末端执行",
+      "criticality": 0.12,
+      "prerequisites": [
+        "robot.air_pressure"
+      ],
+      "check_type": "clamp"
+    },
+    {
+      "failure_mode_id": "robot.end_effector_positioning",
+      "name": "末端定位",
+      "subsystem": "末端执行",
+      "criticality": 0.14,
+      "prerequisites": [
+        "robot.vision_calibration",
+        "robot.gripper_state"
+      ],
+      "check_type": "positioning"
+    },
+    {
+      "failure_mode_id": "robot.safety_light_curtain",
+      "name": "安全光栅",
+      "subsystem": "安全系统",
+      "criticality": 0.1,
+      "prerequisites": [],
+      "check_type": "light_curtain"
+    },
+    {
+      "failure_mode_id": "robot.emergency_stop_loop",
+      "name": "急停回路",
+      "subsystem": "安全系统",
+      "criticality": 0.14,
+      "prerequisites": [
+        "robot.safety_light_curtain"
+      ],
+      "check_type": "emergency_stop"
+    }
+  ],
+  "edges": [
+    {
+      "from": "robot.joint_current",
+      "to": "robot.gearbox_temperature",
+      "relation": "prerequisite"
+    },
+    {
+      "from": "robot.air_pressure",
+      "to": "robot.gripper_state",
+      "relation": "prerequisite"
+    },
+    {
+      "from": "robot.vision_calibration",
+      "to": "robot.end_effector_positioning",
+      "relation": "prerequisite"
+    },
+    {
+      "from": "robot.gripper_state",
+      "to": "robot.end_effector_positioning",
+      "relation": "prerequisite"
+    },
+    {
+      "from": "robot.safety_light_curtain",
+      "to": "robot.emergency_stop_loop",
+      "relation": "prerequisite"
+    }
+  ]
+}

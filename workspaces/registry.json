@@ -1,0 +1,268 @@
+{
+  "description": "PlantTrace equipment group / asset / workspace registry.",
+  "default_workspace": "cnc_demo",
+  "classes": [
+    {
+      "class_id": "cnc_group",
+      "name": "CNC 设备组",
+      "asset_type": "cnc",
+      "assets": [
+        {
+          "asset_id": "CNC-01",
+          "asset_name": "CNC 加工中心 01",
+          "workspace_id": "cnc_demo"
+        },
+        {
+          "asset_id": "CNC-02",
+          "asset_name": "CNC 加工中心 02",
+          "workspace_id": "cnc_demo_02"
+        },
+        {
+          "asset_id": "CNC-03",
+          "asset_name": "CNC 加工中心 03",
+          "workspace_id": "cnc_demo_03"
+        }
+      ]
+    },
+    {
+      "class_id": "robot_group",
+      "name": "机器人设备组",
+      "asset_type": "robot",
+      "assets": [
+        {
+          "asset_id": "ROBOT-01",
+          "asset_name": "工业机器人 01",
+          "workspace_id": "robot_demo"
+        },
+        {
+          "asset_id": "ROBOT-02",
+          "asset_name": "工业机器人 02",
+          "workspace_id": "robot_demo_02"
+        },
+        {
+          "asset_id": "ROBOT-03",
+          "asset_name": "工业机器人 03",
+          "workspace_id": "robot_demo_03"
+        }
+      ]
+    },
+    {
+      "class_id": "compressor_group",
+      "name": "空压机设备组",
+      "asset_type": "compressor",
+      "assets": [
+        {
+          "asset_id": "COMPRESSOR-01",
+          "asset_name": "空压机 01",
+          "workspace_id": "compressor_demo"
+        },
+        {
+          "asset_id": "COMPRESSOR-02",
+          "asset_name": "空压机 02",
+          "workspace_id": "compressor_demo_02"
+        },
+        {
+          "asset_id": "COMPRESSOR-03",
+          "asset_name": "空压机 03",
+          "workspace_id": "compressor_demo_03"
+        }
+      ]
+    },
+    {
+      "class_id": "conveyor_group",
+      "name": "输送线设备组",
+      "asset_type": "conveyor",
+      "assets": [
+        {
+          "asset_id": "CONVEYOR-01",
+          "asset_name": "自动化输送线 01",
+          "workspace_id": "conveyor_demo"
+        },
+        {
+          "asset_id": "CONVEYOR-02",
+          "asset_name": "自动化输送线 02",
+          "workspace_id": "conveyor_demo_02"
+        },
+        {
+          "asset_id": "CONVEYOR-03",
+          "asset_name": "自动化输送线 03",
+          "workspace_id": "conveyor_demo_03"
+        }
+      ]
+    },
+    {
+      "class_id": "aoi_group",
+      "name": "AOI 设备组",
+      "asset_type": "aoi",
+      "assets": [
+        {
+          "asset_id": "AOI-01",
+          "asset_name": "AOI 视觉检测 01",
+          "workspace_id": "aoi_demo"
+        },
+        {
+          "asset_id": "AOI-02",
+          "asset_name": "AOI 视觉检测 02",
+          "workspace_id": "aoi_demo_02"
+        },
+        {
+          "asset_id": "AOI-03",
+          "asset_name": "AOI 视觉检测 03",
+          "workspace_id": "aoi_demo_03"
+        }
+      ]
+    },
+    {
+      "class_id": "public_ai4i",
+      "name": "公开工业数据样本",
+      "asset_type": "ai4i",
+      "assets": [
+        {
+          "asset_id": "AI4I-01",
+          "asset_name": "AI4I 2020 预测性维护样本",
+          "workspace_id": "ai4i_2020"
+        }
+      ]
+    }
+  ],
+  "workspaces": {
+    "cnc_demo": {
+      "manifest": "workspaces/cnc_demo/workspace_manifest.json",
+      "tasks_dir": "tasks",
+      "reference_dir": "reference",
+      "template": true,
+      "protected": true,
+      "origin": "builtin"
+    },
+    "robot_demo": {
+      "manifest": "workspaces/robot_demo/workspace_manifest.json",
+      "tasks_dir": "workspaces/robot_demo/tasks",
+      "reference_dir": "workspaces/robot_demo/reference",
+      "template": true,
+      "protected": true,
+      "origin": "builtin"
+    },
+    "compressor_demo": {
+      "manifest": "workspaces/compressor_demo/workspace_manifest.json",
+      "tasks_dir": "workspaces/compressor_demo/tasks",
+      "reference_dir": "workspaces/compressor_demo/reference",
+      "template": true,
+      "protected": true,
+      "origin": "builtin"
+    },
+    "conveyor_demo": {
+      "manifest": "workspaces/conveyor_demo/workspace_manifest.json",
+      "tasks_dir": "workspaces/conveyor_demo/tasks",
+      "reference_dir": "workspaces/conveyor_demo/reference",
+      "template": true,
+      "protected": true,
+      "origin": "builtin"
+    },
+    "aoi_demo": {
+      "manifest": "workspaces/aoi_demo/workspace_manifest.json",
+      "tasks_dir": "workspaces/aoi_demo/tasks",
+      "reference_dir": "workspaces/aoi_demo/reference",
+      "template": true,
+      "protected": true,
+      "origin": "builtin"
+    },
+    "cnc_demo_02": {
+      "manifest": "workspaces/cnc_demo_02/workspace_manifest.json",
+      "tasks_dir": "workspaces/cnc_demo_02/tasks",
+      "reference_dir": "workspaces/cnc_demo_02/reference",
+      "template": false,
+      "protected": true,
+      "origin": "derived",
+      "derived_from": "cnc_demo"
+    },
+    "cnc_demo_03": {
+      "manifest": "workspaces/cnc_demo_03/workspace_manifest.json",
+      "tasks_dir": "workspaces/cnc_demo_03/tasks",
+      "reference_dir": "workspaces/cnc_demo_03/reference",
+      "template": false,
+      "protected": true,
+      "origin": "derived",
+      "derived_from": "cnc_demo"
+    },
+    "ai4i_2020": {
+      "manifest": "workspaces/ai4i_2020/workspace_manifest.json",
+      "tasks_dir": "workspaces/ai4i_2020/tasks",
+      "reference_dir": "workspaces/ai4i_2020/reference",
+      "template": false,
+      "protected": true,
+      "origin": "public_ai4i"
+    },
+    "robot_demo_02": {
+      "manifest": "workspaces/robot_demo_02/workspace_manifest.json",
+      "tasks_dir": "workspaces/robot_demo_02/tasks",
+      "reference_dir": "workspaces/robot_demo_02/reference",
+      "template": false,
+      "protected": true,
+      "origin": "derived",
+      "derived_from": "robot_demo"
+    },
+    "robot_demo_03": {
+      "manifest": "workspaces/robot_demo_03/workspace_manifest.json",
+      "tasks_dir": "workspaces/robot_demo_03/tasks",
+      "reference_dir": "workspaces/robot_demo_03/reference",
+      "template": false,
+      "protected": true,
+      "origin": "derived",
+      "derived_from": "robot_demo"
+    },
+    "compressor_demo_02": {
+      "manifest": "workspaces/compressor_demo_02/workspace_manifest.json",
+      "tasks_dir": "workspaces/compressor_demo_02/tasks",
+      "reference_dir": "workspaces/compressor_demo_02/reference",
+      "template": false,
+      "protected": true,
+      "origin": "derived",
+      "derived_from": "compressor_demo"
+    },
+    "compressor_demo_03": {
+      "manifest": "workspaces/compressor_demo_03/workspace_manifest.json",
+      "tasks_dir": "workspaces/compressor_demo_03/tasks",
+      "reference_dir": "workspaces/compressor_demo_03/reference",
+      "template": false,
+      "protected": true,
+      "origin": "derived",
+      "derived_from": "compressor_demo"
+    },
+    "conveyor_demo_02": {
+      "manifest": "workspaces/conveyor_demo_02/workspace_manifest.json",
+      "tasks_dir": "workspaces/conveyor_demo_02/tasks",
+      "reference_dir": "workspaces/conveyor_demo_02/reference",
+      "template": false,
+      "protected": true,
+      "origin": "derived",
+      "derived_from": "conveyor_demo"
+    },
+    "conveyor_demo_03": {
+      "manifest": "workspaces/conveyor_demo_03/workspace_manifest.json",
+      "tasks_dir": "workspaces/conveyor_demo_03/tasks",
+      "reference_dir": "workspaces/conveyor_demo_03/reference",
+      "template": false,
+      "protected": true,
+      "origin": "derived",
+      "derived_from": "conveyor_demo"
+    },
+    "aoi_demo_02": {
+      "manifest": "workspaces/aoi_demo_02/workspace_manifest.json",
+      "tasks_dir": "workspaces/aoi_demo_02/tasks",
+      "reference_dir": "workspaces/aoi_demo_02/reference",
+      "template": false,
+      "protected": true,
+      "origin": "derived",
+      "derived_from": "aoi_demo"
+    },
+    "aoi_demo_03": {
+      "manifest": "workspaces/aoi_demo_03/workspace_manifest.json",
+      "tasks_dir": "workspaces/aoi_demo_03/tasks",
+      "reference_dir": "workspaces/aoi_demo_03/reference",
+      "template": false,
+      "protected": true,
+      "origin": "derived",
+      "derived_from": "aoi_demo"
+    }
+  }
+}

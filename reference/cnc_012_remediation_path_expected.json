@@ -1,0 +1,98 @@
+{
+  "task_id": "cnc_012_remediation_path",
+  "asset_id": "CNC-01",
+  "asset_type": "cnc",
+  "as_of": "2026-12-21",
+  "period": {
+    "start": "2026-12-15",
+    "end": "2026-12-21"
+  },
+  "health_threshold": 0.75,
+  "min_checks_for_risk": 8,
+  "risk_threshold": 0.7,
+  "stable_threshold": 0.8,
+  "high_risk_mode_ids": [
+    "cnc.spindle_vibration",
+    "cnc.tool_wear",
+    "cnc.guideway_lubrication",
+    "cnc.servo_alarm"
+  ],
+  "prerequisite_gap_ids": [
+    "cnc.coolant_pressure",
+    "cnc.spindle_vibration"
+  ],
+  "target_failure_mode_ids": [
+    "cnc.coolant_pressure",
+    "cnc.guideway_lubrication",
+    "cnc.servo_alarm",
+    "cnc.spindle_vibration",
+    "cnc.tool_wear"
+  ],
+  "remediation_sequence": [
+    {
+      "order": 1,
+      "failure_mode_id": "cnc.spindle_vibration",
+      "failure_mode_name": "主轴振动",
+      "reason": "high_risk+prerequisite_gap",
+      "health_index": 0.38,
+      "pass_rate": 0.4167,
+      "criticality": 0.16,
+      "prerequisites": [],
+      "blocked_by": []
+    },
+    {
+      "order": 2,
+      "failure_mode_id": "cnc.tool_wear",
+      "failure_mode_name": "刀具磨损",
+      "reason": "high_risk",
+      "health_index": 0.6,
+      "pass_rate": 0.5,
+      "criticality": 0.14,
+      "prerequisites": [
+        "cnc.spindle_vibration"
+      ],
+      "blocked_by": [
+        "cnc.spindle_vibration"
+      ]
+    },
+    {
+      "order": 3,
+      "failure_mode_id": "cnc.coolant_pressure",
+      "failure_mode_name": "冷却液压力",
+      "reason": "prerequisite_gap",
+      "health_index": 0.68,
+      "pass_rate": 0.75,
+      "criticality": 0.1,
+      "prerequisites": [],
+      "blocked_by": []
+    },
+    {
+      "order": 4,
+      "failure_mode_id": "cnc.servo_alarm",
+      "failure_mode_name": "伺服报警",
+      "reason": "high_risk",
+      "health_index": 0.78,
+      "pass_rate": 0.6667,
+      "criticality": 0.12,
+      "prerequisites": [
+        "cnc.coolant_pressure"
+      ],
+      "blocked_by": [
+        "cnc.coolant_pressure"
+      ]
+    },
+    {
+      "order": 5,
+      "failure_mode_id": "cnc.guideway_lubrication",
+      "failure_mode_name": "导轨润滑",
+      "reason": "high_risk",
+      "health_index": 0.72,
+      "pass_rate": 0.5833,
+      "criticality": 0.1,
+      "prerequisites": [],
+      "blocked_by": []
+    }
+  ],
+  "total_targets": 5,
+  "summary": "共需关注 5 个故障模式（高风险 4 个，前置基础缺口 2 个）。建议处置顺序：主轴振动 → 刀具磨损 → 冷却液压力 → 伺服报警 → 导轨润滑。"
+}

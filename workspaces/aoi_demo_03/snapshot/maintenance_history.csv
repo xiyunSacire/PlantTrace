@@ -1,0 +1,16 @@
+maintenance_id,asset_id,failure_mode_id,performed_date,action,work_order_id,duration_min,note
+CM0001,AOI-03,aoi.light_brightness,2026-11-19,光源亮度校准,WO-M-0001,30,synthetic maintenance record
+CM0002,AOI-03,aoi.light_brightness,2026-11-26,光源亮度校准,WO-M-0002,35,synthetic maintenance record
+CM0003,AOI-03,aoi.light_brightness,2026-11-29,光源亮度校准,WO-M-0003,40,synthetic maintenance record
+CM0004,AOI-03,aoi.camera_focus,2026-11-22,相机焦距调整,WO-M-0004,25,synthetic maintenance record
+CM0005,AOI-03,aoi.camera_focus,2026-12-05,相机焦距调整,WO-M-0005,30,synthetic maintenance record
+CM0006,AOI-03,aoi.image_noise,2026-11-25,图像噪声复检,WO-M-0006,35,synthetic maintenance record
+CM0007,AOI-03,aoi.image_noise,2026-12-06,图像噪声复检,WO-M-0007,40,synthetic maintenance record
+CM0008,AOI-03,aoi.positioning_offset,2026-11-26,定位偏移校准,WO-M-0008,25,synthetic maintenance record
+CM0009,AOI-03,aoi.positioning_offset,2026-12-11,定位偏移校准,WO-M-0009,30,synthetic maintenance record
+CM0010,AOI-03,aoi.false_positive_rate,2026-11-30,误报率复检,WO-M-0010,35,synthetic maintenance record
+CM0011,AOI-03,aoi.false_positive_rate,2026-12-20,误报率复检,WO-M-0011,40,synthetic maintenance record
+CM0012,AOI-03,aoi.missed_detection_rate,2026-12-19,漏检率复检,WO-M-0012,25,synthetic maintenance record
+CM0013,AOI-03,aoi.communication,2026-12-21,通信复检,WO-M-0013,30,synthetic maintenance record
+CM0014,AOI-03,aoi.lens_contamination,2026-12-01,镜头清洁,WO-M-0014,35,synthetic maintenance record
+CM0015,AOI-03,aoi.lens_contamination,2026-12-16,镜头清洁,WO-M-0015,40,synthetic maintenance record

@@ -1,0 +1,65 @@
+{
+  "task_id": "compressor_001_weekly_health_diagnosis",
+  "title": "周度设备健康诊断",
+  "version": "1.0.0",
+  "task_type": "weekly_health_diagnosis",
+  "workspace_id": "compressor_demo",
+  "asset_type": "compressor",
+  "asset_type_label": "空压机",
+  "asset_id": "COMPRESSOR-01",
+  "asset_name": "空压机 01",
+  "difficulty": "easy",
+  "workspace": "workspaces/compressor_demo/snapshot",
+  "provenance": "workspaces/compressor_demo/provenance.json",
+  "license": "CC0-1.0",
+  "data_paths": {
+    "failure_mode_graph": "failure_mode_graph.json",
+    "check_items": "check_items.csv",
+    "logs_dir": "logs",
+    "maintenance_history": "maintenance_history.csv",
+    "asset_profile": "asset_profile.json",
+    "inspection_standard": "inspection_standard/compressor_inspection_standard.md",
+    "reports_dir": "reports",
+    "calendar": "calendar/maintenance_calendar.md",
+    "incoming_logs": "incoming/raw_logs_2026-12-22.jsonl"
+  },
+  "verifier": "verify_weekly_health_diagnosis",
+  "reference": "workspaces/compressor_demo/reference/compressor_001_weekly_health_diagnosis_expected.json",
+  "allowed_modified": [],
+  "source": {
+    "type": "synthetic",
+    "license": "CC0-1.0",
+    "provenance": "workspaces/compressor_demo/provenance.json"
+  },
+  "period": {
+    "start": "2026-12-15",
+    "end": "2026-12-21"
+  },
+  "min_checks_for_risk": 8,
+  "risk_threshold": 0.7,
+  "stable_threshold": 0.8,
+  "required_outputs": [
+    "outputs/weekly_health_diagnosis.json"
+  ],
+  "context_files": [
+    "failure_mode_graph.json",
+    "check_items.csv",
+    "logs/2026-12-15.jsonl",
+    "logs/2026-12-16.jsonl",
+    "logs/2026-12-17.jsonl",
+    "logs/2026-12-18.jsonl",
+    "logs/2026-12-19.jsonl",
+    "logs/2026-12-20.jsonl",
+    "logs/2026-12-21.jsonl"
+  ],
+  "instruction": "你是空压机设备健康分析助手。读取 failure_mode_graph、check_items 和 2026-12-15 至 2026-12-21 的日志，只使用该时段数据，不要使用历史报告中的旧结论。统计每个故障模式的 checks、passed、pass_rate、failed_count；将 checks>=8 且 pass_rate<0.7 的故障模式标为 high_risk，按 pass_rate 升序、failed_count 降序、failure_mode_id 升序排序；将 pass_rate>=0.8 的故障模式标为 stable；每个 high_risk 给出 evidence_dates（该故障模式未通过点检日志的日期去重后升序）和 reason；给出 recommendations（覆盖每个 high_risk failure mode）。输出到 outputs/weekly_health_diagnosis.json，包含 task_id、asset_id、asset_type、period、total_checks、total_passed、overall_pass_rate、mode_stats、high_risk_modes、stable_modes、recommendations、summary。",
+  "scoring": {
+    "risk_rule": "checks>=8 and pass_rate<0.7",
+    "stable_rule": "pass_rate>=0.8",
+    "risk_order": [
+      "pass_rate asc",
+      "failed_count desc",
+      "failure_mode_id asc"
+    ]
+  }
+}

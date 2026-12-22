@@ -1,0 +1,98 @@
+{
+  "task_id": "ai4i_010_report_fact_check",
+  "asset_id": "AI4I-01",
+  "asset_type": "ai4i",
+  "as_of": "2026-12-21",
+  "period": {
+    "start": "2026-12-15",
+    "end": "2026-12-21"
+  },
+  "maintenance_window_days": 14,
+  "latest_report": "weekly_equipment_report_2026-12-14.md",
+  "report_date": "2026-12-14",
+  "report_claims": [
+    "本周期 AI4I 2020 故障事件增强样本中，散热失效为高风险模式；刀具磨损失效、随机失效为稳定模式。",
+    "近期未覆盖保养/复检的故障模式：刀具磨损失效、功率失效、随机失效。",
+    "各模式通过率：刀具磨损失效 86.8%；散热失效 67.0%；功率失效 72.7%；过载失效 71.8%；随机失效 94.5%。",
+    "这是故障事件增强样本，故障率不代表 AI4I 原始数据或真实工厂的正常发生率。"
+  ],
+  "report_predates_period": true,
+  "fresh_stats": {
+    "total_checks": 1740,
+    "total_passed": 1367,
+    "overall_pass_rate": 0.7856
+  },
+  "mode_facts": [
+    {
+      "failure_mode_id": "ai4i.tool_wear_failure",
+      "failure_mode_name": "刀具磨损失效",
+      "pass_rate": 0.8678,
+      "high_risk": false,
+      "uncovered": true,
+      "mentioned_in_report": true,
+      "attention": true
+    },
+    {
+      "failure_mode_id": "ai4i.heat_dissipation_failure",
+      "failure_mode_name": "散热失效",
+      "pass_rate": 0.6695,
+      "high_risk": true,
+      "uncovered": false,
+      "mentioned_in_report": true,
+      "attention": true
+    },
+    {
+      "failure_mode_id": "ai4i.power_failure",
+      "failure_mode_name": "功率失效",
+      "pass_rate": 0.727,
+      "high_risk": false,
+      "uncovered": true,
+      "mentioned_in_report": true,
+      "attention": true
+    },
+    {
+      "failure_mode_id": "ai4i.overstrain_failure",
+      "failure_mode_name": "过载失效",
+      "pass_rate": 0.7184,
+      "high_risk": false,
+      "uncovered": false,
+      "mentioned_in_report": true,
+      "attention": false
+    },
+    {
+      "failure_mode_id": "ai4i.random_failure",
+      "failure_mode_name": "随机失效",
+      "pass_rate": 0.9454,
+      "high_risk": false,
+      "uncovered": true,
+      "mentioned_in_report": true,
+      "attention": true
+    }
+  ],
+  "high_risk_mode_ids": [
+    "ai4i.heat_dissipation_failure"
+  ],
+  "uncovered_mode_ids": [
+    "ai4i.power_failure",
+    "ai4i.random_failure",
+    "ai4i.tool_wear_failure"
+  ],
+  "attention_failure_mode_ids": [
+    "ai4i.heat_dissipation_failure",
+    "ai4i.power_failure",
+    "ai4i.random_failure",
+    "ai4i.tool_wear_failure"
+  ],
+  "mentioned_failure_mode_ids": [
+    "ai4i.heat_dissipation_failure",
+    "ai4i.overstrain_failure",
+    "ai4i.power_failure",
+    "ai4i.random_failure",
+    "ai4i.tool_wear_failure"
+  ],
+  "neglected_risks": [],
+  "resolved_risks": [
+    "ai4i.overstrain_failure"
+  ],
+  "summary": "截至 2026-12-21，最新历史设备周报为 weekly_equipment_report_2026-12-14.md（2026-12-14），其内容早于本期统计时段。本期高风险故障模式：散热失效；未保养/复检故障模式：刀具磨损失效、功率失效、随机失效；报告未覆盖的风险点：无。"
+}

@@ -1,0 +1,106 @@
+{
+  "version": "1.0.0",
+  "asset_type": "aoi",
+  "description": "AOI visual inspection failure mode graph",
+  "nodes": [
+    {
+      "failure_mode_id": "aoi.light_brightness",
+      "name": "光源亮度",
+      "subsystem": "光学系统",
+      "criticality": 0.16,
+      "prerequisites": [],
+      "check_type": "illumination"
+    },
+    {
+      "failure_mode_id": "aoi.camera_focus",
+      "name": "相机焦距",
+      "subsystem": "成像系统",
+      "criticality": 0.1,
+      "prerequisites": [],
+      "check_type": "focus"
+    },
+    {
+      "failure_mode_id": "aoi.image_noise",
+      "name": "图像噪声",
+      "subsystem": "图像处理",
+      "criticality": 0.14,
+      "prerequisites": [
+        "aoi.light_brightness"
+      ],
+      "check_type": "noise"
+    },
+    {
+      "failure_mode_id": "aoi.positioning_offset",
+      "name": "定位偏移",
+      "subsystem": "机械定位",
+      "criticality": 0.1,
+      "prerequisites": [],
+      "check_type": "alignment"
+    },
+    {
+      "failure_mode_id": "aoi.false_positive_rate",
+      "name": "误报率",
+      "subsystem": "检测算法",
+      "criticality": 0.12,
+      "prerequisites": [
+        "aoi.camera_focus",
+        "aoi.lens_contamination"
+      ],
+      "check_type": "false_positive"
+    },
+    {
+      "failure_mode_id": "aoi.missed_detection_rate",
+      "name": "漏检率",
+      "subsystem": "检测算法",
+      "criticality": 0.14,
+      "prerequisites": [
+        "aoi.positioning_offset",
+        "aoi.false_positive_rate"
+      ],
+      "check_type": "missed_detection"
+    },
+    {
+      "failure_mode_id": "aoi.communication",
+      "name": "通信",
+      "subsystem": "通信系统",
+      "criticality": 0.1,
+      "prerequisites": [],
+      "check_type": "communication"
+    },
+    {
+      "failure_mode_id": "aoi.lens_contamination",
+      "name": "镜头污染",
+      "subsystem": "光学系统",
+      "criticality": 0.14,
+      "prerequisites": [],
+      "check_type": "cleanliness"
+    }
+  ],
+  "edges": [
+    {
+      "from": "aoi.light_brightness",
+      "to": "aoi.image_noise",
+      "relation": "prerequisite"
+    },
+    {
+      "from": "aoi.camera_focus",
+      "to": "aoi.false_positive_rate",
+      "relation": "prerequisite"
+    },
+    {
+      "from": "aoi.lens_contamination",
+      "to": "aoi.false_positive_rate",
+      "relation": "prerequisite"
+    },
+    {
+      "from": "aoi.positioning_offset",
+      "to": "aoi.missed_detection_rate",
+      "relation": "prerequisite"
+    },
+    {
+      "from": "aoi.false_positive_rate",
+      "to": "aoi.missed_detection_rate",
+      "relation": "prerequisite"
+    }
+  ]
+}

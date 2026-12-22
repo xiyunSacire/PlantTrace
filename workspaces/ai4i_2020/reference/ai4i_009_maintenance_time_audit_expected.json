@@ -1,0 +1,152 @@
+{
+  "task_id": "ai4i_009_maintenance_time_audit",
+  "asset_id": "AI4I-01",
+  "asset_type": "ai4i",
+  "period": {
+    "start": "2026-12-15",
+    "end": "2026-12-21"
+  },
+  "total_checks": 1740,
+  "total_passed": 1367,
+  "overall_pass_rate": 0.7856,
+  "total_duration_sec": 139344,
+  "total_duration_minutes": 2322.4,
+  "avg_duration_per_check_sec": 80.1,
+  "mode_time": [
+    {
+      "failure_mode_id": "ai4i.tool_wear_failure",
+      "failure_mode_name": "刀具磨损失效",
+      "checks": 348,
+      "passed": 302,
+      "pass_rate": 0.8678,
+      "total_duration_sec": 27945,
+      "avg_duration_sec": 80.3,
+      "seconds_per_pass": 92.5,
+      "time_share": 0.2005
+    },
+    {
+      "failure_mode_id": "ai4i.heat_dissipation_failure",
+      "failure_mode_name": "散热失效",
+      "checks": 348,
+      "passed": 233,
+      "pass_rate": 0.6695,
+      "total_duration_sec": 27684,
+      "avg_duration_sec": 79.6,
+      "seconds_per_pass": 118.8,
+      "time_share": 0.1987
+    },
+    {
+      "failure_mode_id": "ai4i.power_failure",
+      "failure_mode_name": "功率失效",
+      "checks": 348,
+      "passed": 253,
+      "pass_rate": 0.727,
+      "total_duration_sec": 28257,
+      "avg_duration_sec": 81.2,
+      "seconds_per_pass": 111.7,
+      "time_share": 0.2028
+    },
+    {
+      "failure_mode_id": "ai4i.overstrain_failure",
+      "failure_mode_name": "过载失效",
+      "checks": 348,
+      "passed": 250,
+      "pass_rate": 0.7184,
+      "total_duration_sec": 27993,
+      "avg_duration_sec": 80.4,
+      "seconds_per_pass": 112.0,
+      "time_share": 0.2009
+    },
+    {
+      "failure_mode_id": "ai4i.random_failure",
+      "failure_mode_name": "随机失效",
+      "checks": 348,
+      "passed": 329,
+      "pass_rate": 0.9454,
+      "total_duration_sec": 27465,
+      "avg_duration_sec": 78.9,
+      "seconds_per_pass": 83.5,
+      "time_share": 0.1971
+    }
+  ],
+  "day_duration": [
+    {
+      "date": "2026-12-15",
+      "checks": 250,
+      "passed": 197,
+      "pass_rate": 0.788,
+      "total_duration_sec": 20615,
+      "avg_duration_sec": 82.5
+    },
+    {
+      "date": "2026-12-16",
+      "checks": 250,
+      "passed": 199,
+      "pass_rate": 0.796,
+      "total_duration_sec": 19718,
+      "avg_duration_sec": 78.9
+    },
+    {
+      "date": "2026-12-17",
+      "checks": 250,
+      "passed": 197,
+      "pass_rate": 0.788,
+      "total_duration_sec": 19782,
+      "avg_duration_sec": 79.1
+    },
+    {
+      "date": "2026-12-18",
+      "checks": 245,
+      "passed": 191,
+      "pass_rate": 0.7796,
+      "total_duration_sec": 19436,
+      "avg_duration_sec": 79.3
+    },
+    {
+      "date": "2026-12-19",
+      "checks": 250,
+      "passed": 195,
+      "pass_rate": 0.78,
+      "total_duration_sec": 19632,
+      "avg_duration_sec": 78.5
+    },
+    {
+      "date": "2026-12-20",
+      "checks": 250,
+      "passed": 196,
+      "pass_rate": 0.784,
+      "total_duration_sec": 20483,
+      "avg_duration_sec": 81.9
+    },
+    {
+      "date": "2026-12-21",
+      "checks": 245,
+      "passed": 192,
+      "pass_rate": 0.7837,
+      "total_duration_sec": 19678,
+      "avg_duration_sec": 80.3
+    }
+  ],
+  "slow_modes": [],
+  "slow_and_high_risk": [],
+  "slowest_mode": {
+    "failure_mode_id": "ai4i.power_failure",
+    "failure_mode_name": "功率失效",
+    "avg_duration_sec": 81.2
+  },
+  "fastest_mode": {
+    "failure_mode_id": "ai4i.random_failure",
+    "failure_mode_name": "随机失效",
+    "avg_duration_sec": 78.9
+  },
+  "maintenance_minutes_by_mode": {
+    "ai4i.tool_wear_failure": 75,
+    "ai4i.heat_dissipation_failure": 65,
+    "ai4i.power_failure": 70,
+    "ai4i.overstrain_failure": 75,
+    "ai4i.random_failure": 65
+  },
+  "maintenance_sessions": 10,
+  "maintenance_minutes_total": 350,
+  "summary": "本周期共完成 1740 次点检，累计用时 2322.4 分钟，平均每次点检 80.1 秒；用时最长的故障模式是功率失效（平均 81.2 秒）。"
+}

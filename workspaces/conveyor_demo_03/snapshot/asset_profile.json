@@ -1,0 +1,22 @@
+{
+  "asset_id": "CONVEYOR-03",
+  "asset_name": "自动化输送线 03",
+  "asset_type": "conveyor",
+  "line_id": "LINE-CONV-03",
+  "model": "CV-1200",
+  "audit_title": "客户审核 / 年度保养（自动化输送线 03）",
+  "last_updated": "2026-12-21",
+  "preferred_maintenance_minutes_per_day": 35,
+  "health_index": {
+    "conveyor.belt_deviation": 0.36,
+    "conveyor.photoelectric_detection": 0.66,
+    "conveyor.motor_temperature": 0.58,
+    "conveyor.bearing_vibration": 0.7,
+    "conveyor.material_blockage": 0.76,
+    "conveyor.tension": 0.56,
+    "conveyor.emergency_stop": 0.8,
+    "conveyor.vfd_alarm": 0.72
+  },
+  "history": [],
+  "notes": "Synthetic Conveyor equipment profile; no real production or employee data."
+}

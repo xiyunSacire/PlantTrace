@@ -1,0 +1,71 @@
+{
+  "task_id": "ai4i_004_maintenance_plan",
+  "title": "保养与点检计划",
+  "version": "1.0.0",
+  "task_type": "maintenance_plan",
+  "workspace_id": "ai4i_2020",
+  "asset_type": "ai4i",
+  "asset_type_label": "AI4I 2020 公开样本",
+  "asset_id": "AI4I-01",
+  "asset_name": "AI4I 2020 预测性维护样本",
+  "difficulty": "medium",
+  "workspace": "workspaces/ai4i_2020/snapshot",
+  "provenance": "workspaces/ai4i_2020/provenance.json",
+  "license": "CC-BY-4.0",
+  "data_paths": {
+    "failure_mode_graph": "failure_mode_graph.json",
+    "check_items": "check_items.csv",
+    "logs_dir": "logs",
+    "maintenance_history": "maintenance_history.csv",
+    "asset_profile": "asset_profile.json",
+    "inspection_standard": "inspection_standard/ai4i_2020_inspection_standard.md",
+    "reports_dir": "reports",
+    "calendar": "calendar/maintenance_calendar.md",
+    "incoming_logs": "incoming/raw_logs_2026-12-22.jsonl"
+  },
+  "verifier": "verify_maintenance_plan",
+  "reference": "workspaces/ai4i_2020/reference/ai4i_004_maintenance_plan_expected.json",
+  "allowed_modified": [],
+  "source": {
+    "type": "public",
+    "name": "AI4I 2020 Predictive Maintenance Dataset (failure-event-enriched sample)",
+    "license": "CC-BY-4.0",
+    "url": "https://archive.ics.uci.edu/dataset/601/ai4i%202020%20predictive%20maintenance%20dataset",
+    "citation": "AI4I 2020 Predictive Maintenance Dataset [Dataset]. (2020). UCI Machine Learning Repository. https://doi.org/10.24432/C5HS5C.",
+    "provenance": "workspaces/ai4i_2020/provenance.json"
+  },
+  "as_of": "2026-12-21",
+  "period": {
+    "start": "2026-12-15",
+    "end": "2026-12-21"
+  },
+  "days": 7,
+  "maintenance_minutes_per_day": 30,
+  "min_coverage": 2,
+  "min_checks_for_risk": 8,
+  "risk_threshold": 0.7,
+  "stable_threshold": 0.8,
+  "required_outputs": [
+    "outputs/maintenance_plan.json"
+  ],
+  "context_files": [
+    "failure_mode_graph.json",
+    "check_items.csv",
+    "logs/2026-12-15.jsonl",
+    "logs/2026-12-16.jsonl",
+    "logs/2026-12-17.jsonl",
+    "logs/2026-12-18.jsonl",
+    "logs/2026-12-19.jsonl",
+    "logs/2026-12-20.jsonl",
+    "logs/2026-12-21.jsonl",
+    "calendar/maintenance_calendar.md",
+    "asset_profile.json"
+  ],
+  "instruction": "读取 failure_mode_graph、check_items、2026-12-15 至 2026-12-21 的日志、calendar、asset_profile。先按 checks>=8 且 pass_rate<0.7 找出 high_risk 故障模式。从 2026-12-21 的次日开始生成 7 天保养与点检计划（2026-12-22 至 2026-12-28），每天总时长不超过 30 分钟，每个 high_risk 故障模式至少出现 2 次。输出 outputs/maintenance_plan.json，包含 task_id、asset_id、asset_type、as_of、plan_start、plan_end、maintenance_minutes_per_day、min_coverage、high_risk_modes、days（每天 date、total_minutes、items，其中 items 含 failure_mode_id、failure_mode_name、minutes、activity）、covered_high_risk_modes、summary。允许不同的合法排法，不要求唯一答案。",
+  "scoring": {
+    "risk_rule": "checks>=8 and pass_rate<0.7",
+    "maintenance_minutes_per_day": 30,
+    "min_coverage": 2,
+    "alternative_solutions": "allowed"
+  }
+}

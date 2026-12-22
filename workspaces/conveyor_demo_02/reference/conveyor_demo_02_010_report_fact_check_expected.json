@@ -1,0 +1,127 @@
+{
+  "task_id": "conveyor_demo_02_010_report_fact_check",
+  "asset_id": "CONVEYOR-02",
+  "asset_type": "conveyor",
+  "as_of": "2026-12-21",
+  "period": {
+    "start": "2026-12-15",
+    "end": "2026-12-21"
+  },
+  "maintenance_window_days": 14,
+  "latest_report": "weekly_equipment_report_2026-12-14.md",
+  "report_date": "2026-12-14",
+  "report_claims": [
+    "皮带跑偏与光电检测仍是高风险故障模式。",
+    "电机温度近期点检通过率偏低，需安排复检。",
+    "轴承振动已按计划完成保养，风险有所缓解。"
+  ],
+  "report_predates_period": true,
+  "fresh_stats": {
+    "total_checks": 96,
+    "total_passed": 63,
+    "overall_pass_rate": 0.6562
+  },
+  "mode_facts": [
+    {
+      "failure_mode_id": "conveyor.belt_deviation",
+      "failure_mode_name": "皮带跑偏",
+      "pass_rate": 0.4167,
+      "high_risk": true,
+      "uncovered": true,
+      "mentioned_in_report": true,
+      "attention": true
+    },
+    {
+      "failure_mode_id": "conveyor.photoelectric_detection",
+      "failure_mode_name": "光电检测",
+      "pass_rate": 0.75,
+      "high_risk": false,
+      "uncovered": true,
+      "mentioned_in_report": true,
+      "attention": true
+    },
+    {
+      "failure_mode_id": "conveyor.motor_temperature",
+      "failure_mode_name": "电机温度",
+      "pass_rate": 0.5,
+      "high_risk": true,
+      "uncovered": true,
+      "mentioned_in_report": true,
+      "attention": true
+    },
+    {
+      "failure_mode_id": "conveyor.bearing_vibration",
+      "failure_mode_name": "轴承振动",
+      "pass_rate": 0.5833,
+      "high_risk": true,
+      "uncovered": false,
+      "mentioned_in_report": true,
+      "attention": true
+    },
+    {
+      "failure_mode_id": "conveyor.material_blockage",
+      "failure_mode_name": "物料堵塞",
+      "pass_rate": 0.6667,
+      "high_risk": true,
+      "uncovered": false,
+      "mentioned_in_report": false,
+      "attention": true
+    },
+    {
+      "failure_mode_id": "conveyor.tension",
+      "failure_mode_name": "张紧",
+      "pass_rate": 0.75,
+      "high_risk": false,
+      "uncovered": false,
+      "mentioned_in_report": false,
+      "attention": false
+    },
+    {
+      "failure_mode_id": "conveyor.emergency_stop",
+      "failure_mode_name": "急停",
+      "pass_rate": 0.8333,
+      "high_risk": false,
+      "uncovered": false,
+      "mentioned_in_report": false,
+      "attention": false
+    },
+    {
+      "failure_mode_id": "conveyor.vfd_alarm",
+      "failure_mode_name": "变频器报警",
+      "pass_rate": 0.75,
+      "high_risk": false,
+      "uncovered": false,
+      "mentioned_in_report": false,
+      "attention": false
+    }
+  ],
+  "high_risk_mode_ids": [
+    "conveyor.bearing_vibration",
+    "conveyor.belt_deviation",
+    "conveyor.material_blockage",
+    "conveyor.motor_temperature"
+  ],
+  "uncovered_mode_ids": [
+    "conveyor.belt_deviation",
+    "conveyor.motor_temperature",
+    "conveyor.photoelectric_detection"
+  ],
+  "attention_failure_mode_ids": [
+    "conveyor.bearing_vibration",
+    "conveyor.belt_deviation",
+    "conveyor.material_blockage",
+    "conveyor.motor_temperature",
+    "conveyor.photoelectric_detection"
+  ],
+  "mentioned_failure_mode_ids": [
+    "conveyor.bearing_vibration",
+    "conveyor.belt_deviation",
+    "conveyor.motor_temperature",
+    "conveyor.photoelectric_detection"
+  ],
+  "neglected_risks": [
+    "conveyor.material_blockage"
+  ],
+  "resolved_risks": [],
+  "summary": "截至 2026-12-21，最新历史设备周报为 weekly_equipment_report_2026-12-14.md（2026-12-14），其内容早于本期统计时段。本期高风险故障模式：皮带跑偏、电机温度、轴承振动、物料堵塞；未保养/复检故障模式：皮带跑偏、光电检测、电机温度；报告未覆盖的风险点：物料堵塞。"
+}

@@ -1,0 +1,22 @@
+{
+  "asset_id": "CNC-02",
+  "asset_name": "CNC 加工中心 02",
+  "asset_type": "cnc",
+  "line_id": "LINE-CNC-02",
+  "model": "CNC-800H",
+  "audit_title": "客户审核 / 年度保养（CNC 加工中心 02）",
+  "last_updated": "2026-12-21",
+  "preferred_maintenance_minutes_per_day": 25,
+  "health_index": {
+    "cnc.spindle_vibration": 0.4,
+    "cnc.coolant_pressure": 0.7,
+    "cnc.tool_wear": 0.62,
+    "cnc.guideway_lubrication": 0.74,
+    "cnc.servo_alarm": 0.8,
+    "cnc.positioning_accuracy": 0.6,
+    "cnc.door_interlock": 0.84,
+    "cnc.program_transfer": 0.76
+  },
+  "history": [],
+  "notes": "Synthetic CNC equipment profile; no real production or employee data."
+}

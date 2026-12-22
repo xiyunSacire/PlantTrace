@@ -1,0 +1,11 @@
+maintenance_id,asset_id,failure_mode_id,performed_date,action,work_order_id,duration_min,note
+AIM0001,AI4I-01,ai4i.tool_wear_failure,2026-10-20,更换磨损刀具并复核刀具寿命,WO-AIM-0001,35,synthetic maintenance overlay for the public AI4I sample
+AIM0002,AI4I-01,ai4i.tool_wear_failure,2026-11-20,更换磨损刀具并复核刀具寿命,WO-AIM-0002,40,synthetic maintenance overlay for the public AI4I sample
+AIM0003,AI4I-01,ai4i.heat_dissipation_failure,2026-11-26,检查冷却回路与散热器状态,WO-AIM-0003,30,synthetic maintenance overlay for the public AI4I sample
+AIM0004,AI4I-01,ai4i.heat_dissipation_failure,2026-12-19,检查冷却回路与散热器状态,WO-AIM-0004,35,synthetic maintenance overlay for the public AI4I sample
+AIM0005,AI4I-01,ai4i.power_failure,2026-11-18,检查驱动电源与功率回路,WO-AIM-0005,40,synthetic maintenance overlay for the public AI4I sample
+AIM0006,AI4I-01,ai4i.power_failure,2026-12-03,检查驱动电源与功率回路,WO-AIM-0006,30,synthetic maintenance overlay for the public AI4I sample
+AIM0007,AI4I-01,ai4i.overstrain_failure,2026-11-28,复核负载与传动扭矩并安排检修,WO-AIM-0007,35,synthetic maintenance overlay for the public AI4I sample
+AIM0008,AI4I-01,ai4i.overstrain_failure,2026-12-16,复核负载与传动扭矩并安排检修,WO-AIM-0008,40,synthetic maintenance overlay for the public AI4I sample
+AIM0009,AI4I-01,ai4i.random_failure,2026-10-28,按随机失效预案复核并加强点检,WO-AIM-0009,30,synthetic maintenance overlay for the public AI4I sample
+AIM0010,AI4I-01,ai4i.random_failure,2026-11-28,按随机失效预案复核并加强点检,WO-AIM-0010,35,synthetic maintenance overlay for the public AI4I sample

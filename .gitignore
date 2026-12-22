@@ -1,0 +1,33 @@
+# generated runs and exports
+runs/
+exports/
+
+# test scratch / recovery artifacts
+tests/_tmp/
+tests/_acl-recovery/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Local secrets (do not commit API keys)
+.env
+.env.*
+*.env
+
+# Local auth database (users, sessions, audit)
+.planttrace/
+
+# Local scratch / downloads / caches
+.dsh-scripts/
+.dsh/
+cache_planttrace/
+dataflow_cache*/
+
+# Packaging / build caches
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+workspaces/_deleted/

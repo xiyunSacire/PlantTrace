@@ -1,0 +1,63 @@
+{
+  "task_id": "aoi_demo_02_002_coverage_gap",
+  "asset_id": "AOI-02",
+  "asset_type": "aoi",
+  "as_of": "2026-12-21",
+  "maintenance_window_days": 14,
+  "uncovered_modes": [
+    {
+      "failure_mode_id": "aoi.light_brightness",
+      "failure_mode_name": "光源亮度",
+      "last_performed": "2026-11-27",
+      "days_since_maintenance": 24,
+      "priority": "high"
+    },
+    {
+      "failure_mode_id": "aoi.camera_focus",
+      "failure_mode_name": "相机焦距",
+      "last_performed": "2026-12-03",
+      "days_since_maintenance": 18,
+      "priority": "medium"
+    },
+    {
+      "failure_mode_id": "aoi.image_noise",
+      "failure_mode_name": "图像噪声",
+      "last_performed": "2026-12-04",
+      "days_since_maintenance": 17,
+      "priority": "medium"
+    }
+  ],
+  "covered_modes": [
+    {
+      "failure_mode_id": "aoi.communication",
+      "failure_mode_name": "通信",
+      "last_performed": "2026-12-19",
+      "days_since_maintenance": 2
+    },
+    {
+      "failure_mode_id": "aoi.false_positive_rate",
+      "failure_mode_name": "误报率",
+      "last_performed": "2026-12-18",
+      "days_since_maintenance": 3
+    },
+    {
+      "failure_mode_id": "aoi.lens_contamination",
+      "failure_mode_name": "镜头污染",
+      "last_performed": "2026-12-14",
+      "days_since_maintenance": 7
+    },
+    {
+      "failure_mode_id": "aoi.missed_detection_rate",
+      "failure_mode_name": "漏检率",
+      "last_performed": "2026-12-17",
+      "days_since_maintenance": 4
+    },
+    {
+      "failure_mode_id": "aoi.positioning_offset",
+      "failure_mode_name": "定位偏移",
+      "last_performed": "2026-12-09",
+      "days_since_maintenance": 12
+    }
+  ],
+  "summary": "截至 2026-12-21，最近 14 天内有保养/复检记录的故障模式 5 个，未覆盖点检项 3 个：光源亮度、相机焦距、图像噪声。"
+}

@@ -1,0 +1,63 @@
+{
+  "task_id": "conveyor_demo_02_002_coverage_gap",
+  "asset_id": "CONVEYOR-02",
+  "asset_type": "conveyor",
+  "as_of": "2026-12-21",
+  "maintenance_window_days": 14,
+  "uncovered_modes": [
+    {
+      "failure_mode_id": "conveyor.belt_deviation",
+      "failure_mode_name": "皮带跑偏",
+      "last_performed": "2026-11-27",
+      "days_since_maintenance": 24,
+      "priority": "high"
+    },
+    {
+      "failure_mode_id": "conveyor.photoelectric_detection",
+      "failure_mode_name": "光电检测",
+      "last_performed": "2026-12-03",
+      "days_since_maintenance": 18,
+      "priority": "medium"
+    },
+    {
+      "failure_mode_id": "conveyor.motor_temperature",
+      "failure_mode_name": "电机温度",
+      "last_performed": "2026-12-04",
+      "days_since_maintenance": 17,
+      "priority": "medium"
+    }
+  ],
+  "covered_modes": [
+    {
+      "failure_mode_id": "conveyor.bearing_vibration",
+      "failure_mode_name": "轴承振动",
+      "last_performed": "2026-12-09",
+      "days_since_maintenance": 12
+    },
+    {
+      "failure_mode_id": "conveyor.emergency_stop",
+      "failure_mode_name": "急停",
+      "last_performed": "2026-12-19",
+      "days_since_maintenance": 2
+    },
+    {
+      "failure_mode_id": "conveyor.material_blockage",
+      "failure_mode_name": "物料堵塞",
+      "last_performed": "2026-12-18",
+      "days_since_maintenance": 3
+    },
+    {
+      "failure_mode_id": "conveyor.tension",
+      "failure_mode_name": "张紧",
+      "last_performed": "2026-12-17",
+      "days_since_maintenance": 4
+    },
+    {
+      "failure_mode_id": "conveyor.vfd_alarm",
+      "failure_mode_name": "变频器报警",
+      "last_performed": "2026-12-14",
+      "days_since_maintenance": 7
+    }
+  ],
+  "summary": "截至 2026-12-21，最近 14 天内有保养/复检记录的故障模式 5 个，未覆盖点检项 3 个：皮带跑偏、光电检测、电机温度。"
+}

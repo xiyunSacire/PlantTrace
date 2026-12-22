@@ -1,0 +1,63 @@
+{
+  "task_id": "compressor_demo_03_002_coverage_gap",
+  "asset_id": "COMPRESSOR-03",
+  "asset_type": "compressor",
+  "as_of": "2026-12-21",
+  "maintenance_window_days": 14,
+  "uncovered_modes": [
+    {
+      "failure_mode_id": "compressor.exhaust_temperature",
+      "failure_mode_name": "排气温度",
+      "last_performed": "2026-11-29",
+      "days_since_maintenance": 22,
+      "priority": "high"
+    },
+    {
+      "failure_mode_id": "compressor.oil_pressure",
+      "failure_mode_name": "油压",
+      "last_performed": "2026-12-05",
+      "days_since_maintenance": 16,
+      "priority": "medium"
+    },
+    {
+      "failure_mode_id": "compressor.motor_current",
+      "failure_mode_name": "电机电流",
+      "last_performed": "2026-12-06",
+      "days_since_maintenance": 15,
+      "priority": "medium"
+    }
+  ],
+  "covered_modes": [
+    {
+      "failure_mode_id": "compressor.air_tank_pressure",
+      "failure_mode_name": "储气压力",
+      "last_performed": "2026-12-16",
+      "days_since_maintenance": 5
+    },
+    {
+      "failure_mode_id": "compressor.cooling_water",
+      "failure_mode_name": "冷却水",
+      "last_performed": "2026-12-21",
+      "days_since_maintenance": 0
+    },
+    {
+      "failure_mode_id": "compressor.filter_pressure_diff",
+      "failure_mode_name": "滤芯压差",
+      "last_performed": "2026-12-20",
+      "days_since_maintenance": 1
+    },
+    {
+      "failure_mode_id": "compressor.leakage",
+      "failure_mode_name": "泄漏",
+      "last_performed": "2026-12-19",
+      "days_since_maintenance": 2
+    },
+    {
+      "failure_mode_id": "compressor.vibration",
+      "failure_mode_name": "振动",
+      "last_performed": "2026-12-11",
+      "days_since_maintenance": 10
+    }
+  ],
+  "summary": "截至 2026-12-21，最近 14 天内有保养/复检记录的故障模式 5 个，未覆盖点检项 3 个：排气温度、油压、电机电流。"
+}

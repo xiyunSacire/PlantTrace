@@ -1,0 +1,71 @@
+name: CI
+
+on:
+  push:
+    branches: ["*"]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.10", "3.11", "3.12"]
+    env:
+      PYTHONIOENCODING: utf-8
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python ${{ matrix.python-version }}
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+          cache: "pip"
+
+      - name: Install package (stdlib only; console script + package data are exercised)
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -e .
+
+      - name: Check console script
+        run: |
+          planttrace --help
+          python -m planttrace --help
+
+      - name: Rebuild PlantTrace workspaces (15 synthetic + AI4I 2020 public sample)
+        run: |
+          python tools/build_plant_demo.py
+          python tools/build_ai4i_sample.py
+
+      - name: Run unit tests (five groups × 3 devices, AI4I, auth, ingest, acceptance)
+        run: python -m unittest discover -s tests -v
+
+      - name: Run reference demos (16 workspaces, no real model calls)
+        run: |
+          for workspace in cnc_demo cnc_demo_02 cnc_demo_03 robot_demo robot_demo_02 robot_demo_03 compressor_demo compressor_demo_02 compressor_demo_03 conveyor_demo conveyor_demo_02 conveyor_demo_03 aoi_demo aoi_demo_02 aoi_demo_03 ai4i_2020; do
+            python -m planttrace demo --workspace "$workspace"
+          done
+
+      - name: Run score calibration (16 workspaces, four cases each)
+        run: |
+          for workspace in cnc_demo cnc_demo_02 cnc_demo_03 robot_demo robot_demo_02 robot_demo_03 compressor_demo compressor_demo_02 compressor_demo_03 conveyor_demo conveyor_demo_02 conveyor_demo_03 aoi_demo aoi_demo_02 aoi_demo_03 ai4i_2020; do
+            python -m planttrace calibrate --workspace "$workspace"
+          done
+
+      - name: Generate static reports (16 workspaces)
+        run: |
+          for pair in cnc_demo:cnc cnc_demo_02:cnc_demo_02 cnc_demo_03:cnc_demo_03 robot_demo:robot robot_demo_02:robot_demo_02 robot_demo_03:robot_demo_03 compressor_demo:compressor compressor_demo_02:compressor_demo_02 compressor_demo_03:compressor_demo_03 conveyor_demo:conveyor conveyor_demo_02:conveyor_demo_02 conveyor_demo_03:conveyor_demo_03 aoi_demo:aoi aoi_demo_02:aoi_demo_02 aoi_demo_03:aoi_demo_03 ai4i_2020:ai4i; do
+            workspace="${pair%%:*}"
+            name="${pair##*:}"
+            python -m planttrace report --workspace "$workspace" --out "exports/report/$name.html"
+          done
+
+      - name: Check final artifact counts
+        run: |
+          test "$(find exports/dataset -maxdepth 1 -name '*.jsonl' | wc -l)" -eq 192
+          test "$(find exports/bench -mindepth 1 -maxdepth 1 -type d | wc -l)" -eq 192
+          test "$(find exports/calibration -maxdepth 1 -name 'calibration_report*.json' | wc -l)" -eq 16
+          test "$(find exports/report -maxdepth 1 -name '*.html' | wc -l)" -eq 16

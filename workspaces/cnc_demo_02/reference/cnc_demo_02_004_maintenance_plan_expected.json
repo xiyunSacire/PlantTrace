@@ -1,0 +1,25 @@
+{
+  "task_id": "cnc_demo_02_004_maintenance_plan",
+  "asset_id": "CNC-02",
+  "asset_type": "cnc",
+  "as_of": "2026-12-21",
+  "plan_start": "2026-12-22",
+  "plan_end": "2026-12-28",
+  "days": [
+    "2026-12-22",
+    "2026-12-23",
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-28"
+  ],
+  "maintenance_minutes_per_day": 30,
+  "min_coverage": 2,
+  "high_risk_modes": [
+    "cnc.spindle_vibration",
+    "cnc.tool_wear",
+    "cnc.guideway_lubrication",
+    "cnc.servo_alarm"
+  ]
+}

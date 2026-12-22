@@ -1,0 +1,16 @@
+maintenance_id,asset_id,failure_mode_id,performed_date,action,work_order_id,duration_min,note
+CM0001,ROBOT-03,robot.joint_current,2026-11-19,关节电流复检,WO-M-0001,30,synthetic maintenance record
+CM0002,ROBOT-03,robot.joint_current,2026-11-26,关节电流复检,WO-M-0002,35,synthetic maintenance record
+CM0003,ROBOT-03,robot.joint_current,2026-11-29,关节电流复检,WO-M-0003,40,synthetic maintenance record
+CM0004,ROBOT-03,robot.air_pressure,2026-11-22,气路压力复检,WO-M-0004,25,synthetic maintenance record
+CM0005,ROBOT-03,robot.air_pressure,2026-12-05,气路压力复检,WO-M-0005,30,synthetic maintenance record
+CM0006,ROBOT-03,robot.gearbox_temperature,2026-11-25,减速机温度复检,WO-M-0006,35,synthetic maintenance record
+CM0007,ROBOT-03,robot.gearbox_temperature,2026-12-06,减速机温度复检,WO-M-0007,40,synthetic maintenance record
+CM0008,ROBOT-03,robot.vision_calibration,2026-11-26,视觉标定校准,WO-M-0008,25,synthetic maintenance record
+CM0009,ROBOT-03,robot.vision_calibration,2026-12-11,视觉标定校准,WO-M-0009,30,synthetic maintenance record
+CM0010,ROBOT-03,robot.gripper_state,2026-11-30,夹具状态复检,WO-M-0010,35,synthetic maintenance record
+CM0011,ROBOT-03,robot.gripper_state,2026-12-20,夹具状态复检,WO-M-0011,40,synthetic maintenance record
+CM0012,ROBOT-03,robot.end_effector_positioning,2026-12-19,末端定位校准,WO-M-0012,25,synthetic maintenance record
+CM0013,ROBOT-03,robot.safety_light_curtain,2026-12-21,安全光栅测试,WO-M-0013,30,synthetic maintenance record
+CM0014,ROBOT-03,robot.emergency_stop_loop,2026-12-01,急停回路测试,WO-M-0014,35,synthetic maintenance record
+CM0015,ROBOT-03,robot.emergency_stop_loop,2026-12-16,急停回路测试,WO-M-0015,40,synthetic maintenance record

@@ -1,0 +1,194 @@
+{
+  "task_id": "compressor_009_maintenance_time_audit",
+  "asset_id": "COMPRESSOR-01",
+  "asset_type": "compressor",
+  "period": {
+    "start": "2026-12-15",
+    "end": "2026-12-21"
+  },
+  "total_checks": 96,
+  "total_passed": 63,
+  "overall_pass_rate": 0.6562,
+  "total_duration_sec": 8383,
+  "total_duration_minutes": 139.7,
+  "avg_duration_per_check_sec": 87.3,
+  "mode_time": [
+    {
+      "failure_mode_id": "compressor.exhaust_temperature",
+      "failure_mode_name": "排气温度",
+      "checks": 12,
+      "passed": 5,
+      "pass_rate": 0.4167,
+      "total_duration_sec": 1497,
+      "avg_duration_sec": 124.8,
+      "seconds_per_pass": 299.4,
+      "time_share": 0.1786
+    },
+    {
+      "failure_mode_id": "compressor.oil_pressure",
+      "failure_mode_name": "油压",
+      "checks": 12,
+      "passed": 9,
+      "pass_rate": 0.75,
+      "total_duration_sec": 878,
+      "avg_duration_sec": 73.2,
+      "seconds_per_pass": 97.6,
+      "time_share": 0.1047
+    },
+    {
+      "failure_mode_id": "compressor.motor_current",
+      "failure_mode_name": "电机电流",
+      "checks": 12,
+      "passed": 6,
+      "pass_rate": 0.5,
+      "total_duration_sec": 1010,
+      "avg_duration_sec": 84.2,
+      "seconds_per_pass": 168.3,
+      "time_share": 0.1205
+    },
+    {
+      "failure_mode_id": "compressor.vibration",
+      "failure_mode_name": "振动",
+      "checks": 12,
+      "passed": 7,
+      "pass_rate": 0.5833,
+      "total_duration_sec": 1019,
+      "avg_duration_sec": 84.9,
+      "seconds_per_pass": 145.6,
+      "time_share": 0.1216
+    },
+    {
+      "failure_mode_id": "compressor.filter_pressure_diff",
+      "failure_mode_name": "滤芯压差",
+      "checks": 12,
+      "passed": 8,
+      "pass_rate": 0.6667,
+      "total_duration_sec": 1145,
+      "avg_duration_sec": 95.4,
+      "seconds_per_pass": 143.1,
+      "time_share": 0.1366
+    },
+    {
+      "failure_mode_id": "compressor.leakage",
+      "failure_mode_name": "泄漏",
+      "checks": 12,
+      "passed": 9,
+      "pass_rate": 0.75,
+      "total_duration_sec": 1059,
+      "avg_duration_sec": 88.2,
+      "seconds_per_pass": 117.7,
+      "time_share": 0.1263
+    },
+    {
+      "failure_mode_id": "compressor.cooling_water",
+      "failure_mode_name": "冷却水",
+      "checks": 12,
+      "passed": 10,
+      "pass_rate": 0.8333,
+      "total_duration_sec": 734,
+      "avg_duration_sec": 61.2,
+      "seconds_per_pass": 73.4,
+      "time_share": 0.0876
+    },
+    {
+      "failure_mode_id": "compressor.air_tank_pressure",
+      "failure_mode_name": "储气压力",
+      "checks": 12,
+      "passed": 9,
+      "pass_rate": 0.75,
+      "total_duration_sec": 1041,
+      "avg_duration_sec": 86.8,
+      "seconds_per_pass": 115.7,
+      "time_share": 0.1242
+    }
+  ],
+  "day_duration": [
+    {
+      "date": "2026-12-15",
+      "checks": 16,
+      "passed": 13,
+      "pass_rate": 0.8125,
+      "total_duration_sec": 1497,
+      "avg_duration_sec": 93.6
+    },
+    {
+      "date": "2026-12-16",
+      "checks": 16,
+      "passed": 12,
+      "pass_rate": 0.75,
+      "total_duration_sec": 1247,
+      "avg_duration_sec": 77.9
+    },
+    {
+      "date": "2026-12-17",
+      "checks": 16,
+      "passed": 8,
+      "pass_rate": 0.5,
+      "total_duration_sec": 1402,
+      "avg_duration_sec": 87.6
+    },
+    {
+      "date": "2026-12-18",
+      "checks": 16,
+      "passed": 10,
+      "pass_rate": 0.625,
+      "total_duration_sec": 1387,
+      "avg_duration_sec": 86.7
+    },
+    {
+      "date": "2026-12-19",
+      "checks": 16,
+      "passed": 11,
+      "pass_rate": 0.6875,
+      "total_duration_sec": 1390,
+      "avg_duration_sec": 86.9
+    },
+    {
+      "date": "2026-12-20",
+      "checks": 8,
+      "passed": 4,
+      "pass_rate": 0.5,
+      "total_duration_sec": 722,
+      "avg_duration_sec": 90.2
+    },
+    {
+      "date": "2026-12-21",
+      "checks": 8,
+      "passed": 5,
+      "pass_rate": 0.625,
+      "total_duration_sec": 738,
+      "avg_duration_sec": 92.2
+    }
+  ],
+  "slow_modes": [
+    "compressor.exhaust_temperature",
+    "compressor.filter_pressure_diff"
+  ],
+  "slow_and_high_risk": [
+    "compressor.exhaust_temperature",
+    "compressor.filter_pressure_diff"
+  ],
+  "slowest_mode": {
+    "failure_mode_id": "compressor.exhaust_temperature",
+    "failure_mode_name": "排气温度",
+    "avg_duration_sec": 124.8
+  },
+  "fastest_mode": {
+    "failure_mode_id": "compressor.cooling_water",
+    "failure_mode_name": "冷却水",
+    "avg_duration_sec": 61.2
+  },
+  "maintenance_minutes_by_mode": {
+    "compressor.exhaust_temperature": 105,
+    "compressor.oil_pressure": 55,
+    "compressor.motor_current": 75,
+    "compressor.vibration": 55,
+    "compressor.filter_pressure_diff": 75,
+    "compressor.leakage": 25,
+    "compressor.cooling_water": 30,
+    "compressor.air_tank_pressure": 75
+  },
+  "maintenance_sessions": 15,
+  "maintenance_minutes_total": 495,
+  "summary": "本周期共完成 96 次点检，累计用时 139.7 分钟，平均每次点检 87.3 秒；用时最长的故障模式是排气温度（平均 124.8 秒）。"
+}

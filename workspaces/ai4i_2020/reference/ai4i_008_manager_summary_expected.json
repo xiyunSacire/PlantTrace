@@ -1,0 +1,25 @@
+{
+  "task_id": "ai4i_008_manager_summary",
+  "asset_id": "AI4I-01",
+  "asset_type": "ai4i",
+  "period": {
+    "start": "2026-12-15",
+    "end": "2026-12-21"
+  },
+  "as_of": "2026-12-21",
+  "total_checks": 1740,
+  "total_passed": 1367,
+  "overall_pass_rate": 0.7856,
+  "high_risk_mode_ids": [
+    "ai4i.heat_dissipation_failure"
+  ],
+  "stable_mode_ids": [
+    "ai4i.random_failure",
+    "ai4i.tool_wear_failure"
+  ],
+  "uncovered_mode_ids": [
+    "ai4i.tool_wear_failure",
+    "ai4i.random_failure",
+    "ai4i.power_failure"
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "task_id": "robot_demo_02_009_maintenance_time_audit",
+  "title": "检修工时审计",
+  "version": "1.0.0",
+  "task_type": "maintenance_time_audit",
+  "workspace_id": "robot_demo_02",
+  "asset_type": "robot",
+  "asset_type_label": "工业机器人",
+  "asset_id": "ROBOT-02",
+  "asset_name": "工业机器人 02",
+  "difficulty": "medium",
+  "workspace": "workspaces/robot_demo_02/snapshot",
+  "provenance": "workspaces/robot_demo_02/provenance.json",
+  "license": "CC0-1.0",
+  "data_paths": {
+    "failure_mode_graph": "failure_mode_graph.json",
+    "check_items": "check_items.csv",
+    "logs_dir": "logs",
+    "maintenance_history": "maintenance_history.csv",
+    "asset_profile": "asset_profile.json",
+    "inspection_standard": "inspection_standard/robot_inspection_standard.md",
+    "reports_dir": "reports",
+    "calendar": "calendar/maintenance_calendar.md",
+    "incoming_logs": "incoming/raw_logs_2026-12-22.jsonl"
+  },
+  "verifier": "verify_maintenance_time_audit",
+  "reference": "workspaces/robot_demo_02/reference/robot_demo_02_009_maintenance_time_audit_expected.json",
+  "allowed_modified": [],
+  "source": {
+    "type": "synthetic",
+    "license": "CC0-1.0",
+    "provenance": "workspaces/robot_demo_02/provenance.json"
+  },
+  "period": {
+    "start": "2026-12-15",
+    "end": "2026-12-21"
+  },
+  "slow_avg_duration_sec": 90,
+  "min_checks_for_risk": 8,
+  "risk_threshold": 0.7,
+  "required_outputs": [
+    "outputs/maintenance_time_audit.json"
+  ],
+  "context_files": [
+    "failure_mode_graph.json",
+    "check_items.csv",
+    "logs/2026-12-15.jsonl",
+    "logs/2026-12-16.jsonl",
+    "logs/2026-12-17.jsonl",
+    "logs/2026-12-18.jsonl",
+    "logs/2026-12-19.jsonl",
+    "logs/2026-12-20.jsonl",
+    "logs/2026-12-21.jsonl",
+    "maintenance_history.csv"
+  ],
+  "instruction": "你是工业机器人设备健康分析助手。读取 failure_mode_graph、check_items、2026-12-15 至 2026-12-21 的日志和 maintenance_history，做检修工时审计。只使用本期日志。pass_rate 保留 4 位小数；平均用时 avg_duration_sec 保留 1 位小数；seconds_per_pass = total_duration_sec / passed（passed 为 0 时为 null，保留 1 位小数）；time_share = total_duration_sec / 全部日志 total_duration_sec（保留 4 位小数，分母为 0 时为 0）；total_duration_minutes = round(total_duration_sec / 60, 1)；avg_duration_per_check_sec = round(total_duration_sec / total_checks, 1)。mode_time 按 failure_mode_graph 的节点顺序排列，包含每个故障模式：failure_mode_id、failure_mode_name、checks、passed、pass_rate、total_duration_sec、avg_duration_sec、seconds_per_pass、time_share。day_duration 按日期升序，包含 date、checks、passed、pass_rate、total_duration_sec、avg_duration_sec。slow_modes = avg_duration_sec >= 90 的 failure_mode_id 列表，按 avg_duration_sec 降序、failure_mode_id 升序。slow_and_high_risk = slow_modes 中 checks >= 8 且 pass_rate < 0.7 的 failure_mode_id，顺序同 slow_modes。slowest_mode 为本期 avg_duration_sec 最大的故障模式对象 {failure_mode_id, failure_mode_name, avg_duration_sec}（并列取 failure_mode_id 较小）；fastest_mode 为 avg_duration_sec 最小的故障模式对象（并列取 failure_mode_id 较小）。maintenance_minutes_by_mode 为 failure_mode_graph 中每个 failure_mode_id 到 maintenance_history 的 duration_min 合计（无记录为 0）；maintenance_sessions 为 maintenance_history 记录条数；maintenance_minutes_total 为 duration_min 总和。输出 outputs/maintenance_time_audit.json，包含 task_id、asset_id、asset_type、period、total_checks、total_passed、overall_pass_rate、total_duration_sec、total_duration_minutes、avg_duration_per_check_sec、mode_time、day_duration、slow_modes、slow_and_high_risk、slowest_mode、fastest_mode、maintenance_minutes_by_mode、maintenance_sessions、maintenance_minutes_total、summary。",
+  "scoring": {
+    "slow_avg_duration_sec": 90,
+    "risk_rule": "checks>=8 and pass_rate<0.7",
+    "rounding": "pass_rate 4dp; avg_time 1dp; time_share 4dp"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "task_id": "robot_demo_02_008_manager_summary",
+  "asset_id": "ROBOT-02",
+  "asset_type": "robot",
+  "period": {
+    "start": "2026-12-15",
+    "end": "2026-12-21"
+  },
+  "as_of": "2026-12-21",
+  "total_checks": 96,
+  "total_passed": 63,
+  "overall_pass_rate": 0.6562,
+  "high_risk_mode_ids": [
+    "robot.joint_current",
+    "robot.gearbox_temperature",
+    "robot.vision_calibration",
+    "robot.gripper_state"
+  ],
+  "stable_mode_ids": [
+    "robot.safety_light_curtain"
+  ],
+  "uncovered_mode_ids": [
+    "robot.joint_current",
+    "robot.air_pressure",
+    "robot.gearbox_temperature"
+  ]
+}

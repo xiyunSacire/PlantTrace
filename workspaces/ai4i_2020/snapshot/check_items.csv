@@ -1,0 +1,6 @@
+check_id,failure_mode_id,failure_mode_name,check_type,severity,max_score,source
+AI4I-CHK-001,ai4i.tool_wear_failure,刀具磨损失效,wear,medium,100,ai4i2020
+AI4I-CHK-002,ai4i.heat_dissipation_failure,散热失效,thermal,high,100,ai4i2020
+AI4I-CHK-003,ai4i.power_failure,功率失效,power,high,100,ai4i2020
+AI4I-CHK-004,ai4i.overstrain_failure,过载失效,torque,high,100,ai4i2020
+AI4I-CHK-005,ai4i.random_failure,随机失效,random,medium,100,ai4i2020

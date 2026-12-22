@@ -1,0 +1,16 @@
+maintenance_id,asset_id,failure_mode_id,performed_date,action,work_order_id,duration_min,note
+CM0001,COMPRESSOR-02,compressor.exhaust_temperature,2026-11-17,排气温度复检,WO-M-0001,30,synthetic maintenance record
+CM0002,COMPRESSOR-02,compressor.exhaust_temperature,2026-11-24,排气温度复检,WO-M-0002,35,synthetic maintenance record
+CM0003,COMPRESSOR-02,compressor.exhaust_temperature,2026-11-27,排气温度复检,WO-M-0003,40,synthetic maintenance record
+CM0004,COMPRESSOR-02,compressor.oil_pressure,2026-11-20,油压复检,WO-M-0004,25,synthetic maintenance record
+CM0005,COMPRESSOR-02,compressor.oil_pressure,2026-12-03,油压复检,WO-M-0005,30,synthetic maintenance record
+CM0006,COMPRESSOR-02,compressor.motor_current,2026-11-23,电机电流复检,WO-M-0006,35,synthetic maintenance record
+CM0007,COMPRESSOR-02,compressor.motor_current,2026-12-04,电机电流复检,WO-M-0007,40,synthetic maintenance record
+CM0008,COMPRESSOR-02,compressor.vibration,2026-11-24,振动复检,WO-M-0008,25,synthetic maintenance record
+CM0009,COMPRESSOR-02,compressor.vibration,2026-12-09,振动复检,WO-M-0009,30,synthetic maintenance record
+CM0010,COMPRESSOR-02,compressor.filter_pressure_diff,2026-11-28,滤芯更换,WO-M-0010,35,synthetic maintenance record
+CM0011,COMPRESSOR-02,compressor.filter_pressure_diff,2026-12-18,滤芯更换,WO-M-0011,40,synthetic maintenance record
+CM0012,COMPRESSOR-02,compressor.leakage,2026-12-17,泄漏排查,WO-M-0012,25,synthetic maintenance record
+CM0013,COMPRESSOR-02,compressor.cooling_water,2026-12-19,冷却水复检,WO-M-0013,30,synthetic maintenance record
+CM0014,COMPRESSOR-02,compressor.air_tank_pressure,2026-11-29,储气压力复检,WO-M-0014,35,synthetic maintenance record
+CM0015,COMPRESSOR-02,compressor.air_tank_pressure,2026-12-14,储气压力复检,WO-M-0015,40,synthetic maintenance record

@@ -1,0 +1,25 @@
+{
+  "task_id": "aoi_004_maintenance_plan",
+  "asset_id": "AOI-01",
+  "asset_type": "aoi",
+  "as_of": "2026-12-21",
+  "plan_start": "2026-12-22",
+  "plan_end": "2026-12-28",
+  "days": [
+    "2026-12-22",
+    "2026-12-23",
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-28"
+  ],
+  "maintenance_minutes_per_day": 30,
+  "min_coverage": 2,
+  "high_risk_modes": [
+    "aoi.light_brightness",
+    "aoi.image_noise",
+    "aoi.positioning_offset",
+    "aoi.false_positive_rate"
+  ]
+}

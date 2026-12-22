@@ -1,0 +1,20 @@
+{
+  "workspace_id": "robot_demo",
+  "version": "1.0.0",
+  "synthetic": true,
+  "license": "CC0-1.0",
+  "sources": [
+    {
+      "name": "synthetic Robot equipment health demo data",
+      "license": "CC0-1.0",
+      "note": "All assets, failure modes, check items, logs, maintenance records and reports are generated."
+    }
+  ],
+  "generation": {
+    "generator": "tools/build_plant_demo.py",
+    "method": "deterministic standard-library generator",
+    "seed": "1000-1007"
+  },
+  "privacy": "No real enterprise, employee, or production data; no PII.",
+  "disclaimer": "Synthetic demonstration data only; not real production equipment records and no factory integration."
+}

@@ -1,0 +1,63 @@
+{
+  "task_id": "robot_002_coverage_gap",
+  "asset_id": "ROBOT-01",
+  "asset_type": "robot",
+  "as_of": "2026-12-21",
+  "maintenance_window_days": 14,
+  "uncovered_modes": [
+    {
+      "failure_mode_id": "robot.joint_current",
+      "failure_mode_name": "关节电流",
+      "last_performed": "2026-11-28",
+      "days_since_maintenance": 23,
+      "priority": "high"
+    },
+    {
+      "failure_mode_id": "robot.air_pressure",
+      "failure_mode_name": "气路压力",
+      "last_performed": "2026-12-04",
+      "days_since_maintenance": 17,
+      "priority": "medium"
+    },
+    {
+      "failure_mode_id": "robot.gearbox_temperature",
+      "failure_mode_name": "减速机温度",
+      "last_performed": "2026-12-05",
+      "days_since_maintenance": 16,
+      "priority": "medium"
+    }
+  ],
+  "covered_modes": [
+    {
+      "failure_mode_id": "robot.emergency_stop_loop",
+      "failure_mode_name": "急停回路",
+      "last_performed": "2026-12-15",
+      "days_since_maintenance": 6
+    },
+    {
+      "failure_mode_id": "robot.end_effector_positioning",
+      "failure_mode_name": "末端定位",
+      "last_performed": "2026-12-18",
+      "days_since_maintenance": 3
+    },
+    {
+      "failure_mode_id": "robot.gripper_state",
+      "failure_mode_name": "夹具状态",
+      "last_performed": "2026-12-19",
+      "days_since_maintenance": 2
+    },
+    {
+      "failure_mode_id": "robot.safety_light_curtain",
+      "failure_mode_name": "安全光栅",
+      "last_performed": "2026-12-20",
+      "days_since_maintenance": 1
+    },
+    {
+      "failure_mode_id": "robot.vision_calibration",
+      "failure_mode_name": "视觉标定",
+      "last_performed": "2026-12-10",
+      "days_since_maintenance": 11
+    }
+  ],
+  "summary": "截至 2026-12-21，最近 14 天内有保养/复检记录的故障模式 5 个，未覆盖点检项 3 个：关节电流、气路压力、减速机温度。"
+}

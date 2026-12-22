@@ -1,0 +1,172 @@
+{
+  "task_id": "aoi_demo_02_001_weekly_health_diagnosis",
+  "asset_id": "AOI-02",
+  "asset_type": "aoi",
+  "period": {
+    "start": "2026-12-15",
+    "end": "2026-12-21"
+  },
+  "total_checks": 96,
+  "total_passed": 63,
+  "overall_pass_rate": 0.6562,
+  "mode_stats": [
+    {
+      "failure_mode_id": "aoi.light_brightness",
+      "failure_mode_name": "光源亮度",
+      "checks": 12,
+      "passed": 5,
+      "pass_rate": 0.4167,
+      "failed_count": 7
+    },
+    {
+      "failure_mode_id": "aoi.camera_focus",
+      "failure_mode_name": "相机焦距",
+      "checks": 12,
+      "passed": 9,
+      "pass_rate": 0.75,
+      "failed_count": 3
+    },
+    {
+      "failure_mode_id": "aoi.image_noise",
+      "failure_mode_name": "图像噪声",
+      "checks": 12,
+      "passed": 6,
+      "pass_rate": 0.5,
+      "failed_count": 6
+    },
+    {
+      "failure_mode_id": "aoi.positioning_offset",
+      "failure_mode_name": "定位偏移",
+      "checks": 12,
+      "passed": 7,
+      "pass_rate": 0.5833,
+      "failed_count": 5
+    },
+    {
+      "failure_mode_id": "aoi.false_positive_rate",
+      "failure_mode_name": "误报率",
+      "checks": 12,
+      "passed": 8,
+      "pass_rate": 0.6667,
+      "failed_count": 4
+    },
+    {
+      "failure_mode_id": "aoi.missed_detection_rate",
+      "failure_mode_name": "漏检率",
+      "checks": 12,
+      "passed": 9,
+      "pass_rate": 0.75,
+      "failed_count": 3
+    },
+    {
+      "failure_mode_id": "aoi.communication",
+      "failure_mode_name": "通信",
+      "checks": 12,
+      "passed": 10,
+      "pass_rate": 0.8333,
+      "failed_count": 2
+    },
+    {
+      "failure_mode_id": "aoi.lens_contamination",
+      "failure_mode_name": "镜头污染",
+      "checks": 12,
+      "passed": 9,
+      "pass_rate": 0.75,
+      "failed_count": 3
+    }
+  ],
+  "high_risk_modes": [
+    {
+      "failure_mode_id": "aoi.light_brightness",
+      "failure_mode_name": "光源亮度",
+      "checks": 12,
+      "passed": 5,
+      "pass_rate": 0.4167,
+      "failed_count": 7,
+      "evidence_dates": [
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-19",
+        "2026-12-21"
+      ],
+      "reason": "通过率 41.7%，低于 70% 且点检 12 次。"
+    },
+    {
+      "failure_mode_id": "aoi.image_noise",
+      "failure_mode_name": "图像噪声",
+      "checks": 12,
+      "passed": 6,
+      "pass_rate": 0.5,
+      "failed_count": 6,
+      "evidence_dates": [
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-19",
+        "2026-12-21"
+      ],
+      "reason": "通过率 50.0%，低于 70% 且点检 12 次。"
+    },
+    {
+      "failure_mode_id": "aoi.positioning_offset",
+      "failure_mode_name": "定位偏移",
+      "checks": 12,
+      "passed": 7,
+      "pass_rate": 0.5833,
+      "failed_count": 5,
+      "evidence_dates": [
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-20"
+      ],
+      "reason": "通过率 58.3%，低于 70% 且点检 12 次。"
+    },
+    {
+      "failure_mode_id": "aoi.false_positive_rate",
+      "failure_mode_name": "误报率",
+      "checks": 12,
+      "passed": 8,
+      "pass_rate": 0.6667,
+      "failed_count": 4,
+      "evidence_dates": [
+        "2026-12-16",
+        "2026-12-18",
+        "2026-12-19",
+        "2026-12-21"
+      ],
+      "reason": "通过率 66.7%，低于 70% 且点检 12 次。"
+    }
+  ],
+  "stable_modes": [
+    {
+      "failure_mode_id": "aoi.communication",
+      "failure_mode_name": "通信",
+      "checks": 12,
+      "passed": 10,
+      "pass_rate": 0.8333
+    }
+  ],
+  "recommendations": [
+    {
+      "failure_mode_id": "aoi.light_brightness",
+      "action": "先复检光源亮度的未通过点检项，再安排专项检修并复核。"
+    },
+    {
+      "failure_mode_id": "aoi.image_noise",
+      "action": "先复检图像噪声的未通过点检项，再安排专项检修并复核。"
+    },
+    {
+      "failure_mode_id": "aoi.positioning_offset",
+      "action": "先复检定位偏移的未通过点检项，再安排专项检修并复核。"
+    },
+    {
+      "failure_mode_id": "aoi.false_positive_rate",
+      "action": "先复检误报率的未通过点检项，再安排专项检修并复核。"
+    }
+  ],
+  "summary": "本周期共完成 96 次点检，整体通过率 65.62%。高风险故障模式为：光源亮度、图像噪声、定位偏移、误报率。"
+}

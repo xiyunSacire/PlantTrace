@@ -1,0 +1,90 @@
+{
+  "task_id": "ai4i_011_quality_goal_gap",
+  "asset_id": "AI4I-01",
+  "asset_type": "ai4i",
+  "as_of": "2026-12-21",
+  "period": {
+    "start": "2026-12-15",
+    "end": "2026-12-21"
+  },
+  "target_mode_pass_rate": 0.8,
+  "target_overall_pass_rate": 0.85,
+  "focus_mode_count": 3,
+  "weighted_pass_rate": 0.7355,
+  "overall_gap": 0.1145,
+  "total_weighted_gap": 0.0802,
+  "projected_weighted_pass_rate_if_targets_met": 0.8157,
+  "mode_gaps": [
+    {
+      "failure_mode_id": "ai4i.heat_dissipation_failure",
+      "failure_mode_name": "散热失效",
+      "criticality": 0.308311,
+      "checks": 348,
+      "passed": 233,
+      "pass_rate": 0.6695,
+      "health_index": 0.66954,
+      "gap": 0.1305,
+      "weighted_gap": 0.0402,
+      "extra_passes_needed": 46,
+      "priority_rank": 1
+    },
+    {
+      "failure_mode_id": "ai4i.overstrain_failure",
+      "failure_mode_name": "过载失效",
+      "criticality": 0.262735,
+      "checks": 348,
+      "passed": 250,
+      "pass_rate": 0.7184,
+      "health_index": 0.718391,
+      "gap": 0.0816,
+      "weighted_gap": 0.0214,
+      "extra_passes_needed": 29,
+      "priority_rank": 2
+    },
+    {
+      "failure_mode_id": "ai4i.power_failure",
+      "failure_mode_name": "功率失效",
+      "criticality": 0.254692,
+      "checks": 348,
+      "passed": 253,
+      "pass_rate": 0.727,
+      "health_index": 0.727011,
+      "gap": 0.073,
+      "weighted_gap": 0.0186,
+      "extra_passes_needed": 26,
+      "priority_rank": 3
+    },
+    {
+      "failure_mode_id": "ai4i.tool_wear_failure",
+      "failure_mode_name": "刀具磨损失效",
+      "criticality": 0.123324,
+      "checks": 348,
+      "passed": 302,
+      "pass_rate": 0.8678,
+      "health_index": 0.867816,
+      "gap": 0.0,
+      "weighted_gap": 0.0,
+      "extra_passes_needed": 0,
+      "priority_rank": 4
+    },
+    {
+      "failure_mode_id": "ai4i.random_failure",
+      "failure_mode_name": "随机失效",
+      "criticality": 0.050938,
+      "checks": 348,
+      "passed": 329,
+      "pass_rate": 0.9454,
+      "health_index": 0.945402,
+      "gap": 0.0,
+      "weighted_gap": 0.0,
+      "extra_passes_needed": 0,
+      "priority_rank": 5
+    }
+  ],
+  "focus_modes": [
+    "ai4i.heat_dissipation_failure",
+    "ai4i.overstrain_failure",
+    "ai4i.power_failure"
+  ],
+  "summary": "按点检标准权重计算的当前加权通过率为 73.55%，距目标 85% 还差 11.45 个百分点；优先补强：散热失效、过载失效、功率失效。"
+}

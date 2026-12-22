@@ -1,0 +1,98 @@
+{
+  "task_id": "robot_demo_03_012_remediation_path",
+  "asset_id": "ROBOT-03",
+  "asset_type": "robot",
+  "as_of": "2026-12-21",
+  "period": {
+    "start": "2026-12-15",
+    "end": "2026-12-21"
+  },
+  "health_threshold": 0.75,
+  "min_checks_for_risk": 8,
+  "risk_threshold": 0.7,
+  "stable_threshold": 0.8,
+  "high_risk_mode_ids": [
+    "robot.joint_current",
+    "robot.gearbox_temperature",
+    "robot.vision_calibration",
+    "robot.gripper_state"
+  ],
+  "prerequisite_gap_ids": [
+    "robot.air_pressure",
+    "robot.joint_current"
+  ],
+  "target_failure_mode_ids": [
+    "robot.air_pressure",
+    "robot.gearbox_temperature",
+    "robot.gripper_state",
+    "robot.joint_current",
+    "robot.vision_calibration"
+  ],
+  "remediation_sequence": [
+    {
+      "order": 1,
+      "failure_mode_id": "robot.joint_current",
+      "failure_mode_name": "关节电流",
+      "reason": "high_risk+prerequisite_gap",
+      "health_index": 0.36,
+      "pass_rate": 0.4167,
+      "criticality": 0.16,
+      "prerequisites": [],
+      "blocked_by": []
+    },
+    {
+      "order": 2,
+      "failure_mode_id": "robot.gearbox_temperature",
+      "failure_mode_name": "减速机温度",
+      "reason": "high_risk",
+      "health_index": 0.58,
+      "pass_rate": 0.5,
+      "criticality": 0.14,
+      "prerequisites": [
+        "robot.joint_current"
+      ],
+      "blocked_by": [
+        "robot.joint_current"
+      ]
+    },
+    {
+      "order": 3,
+      "failure_mode_id": "robot.air_pressure",
+      "failure_mode_name": "气路压力",
+      "reason": "prerequisite_gap",
+      "health_index": 0.66,
+      "pass_rate": 0.75,
+      "criticality": 0.1,
+      "prerequisites": [],
+      "blocked_by": []
+    },
+    {
+      "order": 4,
+      "failure_mode_id": "robot.gripper_state",
+      "failure_mode_name": "夹具状态",
+      "reason": "high_risk",
+      "health_index": 0.76,
+      "pass_rate": 0.6667,
+      "criticality": 0.12,
+      "prerequisites": [
+        "robot.air_pressure"
+      ],
+      "blocked_by": [
+        "robot.air_pressure"
+      ]
+    },
+    {
+      "order": 5,
+      "failure_mode_id": "robot.vision_calibration",
+      "failure_mode_name": "视觉标定",
+      "reason": "high_risk",
+      "health_index": 0.7,
+      "pass_rate": 0.5833,
+      "criticality": 0.1,
+      "prerequisites": [],
+      "blocked_by": []
+    }
+  ],
+  "total_targets": 5,
+  "summary": "共需关注 5 个故障模式（高风险 4 个，前置基础缺口 2 个）。建议处置顺序：关节电流 → 减速机温度 → 气路压力 → 夹具状态 → 视觉标定。"
+}

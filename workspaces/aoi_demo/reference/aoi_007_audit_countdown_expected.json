@@ -1,0 +1,13 @@
+{
+  "task_id": "aoi_007_audit_countdown",
+  "asset_id": "AOI-01",
+  "asset_type": "aoi",
+  "as_of": "2026-12-21",
+  "audit_date": "2027-01-15",
+  "audit_title": "客户审核 / 年度保养（AOI 视觉检测）",
+  "days_to_audit": 25,
+  "maintenance_days_available": 24,
+  "maintenance_minutes_per_day": 30,
+  "total_maintenance_minutes": 720,
+  "summary": "距离《客户审核 / 年度保养（AOI 视觉检测）》还有 25 天；从 2026-12-21 之后到审核/保养前一天共有 24 个可保养日，按每天 30 分钟计算，共 720 分钟。"
+}

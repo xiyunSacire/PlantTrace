@@ -1,0 +1,27 @@
+{
+  "task_id": "conveyor_demo_02_008_manager_summary",
+  "asset_id": "CONVEYOR-02",
+  "asset_type": "conveyor",
+  "period": {
+    "start": "2026-12-15",
+    "end": "2026-12-21"
+  },
+  "as_of": "2026-12-21",
+  "total_checks": 96,
+  "total_passed": 63,
+  "overall_pass_rate": 0.6562,
+  "high_risk_mode_ids": [
+    "conveyor.belt_deviation",
+    "conveyor.motor_temperature",
+    "conveyor.bearing_vibration",
+    "conveyor.material_blockage"
+  ],
+  "stable_mode_ids": [
+    "conveyor.emergency_stop"
+  ],
+  "uncovered_mode_ids": [
+    "conveyor.belt_deviation",
+    "conveyor.photoelectric_detection",
+    "conveyor.motor_temperature"
+  ]
+}

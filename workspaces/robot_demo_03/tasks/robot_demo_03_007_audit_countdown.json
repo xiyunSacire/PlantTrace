@@ -1,0 +1,46 @@
+{
+  "task_id": "robot_demo_03_007_audit_countdown",
+  "title": "审核/保养倒计时",
+  "version": "1.0.0",
+  "task_type": "audit_countdown",
+  "workspace_id": "robot_demo_03",
+  "asset_type": "robot",
+  "asset_type_label": "工业机器人",
+  "asset_id": "ROBOT-03",
+  "asset_name": "工业机器人 03",
+  "difficulty": "easy",
+  "workspace": "workspaces/robot_demo_03/snapshot",
+  "provenance": "workspaces/robot_demo_03/provenance.json",
+  "license": "CC0-1.0",
+  "data_paths": {
+    "failure_mode_graph": "failure_mode_graph.json",
+    "check_items": "check_items.csv",
+    "logs_dir": "logs",
+    "maintenance_history": "maintenance_history.csv",
+    "asset_profile": "asset_profile.json",
+    "inspection_standard": "inspection_standard/robot_inspection_standard.md",
+    "reports_dir": "reports",
+    "calendar": "calendar/maintenance_calendar.md",
+    "incoming_logs": "incoming/raw_logs_2026-12-22.jsonl"
+  },
+  "verifier": "verify_audit_countdown",
+  "reference": "workspaces/robot_demo_03/reference/robot_demo_03_007_audit_countdown_expected.json",
+  "allowed_modified": [],
+  "source": {
+    "type": "synthetic",
+    "license": "CC0-1.0",
+    "provenance": "workspaces/robot_demo_03/provenance.json"
+  },
+  "as_of": "2026-12-21",
+  "required_outputs": [
+    "outputs/audit_countdown.json"
+  ],
+  "context_files": [
+    "calendar/maintenance_calendar.md",
+    "asset_profile.json"
+  ],
+  "instruction": "读取 calendar 和 asset_profile。以 2026-12-21 为 as_of，解析审核/保养日期与名称；计算days_to_audit = 审核/保养日期 - as_of，maintenance_days_available = days_to_audit - 1（若为负数取 0），maintenance_minutes_per_day 取设备每日建议保养/复检分钟数，total_maintenance_minutes = maintenance_days_available * maintenance_minutes_per_day。输出 outputs/audit_countdown.json，包含 task_id、asset_id、asset_type、as_of、audit_date、audit_title、days_to_audit、maintenance_days_available、maintenance_minutes_per_day、total_maintenance_minutes、summary。",
+  "scoring": {
+    "as_of": "2026-12-21"
+  }
+}

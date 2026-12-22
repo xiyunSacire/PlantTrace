@@ -1,0 +1,412 @@
+{
+  "generated_at": "2026-12-22T12:31:32+00:00",
+  "workspace_id": "cnc_demo_02",
+  "calibration_id": "62830c54",
+  "session": "62830c54",
+  "run_id": "62830c54",
+  "license": "CC0-1.0",
+  "provenance": "workspaces/cnc_demo_02/provenance.json",
+  "source": {
+    "type": "synthetic",
+    "license": "CC0-1.0",
+    "provenance": "workspaces/cnc_demo_02/provenance.json"
+  },
+  "cases": [
+    "positive",
+    "alternative",
+    "wrong",
+    "partial"
+  ],
+  "tasks": [
+    {
+      "task_id": "cnc_demo_02_001_weekly_health_diagnosis",
+      "task_type": "weekly_health_diagnosis",
+      "workspace_id": "cnc_demo_02",
+      "cases": {
+        "positive": {
+          "passed": true,
+          "score": 1.0,
+          "failed_checks": []
+        },
+        "alternative": {
+          "passed": true,
+          "score": 1.0,
+          "failed_checks": []
+        },
+        "wrong": {
+          "passed": false,
+          "score": 0.8333333333333334,
+          "failed_checks": [
+            "overall_pass_rate",
+            "high_risk_modes match expected order",
+            "recommendations cover high_risk skills"
+          ]
+        },
+        "partial": {
+          "passed": false,
+          "score": 0.8888888888888888,
+          "failed_checks": [
+            "high_risk_modes match expected order",
+            "recommendations cover high_risk skills"
+          ]
+        }
+      }
+    },
+    {
+      "task_id": "cnc_demo_02_002_coverage_gap",
+      "task_type": "coverage_gap",
+      "workspace_id": "cnc_demo_02",
+      "cases": {
+        "positive": {
+          "passed": true,
+          "score": 1.0,
+          "failed_checks": []
+        },
+        "alternative": {
+          "passed": true,
+          "score": 1.0,
+          "failed_checks": []
+        },
+        "wrong": {
+          "passed": false,
+          "score": 0.8461538461538461,
+          "failed_checks": [
+            "uncovered_modes match expected order",
+            "covered_modes match expected set"
+          ]
+        },
+        "partial": {
+          "passed": false,
+          "score": 0.9230769230769231,
+          "failed_checks": [
+            "covered_modes match expected set"
+          ]
+        }
+      }
+    },
+    {
+      "task_id": "cnc_demo_02_003_daily_health_update",
+      "task_type": "daily_health_update",
+      "workspace_id": "cnc_demo_02",
+      "cases": {
+        "positive": {
+          "passed": true,
+          "score": 1.0,
+          "failed_checks": []
+        },
+        "alternative": {
+          "passed": true,
+          "score": 1.0,
+          "failed_checks": []
+        },
+        "wrong": {
+          "passed": false,
+          "score": 0.9411764705882353,
+          "failed_checks": [
+            "final health_index matches"
+          ]
+        },
+        "partial": {
+          "passed": false,
+          "score": 0.9411764705882353,
+          "failed_checks": [
+            "summary non-empty"
+          ]
+        }
+      }
+    },
+    {
+      "task_id": "cnc_demo_02_004_maintenance_plan",
+      "task_type": "maintenance_plan",
+      "workspace_id": "cnc_demo_02",
+      "cases": {
+        "positive": {
+          "passed": true,
+          "score": 1.0,
+          "failed_checks": []
+        },
+        "alternative": {
+          "passed": true,
+          "score": 1.0,
+          "failed_checks": []
+        },
+        "wrong": {
+          "passed": false,
+          "score": 0.7894736842105263,
+          "failed_checks": [
+            "plan days and time budget valid",
+            "each high_risk skill covered enough",
+            "covered_high_risk_modes matches",
+            "summary non-empty"
+          ]
+        },
+        "partial": {
+          "passed": false,
+          "score": 0.9473684210526315,
+          "failed_checks": [
+            "each high_risk skill covered enough"
+          ]
+        }
+      }
+    },
+    {
+      "task_id": "cnc_demo_02_005_source_log_qc",
+      "task_type": "source_log_qc",
+      "workspace_id": "cnc_demo_02",
+      "cases": {
+        "positive": {
+          "passed": true,
+          "score": 1.0,
+          "failed_checks": []
+        },
+        "alternative": {
+          "passed": true,
+          "score": 1.0,
+          "failed_checks": []
+        },
+        "wrong": {
+          "passed": false,
+          "score": 0.7777777777777778,
+          "failed_checks": [
+            "valid_rows matches",
+            "invalid_rows matches",
+            "valid_inspection_ids match",
+            "issues match"
+          ]
+        },
+        "partial": {
+          "passed": false,
+          "score": 0.9444444444444444,
+          "failed_checks": [
+            "issues match"
+          ]
+        }
+      }
+    },
+    {
+      "task_id": "cnc_demo_02_006_report_version",
+      "task_type": "report_version",
+      "workspace_id": "cnc_demo_02",
+      "cases": {
+        "positive": {
+          "passed": true,
+          "score": 1.0,
+          "failed_checks": []
+        },
+        "alternative": {
+          "passed": true,
+          "score": 1.0,
+          "failed_checks": []
+        },
+        "wrong": {
+          "passed": false,
+          "score": 0.8,
+          "failed_checks": [
+            "latest_report matches",
+            "report_date matches",
+            "superseded_reports match"
+          ]
+        },
+        "partial": {
+          "passed": false,
+          "score": 0.9333333333333333,
+          "failed_checks": [
+            "claims contain required keywords"
+          ]
+        }
+      }
+    },
+    {
+      "task_id": "cnc_demo_02_007_audit_countdown",
+      "task_type": "audit_countdown",
+      "workspace_id": "cnc_demo_02",
+      "cases": {
+        "positive": {
+          "passed": true,
+          "score": 1.0,
+          "failed_checks": []
+        },
+        "alternative": {
+          "passed": true,
+          "score": 1.0,
+          "failed_checks": []
+        },
+        "wrong": {
+          "passed": false,
+          "score": 0.8235294117647058,
+          "failed_checks": [
+            "days_to_audit matches",
+            "maintenance_days_available matches",
+            "total_maintenance_minutes matches"
+          ]
+        },
+        "partial": {
+          "passed": false,
+          "score": 0.9411764705882353,
+          "failed_checks": [
+            "audit_title matches"
+          ]
+        }
+      }
+    },
+    {
+      "task_id": "cnc_demo_02_008_manager_summary",
+      "task_type": "manager_summary",
+      "workspace_id": "cnc_demo_02",
+      "cases": {
+        "positive": {
+          "passed": true,
+          "score": 1.0,
+          "failed_checks": []
+        },
+        "alternative": {
+          "passed": true,
+          "score": 1.0,
+          "failed_checks": []
+        },
+        "wrong": {
+          "passed": false,
+          "score": 0.9,
+          "failed_checks": [
+            "high_risk skills match",
+            "next_week_focus covers high_risk and uncovered"
+          ]
+        },
+        "partial": {
+          "passed": false,
+          "score": 0.95,
+          "failed_checks": [
+            "next_week_focus covers high_risk and uncovered"
+          ]
+        }
+      }
+    },
+    {
+      "task_id": "cnc_demo_02_009_maintenance_time_audit",
+      "task_type": "maintenance_time_audit",
+      "workspace_id": "cnc_demo_02",
+      "cases": {
+        "positive": {
+          "passed": true,
+          "score": 1.0,
+          "failed_checks": []
+        },
+        "alternative": {
+          "passed": true,
+          "score": 1.0,
+          "failed_checks": []
+        },
+        "wrong": {
+          "passed": false,
+          "score": 0.9230769230769231,
+          "failed_checks": [
+            "total_duration_sec matches",
+            "slow_and_high_risk match"
+          ]
+        },
+        "partial": {
+          "passed": false,
+          "score": 0.9615384615384616,
+          "failed_checks": [
+            "summary non-empty"
+          ]
+        }
+      }
+    },
+    {
+      "task_id": "cnc_demo_02_010_report_fact_check",
+      "task_type": "report_fact_check",
+      "workspace_id": "cnc_demo_02",
+      "cases": {
+        "positive": {
+          "passed": true,
+          "score": 1.0,
+          "failed_checks": []
+        },
+        "alternative": {
+          "passed": true,
+          "score": 1.0,
+          "failed_checks": []
+        },
+        "wrong": {
+          "passed": false,
+          "score": 0.92,
+          "failed_checks": [
+            "mentioned_failure_mode_ids match",
+            "neglected_risks match"
+          ]
+        },
+        "partial": {
+          "passed": false,
+          "score": 0.96,
+          "failed_checks": [
+            "report_predates_period matches"
+          ]
+        }
+      }
+    },
+    {
+      "task_id": "cnc_demo_02_011_quality_goal_gap",
+      "task_type": "quality_goal_gap",
+      "workspace_id": "cnc_demo_02",
+      "cases": {
+        "positive": {
+          "passed": true,
+          "score": 1.0,
+          "failed_checks": []
+        },
+        "alternative": {
+          "passed": true,
+          "score": 1.0,
+          "failed_checks": []
+        },
+        "wrong": {
+          "passed": false,
+          "score": 0.9090909090909091,
+          "failed_checks": [
+            "weighted_pass_rate matches",
+            "focus_modes match"
+          ]
+        },
+        "partial": {
+          "passed": false,
+          "score": 0.9545454545454546,
+          "failed_checks": [
+            "summary non-empty"
+          ]
+        }
+      }
+    },
+    {
+      "task_id": "cnc_demo_02_012_remediation_path",
+      "task_type": "remediation_path",
+      "workspace_id": "cnc_demo_02",
+      "cases": {
+        "positive": {
+          "passed": true,
+          "score": 1.0,
+          "failed_checks": []
+        },
+        "alternative": {
+          "passed": true,
+          "score": 1.0,
+          "failed_checks": []
+        },
+        "wrong": {
+          "passed": false,
+          "score": 0.9523809523809523,
+          "failed_checks": [
+            "remediation_sequence matches"
+          ]
+        },
+        "partial": {
+          "passed": false,
+          "score": 0.9523809523809523,
+          "failed_checks": [
+            "summary non-empty"
+          ]
+        }
+      }
+    }
+  ]
+}

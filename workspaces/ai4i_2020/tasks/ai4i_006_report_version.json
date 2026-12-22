@@ -1,0 +1,63 @@
+{
+  "task_id": "ai4i_006_report_version",
+  "title": "设备报告版本追溯",
+  "version": "1.0.0",
+  "task_type": "report_version",
+  "workspace_id": "ai4i_2020",
+  "asset_type": "ai4i",
+  "asset_type_label": "AI4I 2020 公开样本",
+  "asset_id": "AI4I-01",
+  "asset_name": "AI4I 2020 预测性维护样本",
+  "difficulty": "easy",
+  "workspace": "workspaces/ai4i_2020/snapshot",
+  "provenance": "workspaces/ai4i_2020/provenance.json",
+  "license": "CC-BY-4.0",
+  "data_paths": {
+    "failure_mode_graph": "failure_mode_graph.json",
+    "check_items": "check_items.csv",
+    "logs_dir": "logs",
+    "maintenance_history": "maintenance_history.csv",
+    "asset_profile": "asset_profile.json",
+    "inspection_standard": "inspection_standard/ai4i_2020_inspection_standard.md",
+    "reports_dir": "reports",
+    "calendar": "calendar/maintenance_calendar.md",
+    "incoming_logs": "incoming/raw_logs_2026-12-22.jsonl"
+  },
+  "verifier": "verify_report_version",
+  "reference": "workspaces/ai4i_2020/reference/ai4i_006_report_version_expected.json",
+  "allowed_modified": [],
+  "source": {
+    "type": "public",
+    "name": "AI4I 2020 Predictive Maintenance Dataset (failure-event-enriched sample)",
+    "license": "CC-BY-4.0",
+    "url": "https://archive.ics.uci.edu/dataset/601/ai4i%202020%20predictive%20maintenance%20dataset",
+    "citation": "AI4I 2020 Predictive Maintenance Dataset [Dataset]. (2020). UCI Machine Learning Repository. https://doi.org/10.24432/C5HS5C.",
+    "provenance": "workspaces/ai4i_2020/provenance.json"
+  },
+  "as_of": "2026-12-21",
+  "required_claim_keywords": [
+    "刀具磨损失效",
+    "散热失效",
+    "功率失效",
+    "过载失效",
+    "随机失效"
+  ],
+  "required_outputs": [
+    "outputs/report_version.json"
+  ],
+  "context_files": [
+    "reports/weekly_equipment_report_2026-12-07.md",
+    "reports/weekly_equipment_report_2026-12-14.md"
+  ],
+  "instruction": "扫描 reports 目录下的 weekly_equipment_report_YYYY-MM-DD.md 文件，选择日期不晚于 2026-12-21 的最新版本。读取该报告，提取其中以 '- ' 开头的要点作为 claims。输出 outputs/report_version.json，包含 task_id、asset_id、asset_type、as_of、latest_report（文件名）、report_date、superseded_reports（更早报告文件名列表）、claims、summary。",
+  "scoring": {
+    "as_of": "2026-12-21",
+    "required_claim_keywords": [
+      "刀具磨损失效",
+      "散热失效",
+      "功率失效",
+      "过载失效",
+      "随机失效"
+    ]
+  }
+}

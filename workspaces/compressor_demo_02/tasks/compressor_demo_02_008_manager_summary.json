@@ -1,0 +1,65 @@
+{
+  "task_id": "compressor_demo_02_008_manager_summary",
+  "title": "值班经理摘要",
+  "version": "1.0.0",
+  "task_type": "manager_summary",
+  "workspace_id": "compressor_demo_02",
+  "asset_type": "compressor",
+  "asset_type_label": "空压机",
+  "asset_id": "COMPRESSOR-02",
+  "asset_name": "空压机 02",
+  "difficulty": "medium",
+  "workspace": "workspaces/compressor_demo_02/snapshot",
+  "provenance": "workspaces/compressor_demo_02/provenance.json",
+  "license": "CC0-1.0",
+  "data_paths": {
+    "failure_mode_graph": "failure_mode_graph.json",
+    "check_items": "check_items.csv",
+    "logs_dir": "logs",
+    "maintenance_history": "maintenance_history.csv",
+    "asset_profile": "asset_profile.json",
+    "inspection_standard": "inspection_standard/compressor_inspection_standard.md",
+    "reports_dir": "reports",
+    "calendar": "calendar/maintenance_calendar.md",
+    "incoming_logs": "incoming/raw_logs_2026-12-22.jsonl"
+  },
+  "verifier": "verify_manager_summary",
+  "reference": "workspaces/compressor_demo_02/reference/compressor_demo_02_008_manager_summary_expected.json",
+  "allowed_modified": [],
+  "source": {
+    "type": "synthetic",
+    "license": "CC0-1.0",
+    "provenance": "workspaces/compressor_demo_02/provenance.json"
+  },
+  "as_of": "2026-12-21",
+  "period": {
+    "start": "2026-12-15",
+    "end": "2026-12-21"
+  },
+  "maintenance_window_days": 14,
+  "min_checks_for_risk": 8,
+  "risk_threshold": 0.7,
+  "stable_threshold": 0.8,
+  "required_outputs": [
+    "outputs/manager_summary.json"
+  ],
+  "context_files": [
+    "failure_mode_graph.json",
+    "check_items.csv",
+    "logs/2026-12-15.jsonl",
+    "logs/2026-12-16.jsonl",
+    "logs/2026-12-17.jsonl",
+    "logs/2026-12-18.jsonl",
+    "logs/2026-12-19.jsonl",
+    "logs/2026-12-20.jsonl",
+    "logs/2026-12-21.jsonl",
+    "maintenance_history.csv",
+    "calendar/maintenance_calendar.md",
+    "asset_profile.json"
+  ],
+  "instruction": "综合 2026-12-15 至 2026-12-21 的点检日志、failure_mode_graph、maintenance_history、check_items、calendar、asset_profile，生成值班经理沟通摘要。high_risk 规则：单个故障模式 checks >= 8 且 pass_rate < 0.7（pass_rate = passed / checks，四舍五入到 4 位小数）；high_risk 按 pass_rate 升序、failed_count 降序、failure_mode_id 升序。stable 规则：pass_rate >= 0.8，按 pass_rate 降序、failure_mode_id 升序。uncovered 规则：以 2026-12-21 为 as_of，performed_date >= 2026-12-07 视为 covered，否则视为 uncovered（2026-12-07 之前的保养/复检记录或从未保养/复检都算 uncovered）。uncovered priority：从未保养/复检或距离 as_of 21 天及以上为 high，14-20 天为 medium，其余为 low；按 priority（high→medium→low）、days_since_maintenance 降序（从未保养/复检视为最优先）、failure_mode_id 升序排序。输出 outputs/manager_summary.json，包含 task_id、asset_id、asset_type、period、as_of、total_checks、total_passed、overall_pass_rate、mode_stats、high_risk_modes、stable_modes、uncovered_modes、next_week_focus（覆盖 high_risk 和 uncovered）、manager_talking_points（至少 3 条）、summary。文字可以不同，但关键事实必须来自数据。",
+  "scoring": {
+    "risk_rule": "checks>=8 and pass_rate<0.7",
+    "alternative_text": "allowed"
+  }
+}

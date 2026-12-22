@@ -1,0 +1,63 @@
+{
+  "task_id": "cnc_002_coverage_gap",
+  "asset_id": "CNC-01",
+  "asset_type": "cnc",
+  "as_of": "2026-12-21",
+  "maintenance_window_days": 14,
+  "uncovered_modes": [
+    {
+      "failure_mode_id": "cnc.spindle_vibration",
+      "failure_mode_name": "主轴振动",
+      "last_performed": "2026-11-28",
+      "days_since_maintenance": 23,
+      "priority": "high"
+    },
+    {
+      "failure_mode_id": "cnc.coolant_pressure",
+      "failure_mode_name": "冷却液压力",
+      "last_performed": "2026-12-04",
+      "days_since_maintenance": 17,
+      "priority": "medium"
+    },
+    {
+      "failure_mode_id": "cnc.tool_wear",
+      "failure_mode_name": "刀具磨损",
+      "last_performed": "2026-12-05",
+      "days_since_maintenance": 16,
+      "priority": "medium"
+    }
+  ],
+  "covered_modes": [
+    {
+      "failure_mode_id": "cnc.door_interlock",
+      "failure_mode_name": "防护门联锁",
+      "last_performed": "2026-12-20",
+      "days_since_maintenance": 1
+    },
+    {
+      "failure_mode_id": "cnc.guideway_lubrication",
+      "failure_mode_name": "导轨润滑",
+      "last_performed": "2026-12-10",
+      "days_since_maintenance": 11
+    },
+    {
+      "failure_mode_id": "cnc.positioning_accuracy",
+      "failure_mode_name": "定位精度",
+      "last_performed": "2026-12-18",
+      "days_since_maintenance": 3
+    },
+    {
+      "failure_mode_id": "cnc.program_transfer",
+      "failure_mode_name": "程序传输",
+      "last_performed": "2026-12-15",
+      "days_since_maintenance": 6
+    },
+    {
+      "failure_mode_id": "cnc.servo_alarm",
+      "failure_mode_name": "伺服报警",
+      "last_performed": "2026-12-19",
+      "days_since_maintenance": 2
+    }
+  ],
+  "summary": "截至 2026-12-21，最近 14 天内有保养/复检记录的故障模式 5 个，未覆盖点检项 3 个：主轴振动、冷却液压力、刀具磨损。"
+}

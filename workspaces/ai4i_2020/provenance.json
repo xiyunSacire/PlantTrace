@@ -1,0 +1,42 @@
+{
+  "workspace_id": "ai4i_2020",
+  "version": "1.0.0",
+  "synthetic": true,
+  "license": "CC-BY-4.0",
+  "sources": [
+    {
+      "name": "AI4I 2020 Predictive Maintenance Dataset",
+      "owner": "Stephan Matzka / UCI Machine Learning Repository",
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://archive.ics.uci.edu/dataset/601/ai4i%202020%20predictive%20maintenance%20dataset",
+      "citation": "AI4I 2020 Predictive Maintenance Dataset [Dataset]. (2020). UCI Machine Learning Repository. https://doi.org/10.24432/C5HS5C.",
+      "raw_file": "workspaces/ai4i_2020/raw/ai4i2020.csv",
+      "note": "Public dataset is itself synthetic; this workspace uses a failure-event-enriched subset."
+    },
+    {
+      "name": "PlantTrace task overlay",
+      "license": "MIT",
+      "note": "Dates, inspection ids, check items, maintenance records, reports, profile and incoming raw logs are synthetic task scaffolding."
+    }
+  ],
+  "selection": {
+    "rows_total": 10000,
+    "rows_sample": 348,
+    "method": "all rows with any of TWF/HDF/PWF/OSF/RNF == 1 (failure-event-enriched; not representative prevalence)",
+    "mode_column_counts_full": {
+      "TWF": 46,
+      "HDF": 115,
+      "PWF": 95,
+      "OSF": 98,
+      "RNF": 19
+    }
+  },
+  "generation": {
+    "generator": "tools/build_ai4i_sample.py",
+    "method": "deterministic standard-library generator; task structure reused from tools/build_plant_demo.py",
+    "seed": "per-row UDI-based deterministic pseudorandom durations"
+  },
+  "privacy": "No real enterprise, employee, or production data; no PII. Public dataset rows are synthetic benchmark records.",
+  "disclaimer": "Independent public industrial-data sample for demonstration; not real factory data, not representative failure prevalence, and not production-certified."
+}

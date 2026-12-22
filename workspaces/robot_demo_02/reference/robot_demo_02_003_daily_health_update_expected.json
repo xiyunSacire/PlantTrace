@@ -1,0 +1,563 @@
+{
+  "task_id": "robot_demo_02_003_daily_health_update",
+  "asset_id": "ROBOT-02",
+  "asset_type": "robot",
+  "start_date": "2026-12-15",
+  "end_date": "2026-12-21",
+  "health_update_rate": 0.25,
+  "days": [
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-21"
+  ],
+  "daily_health": {
+    "2026-12-15": {
+      "robot.air_pressure": 0.775,
+      "robot.emergency_stop_loop": 0.82,
+      "robot.end_effector_positioning": 0.575,
+      "robot.gearbox_temperature": 0.465,
+      "robot.gripper_state": 0.85,
+      "robot.joint_current": 0.3,
+      "robot.safety_light_curtain": 0.88,
+      "robot.vision_calibration": 0.68
+    },
+    "2026-12-16": {
+      "robot.air_pressure": 0.83125,
+      "robot.emergency_stop_loop": 0.74,
+      "robot.end_effector_positioning": 0.55625,
+      "robot.gearbox_temperature": 0.47375,
+      "robot.gripper_state": 0.7625,
+      "robot.joint_current": 0.35,
+      "robot.safety_light_curtain": 0.785,
+      "robot.vision_calibration": 0.635
+    },
+    "2026-12-17": {
+      "robot.air_pressure": 0.873438,
+      "robot.emergency_stop_loop": 0.805,
+      "robot.end_effector_positioning": 0.667188,
+      "robot.gearbox_temperature": 0.480313,
+      "robot.gripper_state": 0.821875,
+      "robot.joint_current": 0.3875,
+      "robot.safety_light_curtain": 0.71375,
+      "robot.vision_calibration": 0.60125
+    },
+    "2026-12-18": {
+      "robot.air_pressure": 0.780079,
+      "robot.emergency_stop_loop": 0.72875,
+      "robot.end_effector_positioning": 0.750391,
+      "robot.gearbox_temperature": 0.610235,
+      "robot.gripper_state": 0.741406,
+      "robot.joint_current": 0.415625,
+      "robot.safety_light_curtain": 0.785312,
+      "robot.vision_calibration": 0.575937
+    },
+    "2026-12-19": {
+      "robot.air_pressure": 0.710059,
+      "robot.emergency_stop_loop": 0.796563,
+      "robot.end_effector_positioning": 0.687793,
+      "robot.gearbox_temperature": 0.582676,
+      "robot.gripper_state": 0.681055,
+      "robot.joint_current": 0.436719,
+      "robot.safety_light_curtain": 0.838984,
+      "robot.vision_calibration": 0.681953
+    },
+    "2026-12-20": {
+      "robot.air_pressure": 0.782544,
+      "robot.emergency_stop_loop": 0.597422,
+      "robot.end_effector_positioning": 0.765845,
+      "robot.gearbox_temperature": 0.687007,
+      "robot.gripper_state": 0.760791,
+      "robot.joint_current": 0.577539,
+      "robot.safety_light_curtain": 0.879238,
+      "robot.vision_calibration": 0.511465
+    },
+    "2026-12-21": {
+      "robot.air_pressure": 0.586908,
+      "robot.emergency_stop_loop": 0.698067,
+      "robot.end_effector_positioning": 0.824384,
+      "robot.gearbox_temperature": 0.515255,
+      "robot.gripper_state": 0.570593,
+      "robot.joint_current": 0.433154,
+      "robot.safety_light_curtain": 0.909428,
+      "robot.vision_calibration": 0.633599
+    }
+  },
+  "daily_updates": {
+    "2026-12-15": [
+      {
+        "failure_mode_id": "robot.joint_current",
+        "checks": 2,
+        "passed": 0,
+        "observed_pass_rate": 0.0,
+        "health_before": 0.4,
+        "health_after": 0.3
+      },
+      {
+        "failure_mode_id": "robot.air_pressure",
+        "checks": 2,
+        "passed": 2,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.7,
+        "health_after": 0.775
+      },
+      {
+        "failure_mode_id": "robot.gearbox_temperature",
+        "checks": 2,
+        "passed": 0,
+        "observed_pass_rate": 0.0,
+        "health_before": 0.62,
+        "health_after": 0.465
+      },
+      {
+        "failure_mode_id": "robot.vision_calibration",
+        "checks": 2,
+        "passed": 1,
+        "observed_pass_rate": 0.5,
+        "health_before": 0.74,
+        "health_after": 0.68
+      },
+      {
+        "failure_mode_id": "robot.gripper_state",
+        "checks": 2,
+        "passed": 2,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.8,
+        "health_after": 0.85
+      },
+      {
+        "failure_mode_id": "robot.end_effector_positioning",
+        "checks": 2,
+        "passed": 1,
+        "observed_pass_rate": 0.5,
+        "health_before": 0.6,
+        "health_after": 0.575
+      },
+      {
+        "failure_mode_id": "robot.safety_light_curtain",
+        "checks": 2,
+        "passed": 2,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.84,
+        "health_after": 0.88
+      },
+      {
+        "failure_mode_id": "robot.emergency_stop_loop",
+        "checks": 2,
+        "passed": 2,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.76,
+        "health_after": 0.82
+      }
+    ],
+    "2026-12-16": [
+      {
+        "failure_mode_id": "robot.joint_current",
+        "checks": 2,
+        "passed": 1,
+        "observed_pass_rate": 0.5,
+        "health_before": 0.3,
+        "health_after": 0.35
+      },
+      {
+        "failure_mode_id": "robot.air_pressure",
+        "checks": 2,
+        "passed": 2,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.775,
+        "health_after": 0.83125
+      },
+      {
+        "failure_mode_id": "robot.gearbox_temperature",
+        "checks": 2,
+        "passed": 1,
+        "observed_pass_rate": 0.5,
+        "health_before": 0.465,
+        "health_after": 0.47375
+      },
+      {
+        "failure_mode_id": "robot.vision_calibration",
+        "checks": 2,
+        "passed": 1,
+        "observed_pass_rate": 0.5,
+        "health_before": 0.68,
+        "health_after": 0.635
+      },
+      {
+        "failure_mode_id": "robot.gripper_state",
+        "checks": 2,
+        "passed": 1,
+        "observed_pass_rate": 0.5,
+        "health_before": 0.85,
+        "health_after": 0.7625
+      },
+      {
+        "failure_mode_id": "robot.end_effector_positioning",
+        "checks": 2,
+        "passed": 1,
+        "observed_pass_rate": 0.5,
+        "health_before": 0.575,
+        "health_after": 0.55625
+      },
+      {
+        "failure_mode_id": "robot.safety_light_curtain",
+        "checks": 2,
+        "passed": 1,
+        "observed_pass_rate": 0.5,
+        "health_before": 0.88,
+        "health_after": 0.785
+      },
+      {
+        "failure_mode_id": "robot.emergency_stop_loop",
+        "checks": 2,
+        "passed": 1,
+        "observed_pass_rate": 0.5,
+        "health_before": 0.82,
+        "health_after": 0.74
+      }
+    ],
+    "2026-12-17": [
+      {
+        "failure_mode_id": "robot.joint_current",
+        "checks": 2,
+        "passed": 1,
+        "observed_pass_rate": 0.5,
+        "health_before": 0.35,
+        "health_after": 0.3875
+      },
+      {
+        "failure_mode_id": "robot.air_pressure",
+        "checks": 2,
+        "passed": 2,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.83125,
+        "health_after": 0.873438
+      },
+      {
+        "failure_mode_id": "robot.gearbox_temperature",
+        "checks": 2,
+        "passed": 1,
+        "observed_pass_rate": 0.5,
+        "health_before": 0.47375,
+        "health_after": 0.480313
+      },
+      {
+        "failure_mode_id": "robot.vision_calibration",
+        "checks": 2,
+        "passed": 1,
+        "observed_pass_rate": 0.5,
+        "health_before": 0.635,
+        "health_after": 0.60125
+      },
+      {
+        "failure_mode_id": "robot.gripper_state",
+        "checks": 2,
+        "passed": 2,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.7625,
+        "health_after": 0.821875
+      },
+      {
+        "failure_mode_id": "robot.end_effector_positioning",
+        "checks": 2,
+        "passed": 2,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.55625,
+        "health_after": 0.667188
+      },
+      {
+        "failure_mode_id": "robot.safety_light_curtain",
+        "checks": 2,
+        "passed": 1,
+        "observed_pass_rate": 0.5,
+        "health_before": 0.785,
+        "health_after": 0.71375
+      },
+      {
+        "failure_mode_id": "robot.emergency_stop_loop",
+        "checks": 2,
+        "passed": 2,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.74,
+        "health_after": 0.805
+      }
+    ],
+    "2026-12-18": [
+      {
+        "failure_mode_id": "robot.joint_current",
+        "checks": 2,
+        "passed": 1,
+        "observed_pass_rate": 0.5,
+        "health_before": 0.3875,
+        "health_after": 0.415625
+      },
+      {
+        "failure_mode_id": "robot.air_pressure",
+        "checks": 2,
+        "passed": 1,
+        "observed_pass_rate": 0.5,
+        "health_before": 0.873438,
+        "health_after": 0.780079
+      },
+      {
+        "failure_mode_id": "robot.gearbox_temperature",
+        "checks": 2,
+        "passed": 2,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.480313,
+        "health_after": 0.610235
+      },
+      {
+        "failure_mode_id": "robot.vision_calibration",
+        "checks": 2,
+        "passed": 1,
+        "observed_pass_rate": 0.5,
+        "health_before": 0.60125,
+        "health_after": 0.575937
+      },
+      {
+        "failure_mode_id": "robot.gripper_state",
+        "checks": 2,
+        "passed": 1,
+        "observed_pass_rate": 0.5,
+        "health_before": 0.821875,
+        "health_after": 0.741406
+      },
+      {
+        "failure_mode_id": "robot.end_effector_positioning",
+        "checks": 2,
+        "passed": 2,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.667188,
+        "health_after": 0.750391
+      },
+      {
+        "failure_mode_id": "robot.safety_light_curtain",
+        "checks": 2,
+        "passed": 2,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.71375,
+        "health_after": 0.785312
+      },
+      {
+        "failure_mode_id": "robot.emergency_stop_loop",
+        "checks": 2,
+        "passed": 1,
+        "observed_pass_rate": 0.5,
+        "health_before": 0.805,
+        "health_after": 0.72875
+      }
+    ],
+    "2026-12-19": [
+      {
+        "failure_mode_id": "robot.joint_current",
+        "checks": 2,
+        "passed": 1,
+        "observed_pass_rate": 0.5,
+        "health_before": 0.415625,
+        "health_after": 0.436719
+      },
+      {
+        "failure_mode_id": "robot.air_pressure",
+        "checks": 2,
+        "passed": 1,
+        "observed_pass_rate": 0.5,
+        "health_before": 0.780079,
+        "health_after": 0.710059
+      },
+      {
+        "failure_mode_id": "robot.gearbox_temperature",
+        "checks": 2,
+        "passed": 1,
+        "observed_pass_rate": 0.5,
+        "health_before": 0.610235,
+        "health_after": 0.582676
+      },
+      {
+        "failure_mode_id": "robot.vision_calibration",
+        "checks": 2,
+        "passed": 2,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.575937,
+        "health_after": 0.681953
+      },
+      {
+        "failure_mode_id": "robot.gripper_state",
+        "checks": 2,
+        "passed": 1,
+        "observed_pass_rate": 0.5,
+        "health_before": 0.741406,
+        "health_after": 0.681055
+      },
+      {
+        "failure_mode_id": "robot.end_effector_positioning",
+        "checks": 2,
+        "passed": 1,
+        "observed_pass_rate": 0.5,
+        "health_before": 0.750391,
+        "health_after": 0.687793
+      },
+      {
+        "failure_mode_id": "robot.safety_light_curtain",
+        "checks": 2,
+        "passed": 2,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.785312,
+        "health_after": 0.838984
+      },
+      {
+        "failure_mode_id": "robot.emergency_stop_loop",
+        "checks": 2,
+        "passed": 2,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.72875,
+        "health_after": 0.796563
+      }
+    ],
+    "2026-12-20": [
+      {
+        "failure_mode_id": "robot.joint_current",
+        "checks": 1,
+        "passed": 1,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.436719,
+        "health_after": 0.577539
+      },
+      {
+        "failure_mode_id": "robot.air_pressure",
+        "checks": 1,
+        "passed": 1,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.710059,
+        "health_after": 0.782544
+      },
+      {
+        "failure_mode_id": "robot.gearbox_temperature",
+        "checks": 1,
+        "passed": 1,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.582676,
+        "health_after": 0.687007
+      },
+      {
+        "failure_mode_id": "robot.vision_calibration",
+        "checks": 1,
+        "passed": 0,
+        "observed_pass_rate": 0.0,
+        "health_before": 0.681953,
+        "health_after": 0.511465
+      },
+      {
+        "failure_mode_id": "robot.gripper_state",
+        "checks": 1,
+        "passed": 1,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.681055,
+        "health_after": 0.760791
+      },
+      {
+        "failure_mode_id": "robot.end_effector_positioning",
+        "checks": 1,
+        "passed": 1,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.687793,
+        "health_after": 0.765845
+      },
+      {
+        "failure_mode_id": "robot.safety_light_curtain",
+        "checks": 1,
+        "passed": 1,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.838984,
+        "health_after": 0.879238
+      },
+      {
+        "failure_mode_id": "robot.emergency_stop_loop",
+        "checks": 1,
+        "passed": 0,
+        "observed_pass_rate": 0.0,
+        "health_before": 0.796563,
+        "health_after": 0.597422
+      }
+    ],
+    "2026-12-21": [
+      {
+        "failure_mode_id": "robot.joint_current",
+        "checks": 1,
+        "passed": 0,
+        "observed_pass_rate": 0.0,
+        "health_before": 0.577539,
+        "health_after": 0.433154
+      },
+      {
+        "failure_mode_id": "robot.air_pressure",
+        "checks": 1,
+        "passed": 0,
+        "observed_pass_rate": 0.0,
+        "health_before": 0.782544,
+        "health_after": 0.586908
+      },
+      {
+        "failure_mode_id": "robot.gearbox_temperature",
+        "checks": 1,
+        "passed": 0,
+        "observed_pass_rate": 0.0,
+        "health_before": 0.687007,
+        "health_after": 0.515255
+      },
+      {
+        "failure_mode_id": "robot.vision_calibration",
+        "checks": 1,
+        "passed": 1,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.511465,
+        "health_after": 0.633599
+      },
+      {
+        "failure_mode_id": "robot.gripper_state",
+        "checks": 1,
+        "passed": 0,
+        "observed_pass_rate": 0.0,
+        "health_before": 0.760791,
+        "health_after": 0.570593
+      },
+      {
+        "failure_mode_id": "robot.end_effector_positioning",
+        "checks": 1,
+        "passed": 1,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.765845,
+        "health_after": 0.824384
+      },
+      {
+        "failure_mode_id": "robot.safety_light_curtain",
+        "checks": 1,
+        "passed": 1,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.879238,
+        "health_after": 0.909428
+      },
+      {
+        "failure_mode_id": "robot.emergency_stop_loop",
+        "checks": 1,
+        "passed": 1,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.597422,
+        "health_after": 0.698067
+      }
+    ]
+  },
+  "final_health": {
+    "robot.air_pressure": 0.586908,
+    "robot.emergency_stop_loop": 0.698067,
+    "robot.end_effector_positioning": 0.824384,
+    "robot.gearbox_temperature": 0.515255,
+    "robot.gripper_state": 0.570593,
+    "robot.joint_current": 0.433154,
+    "robot.safety_light_curtain": 0.909428,
+    "robot.vision_calibration": 0.633599
+  }
+}

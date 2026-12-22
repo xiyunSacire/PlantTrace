@@ -1,0 +1,371 @@
+{
+  "task_id": "ai4i_003_daily_health_update",
+  "asset_id": "AI4I-01",
+  "asset_type": "ai4i",
+  "start_date": "2026-12-15",
+  "end_date": "2026-12-21",
+  "health_update_rate": 0.25,
+  "days": [
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-21"
+  ],
+  "daily_health": {
+    "2026-12-15": {
+      "ai4i.heat_dissipation_failure": 0.752155,
+      "ai4i.overstrain_failure": 0.683793,
+      "ai4i.power_failure": 0.675258,
+      "ai4i.random_failure": 0.944051,
+      "ai4i.tool_wear_failure": 0.875862
+    },
+    "2026-12-16": {
+      "ai4i.heat_dissipation_failure": 0.779116,
+      "ai4i.overstrain_failure": 0.687845,
+      "ai4i.power_failure": 0.681443,
+      "ai4i.random_failure": 0.933038,
+      "ai4i.tool_wear_failure": 0.861897
+    },
+    "2026-12-17": {
+      "ai4i.heat_dissipation_failure": 0.659337,
+      "ai4i.overstrain_failure": 0.735884,
+      "ai4i.power_failure": 0.716082,
+      "ai4i.random_failure": 0.949779,
+      "ai4i.tool_wear_failure": 0.881423
+    },
+    "2026-12-18": {
+      "ai4i.heat_dissipation_failure": 0.520013,
+      "ai4i.overstrain_failure": 0.786607,
+      "ai4i.power_failure": 0.761551,
+      "ai4i.random_failure": 0.962334,
+      "ai4i.tool_wear_failure": 0.900863
+    },
+    "2026-12-19": {
+      "ai4i.heat_dissipation_failure": 0.49501,
+      "ai4i.overstrain_failure": 0.779955,
+      "ai4i.power_failure": 0.781163,
+      "ai4i.random_failure": 0.966751,
+      "ai4i.tool_wear_failure": 0.900647
+    },
+    "2026-12-20": {
+      "ai4i.heat_dissipation_failure": 0.621258,
+      "ai4i.overstrain_failure": 0.764966,
+      "ai4i.power_failure": 0.730872,
+      "ai4i.random_failure": 0.930063,
+      "ai4i.tool_wear_failure": 0.875485
+    },
+    "2026-12-21": {
+      "ai4i.heat_dissipation_failure": 0.715943,
+      "ai4i.overstrain_failure": 0.68597,
+      "ai4i.power_failure": 0.731827,
+      "ai4i.random_failure": 0.942445,
+      "ai4i.tool_wear_failure": 0.845389
+    }
+  },
+  "daily_updates": {
+    "2026-12-15": [
+      {
+        "failure_mode_id": "ai4i.tool_wear_failure",
+        "checks": 50,
+        "passed": 45,
+        "observed_pass_rate": 0.9,
+        "health_before": 0.867816,
+        "health_after": 0.875862
+      },
+      {
+        "failure_mode_id": "ai4i.heat_dissipation_failure",
+        "checks": 50,
+        "passed": 50,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.66954,
+        "health_after": 0.752155
+      },
+      {
+        "failure_mode_id": "ai4i.power_failure",
+        "checks": 50,
+        "passed": 26,
+        "observed_pass_rate": 0.52,
+        "health_before": 0.727011,
+        "health_after": 0.675258
+      },
+      {
+        "failure_mode_id": "ai4i.overstrain_failure",
+        "checks": 50,
+        "passed": 29,
+        "observed_pass_rate": 0.58,
+        "health_before": 0.718391,
+        "health_after": 0.683793
+      },
+      {
+        "failure_mode_id": "ai4i.random_failure",
+        "checks": 50,
+        "passed": 47,
+        "observed_pass_rate": 0.94,
+        "health_before": 0.945402,
+        "health_after": 0.944051
+      }
+    ],
+    "2026-12-16": [
+      {
+        "failure_mode_id": "ai4i.tool_wear_failure",
+        "checks": 50,
+        "passed": 41,
+        "observed_pass_rate": 0.82,
+        "health_before": 0.875862,
+        "health_after": 0.861897
+      },
+      {
+        "failure_mode_id": "ai4i.heat_dissipation_failure",
+        "checks": 50,
+        "passed": 43,
+        "observed_pass_rate": 0.86,
+        "health_before": 0.752155,
+        "health_after": 0.779116
+      },
+      {
+        "failure_mode_id": "ai4i.power_failure",
+        "checks": 50,
+        "passed": 35,
+        "observed_pass_rate": 0.7,
+        "health_before": 0.675258,
+        "health_after": 0.681443
+      },
+      {
+        "failure_mode_id": "ai4i.overstrain_failure",
+        "checks": 50,
+        "passed": 35,
+        "observed_pass_rate": 0.7,
+        "health_before": 0.683793,
+        "health_after": 0.687845
+      },
+      {
+        "failure_mode_id": "ai4i.random_failure",
+        "checks": 50,
+        "passed": 45,
+        "observed_pass_rate": 0.9,
+        "health_before": 0.944051,
+        "health_after": 0.933038
+      }
+    ],
+    "2026-12-17": [
+      {
+        "failure_mode_id": "ai4i.tool_wear_failure",
+        "checks": 50,
+        "passed": 47,
+        "observed_pass_rate": 0.94,
+        "health_before": 0.861897,
+        "health_after": 0.881423
+      },
+      {
+        "failure_mode_id": "ai4i.heat_dissipation_failure",
+        "checks": 50,
+        "passed": 15,
+        "observed_pass_rate": 0.3,
+        "health_before": 0.779116,
+        "health_after": 0.659337
+      },
+      {
+        "failure_mode_id": "ai4i.power_failure",
+        "checks": 50,
+        "passed": 41,
+        "observed_pass_rate": 0.82,
+        "health_before": 0.681443,
+        "health_after": 0.716082
+      },
+      {
+        "failure_mode_id": "ai4i.overstrain_failure",
+        "checks": 50,
+        "passed": 44,
+        "observed_pass_rate": 0.88,
+        "health_before": 0.687845,
+        "health_after": 0.735884
+      },
+      {
+        "failure_mode_id": "ai4i.random_failure",
+        "checks": 50,
+        "passed": 50,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.933038,
+        "health_after": 0.949779
+      }
+    ],
+    "2026-12-18": [
+      {
+        "failure_mode_id": "ai4i.tool_wear_failure",
+        "checks": 49,
+        "passed": 47,
+        "observed_pass_rate": 0.959184,
+        "health_before": 0.881423,
+        "health_after": 0.900863
+      },
+      {
+        "failure_mode_id": "ai4i.heat_dissipation_failure",
+        "checks": 49,
+        "passed": 5,
+        "observed_pass_rate": 0.102041,
+        "health_before": 0.659337,
+        "health_after": 0.520013
+      },
+      {
+        "failure_mode_id": "ai4i.power_failure",
+        "checks": 49,
+        "passed": 44,
+        "observed_pass_rate": 0.897959,
+        "health_before": 0.716082,
+        "health_after": 0.761551
+      },
+      {
+        "failure_mode_id": "ai4i.overstrain_failure",
+        "checks": 49,
+        "passed": 46,
+        "observed_pass_rate": 0.938776,
+        "health_before": 0.735884,
+        "health_after": 0.786607
+      },
+      {
+        "failure_mode_id": "ai4i.random_failure",
+        "checks": 49,
+        "passed": 49,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.949779,
+        "health_after": 0.962334
+      }
+    ],
+    "2026-12-19": [
+      {
+        "failure_mode_id": "ai4i.tool_wear_failure",
+        "checks": 50,
+        "passed": 45,
+        "observed_pass_rate": 0.9,
+        "health_before": 0.900863,
+        "health_after": 0.900647
+      },
+      {
+        "failure_mode_id": "ai4i.heat_dissipation_failure",
+        "checks": 50,
+        "passed": 21,
+        "observed_pass_rate": 0.42,
+        "health_before": 0.520013,
+        "health_after": 0.49501
+      },
+      {
+        "failure_mode_id": "ai4i.power_failure",
+        "checks": 50,
+        "passed": 42,
+        "observed_pass_rate": 0.84,
+        "health_before": 0.761551,
+        "health_after": 0.781163
+      },
+      {
+        "failure_mode_id": "ai4i.overstrain_failure",
+        "checks": 50,
+        "passed": 38,
+        "observed_pass_rate": 0.76,
+        "health_before": 0.786607,
+        "health_after": 0.779955
+      },
+      {
+        "failure_mode_id": "ai4i.random_failure",
+        "checks": 50,
+        "passed": 49,
+        "observed_pass_rate": 0.98,
+        "health_before": 0.962334,
+        "health_after": 0.966751
+      }
+    ],
+    "2026-12-20": [
+      {
+        "failure_mode_id": "ai4i.tool_wear_failure",
+        "checks": 50,
+        "passed": 40,
+        "observed_pass_rate": 0.8,
+        "health_before": 0.900647,
+        "health_after": 0.875485
+      },
+      {
+        "failure_mode_id": "ai4i.heat_dissipation_failure",
+        "checks": 50,
+        "passed": 50,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.49501,
+        "health_after": 0.621258
+      },
+      {
+        "failure_mode_id": "ai4i.power_failure",
+        "checks": 50,
+        "passed": 29,
+        "observed_pass_rate": 0.58,
+        "health_before": 0.781163,
+        "health_after": 0.730872
+      },
+      {
+        "failure_mode_id": "ai4i.overstrain_failure",
+        "checks": 50,
+        "passed": 36,
+        "observed_pass_rate": 0.72,
+        "health_before": 0.779955,
+        "health_after": 0.764966
+      },
+      {
+        "failure_mode_id": "ai4i.random_failure",
+        "checks": 50,
+        "passed": 41,
+        "observed_pass_rate": 0.82,
+        "health_before": 0.966751,
+        "health_after": 0.930063
+      }
+    ],
+    "2026-12-21": [
+      {
+        "failure_mode_id": "ai4i.tool_wear_failure",
+        "checks": 49,
+        "passed": 37,
+        "observed_pass_rate": 0.755102,
+        "health_before": 0.875485,
+        "health_after": 0.845389
+      },
+      {
+        "failure_mode_id": "ai4i.heat_dissipation_failure",
+        "checks": 49,
+        "passed": 49,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.621258,
+        "health_after": 0.715943
+      },
+      {
+        "failure_mode_id": "ai4i.power_failure",
+        "checks": 49,
+        "passed": 36,
+        "observed_pass_rate": 0.734694,
+        "health_before": 0.730872,
+        "health_after": 0.731827
+      },
+      {
+        "failure_mode_id": "ai4i.overstrain_failure",
+        "checks": 49,
+        "passed": 22,
+        "observed_pass_rate": 0.44898,
+        "health_before": 0.764966,
+        "health_after": 0.68597
+      },
+      {
+        "failure_mode_id": "ai4i.random_failure",
+        "checks": 49,
+        "passed": 48,
+        "observed_pass_rate": 0.979592,
+        "health_before": 0.930063,
+        "health_after": 0.942445
+      }
+    ]
+  },
+  "final_health": {
+    "ai4i.heat_dissipation_failure": 0.715943,
+    "ai4i.overstrain_failure": 0.68597,
+    "ai4i.power_failure": 0.731827,
+    "ai4i.random_failure": 0.942445,
+    "ai4i.tool_wear_failure": 0.845389
+  }
+}

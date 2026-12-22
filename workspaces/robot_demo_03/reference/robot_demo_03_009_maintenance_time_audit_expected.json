@@ -1,0 +1,194 @@
+{
+  "task_id": "robot_demo_03_009_maintenance_time_audit",
+  "asset_id": "ROBOT-03",
+  "asset_type": "robot",
+  "period": {
+    "start": "2026-12-15",
+    "end": "2026-12-21"
+  },
+  "total_checks": 96,
+  "total_passed": 63,
+  "overall_pass_rate": 0.6562,
+  "total_duration_sec": 8465,
+  "total_duration_minutes": 141.1,
+  "avg_duration_per_check_sec": 88.2,
+  "mode_time": [
+    {
+      "failure_mode_id": "robot.joint_current",
+      "failure_mode_name": "关节电流",
+      "checks": 12,
+      "passed": 5,
+      "pass_rate": 0.4167,
+      "total_duration_sec": 1607,
+      "avg_duration_sec": 133.9,
+      "seconds_per_pass": 321.4,
+      "time_share": 0.1898
+    },
+    {
+      "failure_mode_id": "robot.air_pressure",
+      "failure_mode_name": "气路压力",
+      "checks": 12,
+      "passed": 9,
+      "pass_rate": 0.75,
+      "total_duration_sec": 888,
+      "avg_duration_sec": 74.0,
+      "seconds_per_pass": 98.7,
+      "time_share": 0.1049
+    },
+    {
+      "failure_mode_id": "robot.gearbox_temperature",
+      "failure_mode_name": "减速机温度",
+      "checks": 12,
+      "passed": 6,
+      "pass_rate": 0.5,
+      "total_duration_sec": 1069,
+      "avg_duration_sec": 89.1,
+      "seconds_per_pass": 178.2,
+      "time_share": 0.1263
+    },
+    {
+      "failure_mode_id": "robot.vision_calibration",
+      "failure_mode_name": "视觉标定",
+      "checks": 12,
+      "passed": 7,
+      "pass_rate": 0.5833,
+      "total_duration_sec": 788,
+      "avg_duration_sec": 65.7,
+      "seconds_per_pass": 112.6,
+      "time_share": 0.0931
+    },
+    {
+      "failure_mode_id": "robot.gripper_state",
+      "failure_mode_name": "夹具状态",
+      "checks": 12,
+      "passed": 8,
+      "pass_rate": 0.6667,
+      "total_duration_sec": 1353,
+      "avg_duration_sec": 112.8,
+      "seconds_per_pass": 169.1,
+      "time_share": 0.1598
+    },
+    {
+      "failure_mode_id": "robot.end_effector_positioning",
+      "failure_mode_name": "末端定位",
+      "checks": 12,
+      "passed": 9,
+      "pass_rate": 0.75,
+      "total_duration_sec": 1058,
+      "avg_duration_sec": 88.2,
+      "seconds_per_pass": 117.6,
+      "time_share": 0.125
+    },
+    {
+      "failure_mode_id": "robot.safety_light_curtain",
+      "failure_mode_name": "安全光栅",
+      "checks": 12,
+      "passed": 10,
+      "pass_rate": 0.8333,
+      "total_duration_sec": 712,
+      "avg_duration_sec": 59.3,
+      "seconds_per_pass": 71.2,
+      "time_share": 0.0841
+    },
+    {
+      "failure_mode_id": "robot.emergency_stop_loop",
+      "failure_mode_name": "急停回路",
+      "checks": 12,
+      "passed": 9,
+      "pass_rate": 0.75,
+      "total_duration_sec": 990,
+      "avg_duration_sec": 82.5,
+      "seconds_per_pass": 110.0,
+      "time_share": 0.117
+    }
+  ],
+  "day_duration": [
+    {
+      "date": "2026-12-15",
+      "checks": 16,
+      "passed": 9,
+      "pass_rate": 0.5625,
+      "total_duration_sec": 1301,
+      "avg_duration_sec": 81.3
+    },
+    {
+      "date": "2026-12-16",
+      "checks": 16,
+      "passed": 11,
+      "pass_rate": 0.6875,
+      "total_duration_sec": 1648,
+      "avg_duration_sec": 103.0
+    },
+    {
+      "date": "2026-12-17",
+      "checks": 16,
+      "passed": 8,
+      "pass_rate": 0.5,
+      "total_duration_sec": 1263,
+      "avg_duration_sec": 78.9
+    },
+    {
+      "date": "2026-12-18",
+      "checks": 16,
+      "passed": 12,
+      "pass_rate": 0.75,
+      "total_duration_sec": 1547,
+      "avg_duration_sec": 96.7
+    },
+    {
+      "date": "2026-12-19",
+      "checks": 16,
+      "passed": 15,
+      "pass_rate": 0.9375,
+      "total_duration_sec": 1140,
+      "avg_duration_sec": 71.2
+    },
+    {
+      "date": "2026-12-20",
+      "checks": 8,
+      "passed": 5,
+      "pass_rate": 0.625,
+      "total_duration_sec": 808,
+      "avg_duration_sec": 101.0
+    },
+    {
+      "date": "2026-12-21",
+      "checks": 8,
+      "passed": 3,
+      "pass_rate": 0.375,
+      "total_duration_sec": 758,
+      "avg_duration_sec": 94.8
+    }
+  ],
+  "slow_modes": [
+    "robot.joint_current",
+    "robot.gripper_state"
+  ],
+  "slow_and_high_risk": [
+    "robot.joint_current",
+    "robot.gripper_state"
+  ],
+  "slowest_mode": {
+    "failure_mode_id": "robot.joint_current",
+    "failure_mode_name": "关节电流",
+    "avg_duration_sec": 133.9
+  },
+  "fastest_mode": {
+    "failure_mode_id": "robot.safety_light_curtain",
+    "failure_mode_name": "安全光栅",
+    "avg_duration_sec": 59.3
+  },
+  "maintenance_minutes_by_mode": {
+    "robot.joint_current": 105,
+    "robot.air_pressure": 55,
+    "robot.gearbox_temperature": 75,
+    "robot.vision_calibration": 55,
+    "robot.gripper_state": 75,
+    "robot.end_effector_positioning": 25,
+    "robot.safety_light_curtain": 30,
+    "robot.emergency_stop_loop": 75
+  },
+  "maintenance_sessions": 15,
+  "maintenance_minutes_total": 495,
+  "summary": "本周期共完成 96 次点检，累计用时 141.1 分钟，平均每次点检 88.2 秒；用时最长的故障模式是关节电流（平均 133.9 秒）。"
+}

@@ -1,0 +1,563 @@
+{
+  "task_id": "conveyor_demo_03_003_daily_health_update",
+  "asset_id": "CONVEYOR-03",
+  "asset_type": "conveyor",
+  "start_date": "2026-12-15",
+  "end_date": "2026-12-21",
+  "health_update_rate": 0.25,
+  "days": [
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-21"
+  ],
+  "daily_health": {
+    "2026-12-15": {
+      "conveyor.bearing_vibration": 0.525,
+      "conveyor.belt_deviation": 0.52,
+      "conveyor.emergency_stop": 0.85,
+      "conveyor.material_blockage": 0.57,
+      "conveyor.motor_temperature": 0.56,
+      "conveyor.photoelectric_detection": 0.62,
+      "conveyor.tension": 0.67,
+      "conveyor.vfd_alarm": 0.665
+    },
+    "2026-12-16": {
+      "conveyor.bearing_vibration": 0.64375,
+      "conveyor.belt_deviation": 0.39,
+      "conveyor.emergency_stop": 0.8875,
+      "conveyor.material_blockage": 0.6775,
+      "conveyor.motor_temperature": 0.545,
+      "conveyor.photoelectric_detection": 0.59,
+      "conveyor.tension": 0.7525,
+      "conveyor.vfd_alarm": 0.62375
+    },
+    "2026-12-17": {
+      "conveyor.bearing_vibration": 0.607813,
+      "conveyor.belt_deviation": 0.2925,
+      "conveyor.emergency_stop": 0.790625,
+      "conveyor.material_blockage": 0.633125,
+      "conveyor.motor_temperature": 0.53375,
+      "conveyor.photoelectric_detection": 0.6925,
+      "conveyor.tension": 0.564375,
+      "conveyor.vfd_alarm": 0.717812
+    },
+    "2026-12-18": {
+      "conveyor.bearing_vibration": 0.70586,
+      "conveyor.belt_deviation": 0.219375,
+      "conveyor.emergency_stop": 0.842969,
+      "conveyor.material_blockage": 0.724844,
+      "conveyor.motor_temperature": 0.525312,
+      "conveyor.photoelectric_detection": 0.644375,
+      "conveyor.tension": 0.673281,
+      "conveyor.vfd_alarm": 0.788359
+    },
+    "2026-12-19": {
+      "conveyor.bearing_vibration": 0.779395,
+      "conveyor.belt_deviation": 0.414531,
+      "conveyor.emergency_stop": 0.882227,
+      "conveyor.material_blockage": 0.793633,
+      "conveyor.motor_temperature": 0.518984,
+      "conveyor.photoelectric_detection": 0.733281,
+      "conveyor.tension": 0.754961,
+      "conveyor.vfd_alarm": 0.841269
+    },
+    "2026-12-20": {
+      "conveyor.bearing_vibration": 0.584546,
+      "conveyor.belt_deviation": 0.560898,
+      "conveyor.emergency_stop": 0.91167,
+      "conveyor.material_blockage": 0.595225,
+      "conveyor.motor_temperature": 0.389238,
+      "conveyor.photoelectric_detection": 0.799961,
+      "conveyor.tension": 0.816221,
+      "conveyor.vfd_alarm": 0.880952
+    },
+    "2026-12-21": {
+      "conveyor.bearing_vibration": 0.43841,
+      "conveyor.belt_deviation": 0.420674,
+      "conveyor.emergency_stop": 0.683752,
+      "conveyor.material_blockage": 0.696419,
+      "conveyor.motor_temperature": 0.541929,
+      "conveyor.photoelectric_detection": 0.849971,
+      "conveyor.tension": 0.612166,
+      "conveyor.vfd_alarm": 0.660714
+    }
+  },
+  "daily_updates": {
+    "2026-12-15": [
+      {
+        "failure_mode_id": "conveyor.belt_deviation",
+        "checks": 2,
+        "passed": 2,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.36,
+        "health_after": 0.52
+      },
+      {
+        "failure_mode_id": "conveyor.photoelectric_detection",
+        "checks": 2,
+        "passed": 1,
+        "observed_pass_rate": 0.5,
+        "health_before": 0.66,
+        "health_after": 0.62
+      },
+      {
+        "failure_mode_id": "conveyor.motor_temperature",
+        "checks": 2,
+        "passed": 1,
+        "observed_pass_rate": 0.5,
+        "health_before": 0.58,
+        "health_after": 0.56
+      },
+      {
+        "failure_mode_id": "conveyor.bearing_vibration",
+        "checks": 2,
+        "passed": 0,
+        "observed_pass_rate": 0.0,
+        "health_before": 0.7,
+        "health_after": 0.525
+      },
+      {
+        "failure_mode_id": "conveyor.material_blockage",
+        "checks": 2,
+        "passed": 0,
+        "observed_pass_rate": 0.0,
+        "health_before": 0.76,
+        "health_after": 0.57
+      },
+      {
+        "failure_mode_id": "conveyor.tension",
+        "checks": 2,
+        "passed": 2,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.56,
+        "health_after": 0.67
+      },
+      {
+        "failure_mode_id": "conveyor.emergency_stop",
+        "checks": 2,
+        "passed": 2,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.8,
+        "health_after": 0.85
+      },
+      {
+        "failure_mode_id": "conveyor.vfd_alarm",
+        "checks": 2,
+        "passed": 1,
+        "observed_pass_rate": 0.5,
+        "health_before": 0.72,
+        "health_after": 0.665
+      }
+    ],
+    "2026-12-16": [
+      {
+        "failure_mode_id": "conveyor.belt_deviation",
+        "checks": 2,
+        "passed": 0,
+        "observed_pass_rate": 0.0,
+        "health_before": 0.52,
+        "health_after": 0.39
+      },
+      {
+        "failure_mode_id": "conveyor.photoelectric_detection",
+        "checks": 2,
+        "passed": 1,
+        "observed_pass_rate": 0.5,
+        "health_before": 0.62,
+        "health_after": 0.59
+      },
+      {
+        "failure_mode_id": "conveyor.motor_temperature",
+        "checks": 2,
+        "passed": 1,
+        "observed_pass_rate": 0.5,
+        "health_before": 0.56,
+        "health_after": 0.545
+      },
+      {
+        "failure_mode_id": "conveyor.bearing_vibration",
+        "checks": 2,
+        "passed": 2,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.525,
+        "health_after": 0.64375
+      },
+      {
+        "failure_mode_id": "conveyor.material_blockage",
+        "checks": 2,
+        "passed": 2,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.57,
+        "health_after": 0.6775
+      },
+      {
+        "failure_mode_id": "conveyor.tension",
+        "checks": 2,
+        "passed": 2,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.67,
+        "health_after": 0.7525
+      },
+      {
+        "failure_mode_id": "conveyor.emergency_stop",
+        "checks": 2,
+        "passed": 2,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.85,
+        "health_after": 0.8875
+      },
+      {
+        "failure_mode_id": "conveyor.vfd_alarm",
+        "checks": 2,
+        "passed": 1,
+        "observed_pass_rate": 0.5,
+        "health_before": 0.665,
+        "health_after": 0.62375
+      }
+    ],
+    "2026-12-17": [
+      {
+        "failure_mode_id": "conveyor.belt_deviation",
+        "checks": 2,
+        "passed": 0,
+        "observed_pass_rate": 0.0,
+        "health_before": 0.39,
+        "health_after": 0.2925
+      },
+      {
+        "failure_mode_id": "conveyor.photoelectric_detection",
+        "checks": 2,
+        "passed": 2,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.59,
+        "health_after": 0.6925
+      },
+      {
+        "failure_mode_id": "conveyor.motor_temperature",
+        "checks": 2,
+        "passed": 1,
+        "observed_pass_rate": 0.5,
+        "health_before": 0.545,
+        "health_after": 0.53375
+      },
+      {
+        "failure_mode_id": "conveyor.bearing_vibration",
+        "checks": 2,
+        "passed": 1,
+        "observed_pass_rate": 0.5,
+        "health_before": 0.64375,
+        "health_after": 0.607813
+      },
+      {
+        "failure_mode_id": "conveyor.material_blockage",
+        "checks": 2,
+        "passed": 1,
+        "observed_pass_rate": 0.5,
+        "health_before": 0.6775,
+        "health_after": 0.633125
+      },
+      {
+        "failure_mode_id": "conveyor.tension",
+        "checks": 2,
+        "passed": 0,
+        "observed_pass_rate": 0.0,
+        "health_before": 0.7525,
+        "health_after": 0.564375
+      },
+      {
+        "failure_mode_id": "conveyor.emergency_stop",
+        "checks": 2,
+        "passed": 1,
+        "observed_pass_rate": 0.5,
+        "health_before": 0.8875,
+        "health_after": 0.790625
+      },
+      {
+        "failure_mode_id": "conveyor.vfd_alarm",
+        "checks": 2,
+        "passed": 2,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.62375,
+        "health_after": 0.717812
+      }
+    ],
+    "2026-12-18": [
+      {
+        "failure_mode_id": "conveyor.belt_deviation",
+        "checks": 2,
+        "passed": 0,
+        "observed_pass_rate": 0.0,
+        "health_before": 0.2925,
+        "health_after": 0.219375
+      },
+      {
+        "failure_mode_id": "conveyor.photoelectric_detection",
+        "checks": 2,
+        "passed": 1,
+        "observed_pass_rate": 0.5,
+        "health_before": 0.6925,
+        "health_after": 0.644375
+      },
+      {
+        "failure_mode_id": "conveyor.motor_temperature",
+        "checks": 2,
+        "passed": 1,
+        "observed_pass_rate": 0.5,
+        "health_before": 0.53375,
+        "health_after": 0.525312
+      },
+      {
+        "failure_mode_id": "conveyor.bearing_vibration",
+        "checks": 2,
+        "passed": 2,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.607813,
+        "health_after": 0.70586
+      },
+      {
+        "failure_mode_id": "conveyor.material_blockage",
+        "checks": 2,
+        "passed": 2,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.633125,
+        "health_after": 0.724844
+      },
+      {
+        "failure_mode_id": "conveyor.tension",
+        "checks": 2,
+        "passed": 2,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.564375,
+        "health_after": 0.673281
+      },
+      {
+        "failure_mode_id": "conveyor.emergency_stop",
+        "checks": 2,
+        "passed": 2,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.790625,
+        "health_after": 0.842969
+      },
+      {
+        "failure_mode_id": "conveyor.vfd_alarm",
+        "checks": 2,
+        "passed": 2,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.717812,
+        "health_after": 0.788359
+      }
+    ],
+    "2026-12-19": [
+      {
+        "failure_mode_id": "conveyor.belt_deviation",
+        "checks": 2,
+        "passed": 2,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.219375,
+        "health_after": 0.414531
+      },
+      {
+        "failure_mode_id": "conveyor.photoelectric_detection",
+        "checks": 2,
+        "passed": 2,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.644375,
+        "health_after": 0.733281
+      },
+      {
+        "failure_mode_id": "conveyor.motor_temperature",
+        "checks": 2,
+        "passed": 1,
+        "observed_pass_rate": 0.5,
+        "health_before": 0.525312,
+        "health_after": 0.518984
+      },
+      {
+        "failure_mode_id": "conveyor.bearing_vibration",
+        "checks": 2,
+        "passed": 2,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.70586,
+        "health_after": 0.779395
+      },
+      {
+        "failure_mode_id": "conveyor.material_blockage",
+        "checks": 2,
+        "passed": 2,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.724844,
+        "health_after": 0.793633
+      },
+      {
+        "failure_mode_id": "conveyor.tension",
+        "checks": 2,
+        "passed": 2,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.673281,
+        "health_after": 0.754961
+      },
+      {
+        "failure_mode_id": "conveyor.emergency_stop",
+        "checks": 2,
+        "passed": 2,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.842969,
+        "health_after": 0.882227
+      },
+      {
+        "failure_mode_id": "conveyor.vfd_alarm",
+        "checks": 2,
+        "passed": 2,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.788359,
+        "health_after": 0.841269
+      }
+    ],
+    "2026-12-20": [
+      {
+        "failure_mode_id": "conveyor.belt_deviation",
+        "checks": 1,
+        "passed": 1,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.414531,
+        "health_after": 0.560898
+      },
+      {
+        "failure_mode_id": "conveyor.photoelectric_detection",
+        "checks": 1,
+        "passed": 1,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.733281,
+        "health_after": 0.799961
+      },
+      {
+        "failure_mode_id": "conveyor.motor_temperature",
+        "checks": 1,
+        "passed": 0,
+        "observed_pass_rate": 0.0,
+        "health_before": 0.518984,
+        "health_after": 0.389238
+      },
+      {
+        "failure_mode_id": "conveyor.bearing_vibration",
+        "checks": 1,
+        "passed": 0,
+        "observed_pass_rate": 0.0,
+        "health_before": 0.779395,
+        "health_after": 0.584546
+      },
+      {
+        "failure_mode_id": "conveyor.material_blockage",
+        "checks": 1,
+        "passed": 0,
+        "observed_pass_rate": 0.0,
+        "health_before": 0.793633,
+        "health_after": 0.595225
+      },
+      {
+        "failure_mode_id": "conveyor.tension",
+        "checks": 1,
+        "passed": 1,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.754961,
+        "health_after": 0.816221
+      },
+      {
+        "failure_mode_id": "conveyor.emergency_stop",
+        "checks": 1,
+        "passed": 1,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.882227,
+        "health_after": 0.91167
+      },
+      {
+        "failure_mode_id": "conveyor.vfd_alarm",
+        "checks": 1,
+        "passed": 1,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.841269,
+        "health_after": 0.880952
+      }
+    ],
+    "2026-12-21": [
+      {
+        "failure_mode_id": "conveyor.belt_deviation",
+        "checks": 1,
+        "passed": 0,
+        "observed_pass_rate": 0.0,
+        "health_before": 0.560898,
+        "health_after": 0.420674
+      },
+      {
+        "failure_mode_id": "conveyor.photoelectric_detection",
+        "checks": 1,
+        "passed": 1,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.799961,
+        "health_after": 0.849971
+      },
+      {
+        "failure_mode_id": "conveyor.motor_temperature",
+        "checks": 1,
+        "passed": 1,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.389238,
+        "health_after": 0.541929
+      },
+      {
+        "failure_mode_id": "conveyor.bearing_vibration",
+        "checks": 1,
+        "passed": 0,
+        "observed_pass_rate": 0.0,
+        "health_before": 0.584546,
+        "health_after": 0.43841
+      },
+      {
+        "failure_mode_id": "conveyor.material_blockage",
+        "checks": 1,
+        "passed": 1,
+        "observed_pass_rate": 1.0,
+        "health_before": 0.595225,
+        "health_after": 0.696419
+      },
+      {
+        "failure_mode_id": "conveyor.tension",
+        "checks": 1,
+        "passed": 0,
+        "observed_pass_rate": 0.0,
+        "health_before": 0.816221,
+        "health_after": 0.612166
+      },
+      {
+        "failure_mode_id": "conveyor.emergency_stop",
+        "checks": 1,
+        "passed": 0,
+        "observed_pass_rate": 0.0,
+        "health_before": 0.91167,
+        "health_after": 0.683752
+      },
+      {
+        "failure_mode_id": "conveyor.vfd_alarm",
+        "checks": 1,
+        "passed": 0,
+        "observed_pass_rate": 0.0,
+        "health_before": 0.880952,
+        "health_after": 0.660714
+      }
+    ]
+  },
+  "final_health": {
+    "conveyor.bearing_vibration": 0.43841,
+    "conveyor.belt_deviation": 0.420674,
+    "conveyor.emergency_stop": 0.683752,
+    "conveyor.material_blockage": 0.696419,
+    "conveyor.motor_temperature": 0.541929,
+    "conveyor.photoelectric_detection": 0.849971,
+    "conveyor.tension": 0.612166,
+    "conveyor.vfd_alarm": 0.660714
+  }
+}
