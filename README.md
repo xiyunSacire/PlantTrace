@@ -7,6 +7,7 @@
 > 产品名、Python 包、模块和命令均为 **PlantTrace** / `planttrace`。
 > 当前版本：**5 个设备组 × 3 台设备（主设备 + 2 台派生设备）= 15 个合成工作空间**，另加 **AI4I 2020 独立公开样本 1 个**；合计 **16 个工作空间、192 个任务**。
 
+> 关键功能说明（Word）：[deliverables/PlantTrace_Key_Features.docx](<deliverables/PlantTrace_Key_Features.docx>)
 > 最终复核：[deliverables/PlantTrace_Final_Review.md](<deliverables/PlantTrace_Final_Review.md>)；改名与本地模型测试：[deliverables/PlantTrace_Rename_Local_Model_Test.md](<deliverables/PlantTrace_Rename_Local_Model_Test.md>)；强模型基线：[deliverables/PlantTrace_Strong_Model_Baseline.md](<deliverables/PlantTrace_Strong_Model_Baseline.md>)；交接：[HANDOVER_PLANTTRACE.md](<HANDOVER_PLANTTRACE.md>)；领域契约：[docs/planttrace/DOMAIN.md](<docs/planttrace/DOMAIN.md>)；认证/接入：[docs/planttrace/AUTH_INGEST.md](<docs/planttrace/AUTH_INGEST.md>)；界面：[UI_PLAN.md](<UI_PLAN.md>)；许可：[DATA_LICENSES.md](<DATA_LICENSES.md>)；基线：[BASELINES.md](<BASELINES.md>)。
 
 ## 0. 评委快速导读
@@ -26,7 +27,7 @@
 
 **开源与边界**：代码 MIT；15 个合成工作空间 CC0-1.0；AI4I 2020 为 CC BY 4.0。当前定位是申请/演示阶段的可复用开源工具，不是真实生产系统：不接真实工厂数据，不做第三方生产认证，不声称已多租户/SSO 生产部署。后续可通过工厂数据接入框架和身份/部署硬化继续完善。
 
-**推荐审阅顺序**：README（本页）→ [最终复核说明](<deliverables/PlantTrace_Final_Review.md>) → [改名与本地模型测试](<deliverables/PlantTrace_Rename_Local_Model_Test.md>) → `python -m planttrace demo` / `run_demo.cmd` → [领域契约](<docs/planttrace/DOMAIN.md>)。最小可运行路径见“快速开始”。
+**推荐审阅顺序**：这份 Word 版 [关键功能说明](<deliverables/PlantTrace_Key_Features.docx>) → README（本页）→ [最终复核说明](<deliverables/PlantTrace_Final_Review.md>) → [改名与本地模型测试](<deliverables/PlantTrace_Rename_Local_Model_Test.md>) → `python -m planttrace demo` / `run_demo.cmd` → [领域契约](<docs/planttrace/DOMAIN.md>)。最小可运行路径见“快速开始”。
 
 ## 1. 当前版本
 
