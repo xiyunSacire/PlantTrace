@@ -3,8 +3,8 @@
 ## 1. 规则
 
 - 网络模型只允许 `deepseek-flash` 低思考模式（`reasoning_effort=low`）；不测试其他网络模型。真实调用仍需用户明确审批。
-- 本轮为离线交付：ReferenceAgent、校准、测试、报告均未调用网络模型。
-- 当前未执行网络模型 `llm_loop` smoke 或完整网络基线。按规则，若后续执行，只对 `deepseek-flash` low 做一个小任务 smoke，不做 192 任务全量网络基线。
+- 自动化测试、Demo、校准和报告使用 ReferenceAgent，不调用网络模型。
+- 已按用户审批执行一次网络模型单任务 smoke：`deepseek-flash` low；未执行 `llm_loop`，未做 192 任务全量网络基线。
 - 本地 Ollama 模型已获授权并用于单任务 smoke（见第 3 节）；不访问外部网络。
 
 ## 2. 最终离线结果
@@ -20,8 +20,11 @@
 | 静态报告 | **16** 份 | `exports/report/*.html` |
 | 许可 | 合成 180 份 CC0-1.0；AI4I 12 份 CC-BY-4.0 | Dataset 元数据 / provenance |
 | 本地模型 smoke | `planttrace-qwen35-2b` 0/1（score 0.6111，`validation_failed`）；ReferenceAgent 1/1 | `runs/baseline_20261222_122538/` |
+| 强模型 smoke | `deepseek-flash-low` 1/1（score 1.0，18/18，17,901 tokens）；ReferenceAgent 1/1 | `runs/baseline_20261223_004439/` |
 
 本地模型测试（`ollama-qwen35-2b` → `planttrace-qwen35-2b`，qwen3.5:2b，thinking 关闭）在 `cnc_001_weekly_health_diagnosis` 上输出合法 JSON，但计数/风险排序错误，7 项检查失败；ReferenceAgent 通过。详情与差异见 [PlantTrace_Rename_Local_Model_Test.md](<deliverables/PlantTrace_Rename_Local_Model_Test.md>)。
+
+强模型单任务测试：`deepseek-flash-low` 在同一个任务上通过 18/18，score 1.0，1 次 LLM 调用，prompt 14,225 + completion 3,676（其中 reasoning 1,707），总 17,901 tokens，约 17.16 秒。它说明任务可解且验证器有区分度；单任务结果不代表全量网络基线。详情见 [PlantTrace_Strong_Model_Baseline.md](<deliverables/PlantTrace_Strong_Model_Baseline.md>)。
 
 最终 Demo 会话完整表见 [HANDOVER_PLANTTRACE.md](<HANDOVER_PLANTTRACE.md>) 第 3 节。关键会话示例：
 

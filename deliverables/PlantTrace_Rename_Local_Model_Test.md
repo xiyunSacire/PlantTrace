@@ -78,5 +78,5 @@ python -m planttrace baseline --profiles configs\ollama_profiles.json --tasks cn
 ## 3. 后续建议
 
 - 如需更强本地效果，可再试 `gemma4:e4b`（9.6GB）；但会新增耗时，本轮未测。
-- 若需要真正的网络模型对照，仍按既有规则只允许 `deepseek-flash` low，并需用户明确审批；本轮没有调用。
+- 后续已按用户审批完成一次网络强模型对照：`deepseek-flash-low` 在 `cnc_001_weekly_health_diagnosis` 上通过（1.0，18/18，17,901 tokens）；详见 [PlantTrace_Strong_Model_Baseline.md](<PlantTrace_Strong_Model_Baseline.md>)。
 - 不把旧 `studytrace` 模型删除，避免破坏已有本地环境；新 profile 使用 `planttrace-qwen35-2b`。

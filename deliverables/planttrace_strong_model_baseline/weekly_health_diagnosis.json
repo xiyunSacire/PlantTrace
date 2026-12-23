@@ -1,0 +1,170 @@
+{
+  "task_id": "cnc_001_weekly_health_diagnosis",
+  "asset_id": "CNC-01",
+  "asset_type": "cnc",
+  "period": {
+    "start": "2026-12-15",
+    "end": "2026-12-21"
+  },
+  "total_checks": 96,
+  "total_passed": 63,
+  "overall_pass_rate": 0.6563,
+  "mode_stats": [
+    {
+      "failure_mode_id": "cnc.spindle_vibration",
+      "failure_mode_name": "主轴振动",
+      "checks": 12,
+      "passed": 5,
+      "pass_rate": 0.4167,
+      "failed_count": 7
+    },
+    {
+      "failure_mode_id": "cnc.tool_wear",
+      "failure_mode_name": "刀具磨损",
+      "checks": 12,
+      "passed": 6,
+      "pass_rate": 0.5,
+      "failed_count": 6
+    },
+    {
+      "failure_mode_id": "cnc.guideway_lubrication",
+      "failure_mode_name": "导轨润滑",
+      "checks": 12,
+      "passed": 7,
+      "pass_rate": 0.5833,
+      "failed_count": 5
+    },
+    {
+      "failure_mode_id": "cnc.servo_alarm",
+      "failure_mode_name": "伺服报警",
+      "checks": 12,
+      "passed": 8,
+      "pass_rate": 0.6667,
+      "failed_count": 4
+    },
+    {
+      "failure_mode_id": "cnc.coolant_pressure",
+      "failure_mode_name": "冷却液压力",
+      "checks": 12,
+      "passed": 9,
+      "pass_rate": 0.75,
+      "failed_count": 3
+    },
+    {
+      "failure_mode_id": "cnc.positioning_accuracy",
+      "failure_mode_name": "定位精度",
+      "checks": 12,
+      "passed": 9,
+      "pass_rate": 0.75,
+      "failed_count": 3
+    },
+    {
+      "failure_mode_id": "cnc.program_transfer",
+      "failure_mode_name": "程序传输",
+      "checks": 12,
+      "passed": 9,
+      "pass_rate": 0.75,
+      "failed_count": 3
+    },
+    {
+      "failure_mode_id": "cnc.door_interlock",
+      "failure_mode_name": "防护门联锁",
+      "checks": 12,
+      "passed": 10,
+      "pass_rate": 0.8333,
+      "failed_count": 2
+    }
+  ],
+  "high_risk_modes": [
+    {
+      "failure_mode_id": "cnc.spindle_vibration",
+      "failure_mode_name": "主轴振动",
+      "checks": 12,
+      "passed": 5,
+      "pass_rate": 0.4167,
+      "failed_count": 7,
+      "evidence_dates": [
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-19",
+        "2026-12-20",
+        "2026-12-21"
+      ],
+      "reason": "统计期内主轴振动点检 12 次仅 5 次通过（通过率 0.4167，未通过 7 次），且 12-16 至 12-21 连续 6 天出现未通过记录，为全部故障模式中通过率最低、未通过次数最多，满足 checks>=8 且 pass_rate<0.7 的高风险判定条件。"
+    },
+    {
+      "failure_mode_id": "cnc.tool_wear",
+      "failure_mode_name": "刀具磨损",
+      "checks": 12,
+      "passed": 6,
+      "pass_rate": 0.5,
+      "failed_count": 6,
+      "evidence_dates": [
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-19",
+        "2026-12-20",
+        "2026-12-21"
+      ],
+      "reason": "统计期内刀具磨损点检 12 次仅 6 次通过（通过率 0.5，未通过 6 次），未通过记录分布在 12-16、12-17 及 12-19 至 12-21，满足 checks>=8 且 pass_rate<0.7 的高风险判定条件。"
+    },
+    {
+      "failure_mode_id": "cnc.guideway_lubrication",
+      "failure_mode_name": "导轨润滑",
+      "checks": 12,
+      "passed": 7,
+      "pass_rate": 0.5833,
+      "failed_count": 5,
+      "evidence_dates": [
+        "2026-12-16",
+        "2026-12-18",
+        "2026-12-20",
+        "2026-12-21"
+      ],
+      "reason": "统计期内导轨润滑点检 12 次仅 7 次通过（通过率 0.5833，未通过 5 次），其中 12-18 出现两次连续未通过，且 12-20、12-21 连续未通过，满足 checks>=8 且 pass_rate<0.7 的高风险判定条件。"
+    },
+    {
+      "failure_mode_id": "cnc.servo_alarm",
+      "failure_mode_name": "伺服报警",
+      "checks": 12,
+      "passed": 8,
+      "pass_rate": 0.6667,
+      "failed_count": 4,
+      "evidence_dates": [
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-19"
+      ],
+      "reason": "统计期内伺服报警点检 12 次仅 8 次通过（通过率 0.6667，未通过 4 次），12-17 至 12-19 连续 3 天出现未通过记录（12-19 两次未通过），满足 checks>=8 且 pass_rate<0.7 的高风险判定条件。"
+    }
+  ],
+  "stable_modes": [
+    {
+      "failure_mode_id": "cnc.door_interlock",
+      "failure_mode_name": "防护门联锁",
+      "checks": 12,
+      "passed": 10,
+      "pass_rate": 0.8333
+    }
+  ],
+  "recommendations": [
+    {
+      "failure_mode_id": "cnc.spindle_vibration",
+      "action": "优先检查主轴轴承、动平衡及刀柄夹持状态，复核振动传感器安装与标定；在 12-16 至 12-21 连续未通过的背景下安排停机振动复测，确认后更换磨损轴承并复紧主轴连接部件。"
+    },
+    {
+      "failure_mode_id": "cnc.tool_wear",
+      "action": "核查刀具磨损补偿参数与刀具寿命管理设置，安排刀具全检并更换高磨损刀具；结合主轴振动异常同步排查振动对刀具磨损的加剧影响，缩短换刀周期并加强 12-19 至 12-21 未通过批次的首件检验。"
+    },
+    {
+      "failure_mode_id": "cnc.guideway_lubrication",
+      "action": "检查导轨润滑泵供油压力、油量与润滑油路是否堵塞，确认润滑周期与油品是否合规；针对 12-18、12-20、12-21 未通过记录补做润滑并复测，必要时清洗油路或更换润滑泵部件。"
+    },
+    {
+      "failure_mode_id": "cnc.servo_alarm",
+      "action": "读取伺服驱动器报警代码与参数记录，检查伺服电机、编码器线缆及动力线连接状态；结合冷却液压力波动排查伺服系统散热与负载异常，重点复查 12-17 至 12-19 的报警根因并做驱动参数复核。"
+    }
+  ],
+  "summary": "2026-12-15 至 2026-12-21 期间 CNC-01 共执行 96 次点检，通过 63 次，整体通过率 0.6563。按故障模式统计，主轴振动（0.4167）、刀具磨损（0.5）、导轨润滑（0.5833）、伺服报警（0.6667）满足 checks>=8 且 pass_rate<0.7，判定为高风险；防护门联锁通过率 0.8333，判定为稳定模式；冷却液压力、定位精度、程序传输通过率均为 0.75，未达高风险也未达稳定判定阈值。建议优先处理主轴振动与刀具磨损问题，并同步排查导轨润滑与伺服报警的根因。"
+}

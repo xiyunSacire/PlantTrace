@@ -1,0 +1,147 @@
+{
+  "session": "baseline_20261223_004439",
+  "generated_at": "2026-12-23T00:44:57+00:00",
+  "runs_dir": "F:\\Work Folder\\PlantTrace\\runs\\baseline_20261223_004439",
+  "export_dir": "F:\\Work Folder\\PlantTrace\\exports\\baselines\\baseline_20261223_004439",
+  "tasks_total": 1,
+  "profiles": [
+    {
+      "name": "reference",
+      "model": "ReferenceAgent",
+      "provider": "rule",
+      "kind": "rule",
+      "note": "离线规则基线（对照）",
+      "tasks_total": 1,
+      "passed": 1,
+      "failed": 0,
+      "pass_rate": 1.0,
+      "failure_counts": {
+        "passed": 1
+      },
+      "llm_calls": 0,
+      "tokens": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "reasoning_tokens": 0,
+        "total_tokens": 0
+      },
+      "avg_duration_sec": 0.29,
+      "max_duration_sec": 0.29
+    },
+    {
+      "name": "deepseek-flash-low",
+      "model": "deepseek-flash",
+      "provider": "deepseek",
+      "kind": "lite",
+      "note": "唯一网络基线：DeepSeek flash 低思考模式（reasoning_effort=low）；真实场景只使用这一个模型",
+      "tasks_total": 1,
+      "passed": 1,
+      "failed": 0,
+      "pass_rate": 1.0,
+      "failure_counts": {
+        "passed": 1
+      },
+      "llm_calls": 1,
+      "tokens": {
+        "prompt_tokens": 14225,
+        "completion_tokens": 3676,
+        "reasoning_tokens": 1707,
+        "total_tokens": 17901
+      },
+      "avg_duration_sec": 17.16,
+      "max_duration_sec": 17.16
+    }
+  ],
+  "tasks": [
+    {
+      "task_id": "cnc_001_weekly_health_diagnosis",
+      "task_type": "weekly_health_diagnosis",
+      "title": "周度设备健康诊断",
+      "results": {
+        "reference": {
+          "passed": true,
+          "score": 1.0,
+          "failure_category": "passed",
+          "failure_subcategory": "",
+          "duration_sec": 0.29
+        },
+        "deepseek-flash-low": {
+          "passed": true,
+          "score": 1.0,
+          "failure_category": "passed",
+          "failure_subcategory": "",
+          "duration_sec": 17.16
+        }
+      }
+    }
+  ],
+  "records": [
+    {
+      "task_id": "cnc_001_weekly_health_diagnosis",
+      "task_type": "weekly_health_diagnosis",
+      "title": "周度设备健康诊断",
+      "profile": "reference",
+      "model": "ReferenceAgent",
+      "provider": "rule",
+      "passed": true,
+      "score": 1.0,
+      "checks_passed": 18,
+      "checks_total": 18,
+      "duration_sec": 0.29,
+      "failure": {
+        "category": "passed",
+        "subcategory": "",
+        "detail": ""
+      },
+      "usage": {
+        "llm_calls": 0,
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "reasoning_tokens": 0,
+        "total_tokens": 0
+      },
+      "run_key": "reference/cnc_001_weekly_health_diagnosis"
+    },
+    {
+      "task_id": "cnc_001_weekly_health_diagnosis",
+      "task_type": "weekly_health_diagnosis",
+      "title": "周度设备健康诊断",
+      "profile": "deepseek-flash-low",
+      "model": "deepseek-flash",
+      "provider": "deepseek",
+      "passed": true,
+      "score": 1.0,
+      "checks_passed": 18,
+      "checks_total": 18,
+      "duration_sec": 17.16,
+      "failure": {
+        "category": "passed",
+        "subcategory": "",
+        "detail": ""
+      },
+      "usage": {
+        "llm_calls": 1,
+        "prompt_tokens": 14225,
+        "completion_tokens": 3676,
+        "reasoning_tokens": 1707,
+        "total_tokens": 17901
+      },
+      "run_key": "deepseek-flash-low/cnc_001_weekly_health_diagnosis"
+    }
+  ],
+  "classification_labels": {
+    "passed": "通过",
+    "material_missing": "材料缺失",
+    "environment_error": "环境或评分故障",
+    "agent_execution_error": "Agent 执行错误",
+    "validation_failed": "Agent 输出未通过验证"
+  },
+  "totals": {
+    "runs": 2,
+    "passed": 2,
+    "failed": 0,
+    "by_category": {
+      "passed": 2
+    }
+  }
+}

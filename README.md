@@ -7,7 +7,7 @@
 > 产品名、Python 包、模块和命令均为 **PlantTrace** / `planttrace`。
 > 当前版本：**5 个设备组 × 3 台设备（主设备 + 2 台派生设备）= 15 个合成工作空间**，另加 **AI4I 2020 独立公开样本 1 个**；合计 **16 个工作空间、192 个任务**。
 
-> 最终复核：[deliverables/PlantTrace_Final_Review.md](<deliverables/PlantTrace_Final_Review.md>)；改名与本地模型测试：[deliverables/PlantTrace_Rename_Local_Model_Test.md](<deliverables/PlantTrace_Rename_Local_Model_Test.md>)；交接：[HANDOVER_PLANTTRACE.md](<HANDOVER_PLANTTRACE.md>)；领域契约：[docs/planttrace/DOMAIN.md](<docs/planttrace/DOMAIN.md>)；认证/接入：[docs/planttrace/AUTH_INGEST.md](<docs/planttrace/AUTH_INGEST.md>)；界面：[UI_PLAN.md](<UI_PLAN.md>)；许可：[DATA_LICENSES.md](<DATA_LICENSES.md>)；基线：[BASELINES.md](<BASELINES.md>)。
+> 最终复核：[deliverables/PlantTrace_Final_Review.md](<deliverables/PlantTrace_Final_Review.md>)；改名与本地模型测试：[deliverables/PlantTrace_Rename_Local_Model_Test.md](<deliverables/PlantTrace_Rename_Local_Model_Test.md>)；强模型基线：[deliverables/PlantTrace_Strong_Model_Baseline.md](<deliverables/PlantTrace_Strong_Model_Baseline.md>)；交接：[HANDOVER_PLANTTRACE.md](<HANDOVER_PLANTTRACE.md>)；领域契约：[docs/planttrace/DOMAIN.md](<docs/planttrace/DOMAIN.md>)；认证/接入：[docs/planttrace/AUTH_INGEST.md](<docs/planttrace/AUTH_INGEST.md>)；界面：[UI_PLAN.md](<UI_PLAN.md>)；许可：[DATA_LICENSES.md](<DATA_LICENSES.md>)；基线：[BASELINES.md](<BASELINES.md>)。
 
 ## 0. 评委快速导读
 
@@ -22,7 +22,7 @@
 - 29 项离线测试；ReferenceAgent 192/192 通过；四类校准 768 个案例全部符合预期；
 - 全部核心代码只用 Python 标准库，数据生成器确定性可重建。
 
-**可验证性证据**：本地小模型 `planttrace-qwen35-2b` 在 1 个代表任务上输出格式完整但精确统计/排序错误（score 0.6111，7 项检查失败），ReferenceAgent 通过（1.0）。这说明任务并非只考“写得像”，验证器能识别计算错误；也说明当前小参数模型还不足以可靠完成长程精确推理任务。测试没有调用网络模型。
+**可验证性证据**：在 `cnc_001_weekly_health_diagnosis` 上，ReferenceAgent 通过（1.0）；本地小模型 `planttrace-qwen35-2b` 输出格式完整但精确统计/排序错误（score 0.6111，7 项检查失败）；按规则的强模型 `deepseek-flash-low` 通过（1.0，18/18，1 次调用，17,901 tokens）。这说明任务可解、验证器能拒绝“写得像但算错”的输出，也说明 2B 本地模型还不足以可靠完成长程精确推理任务。自动化测试和 Demo 不调用网络模型；强模型仅做此一次单任务 smoke。
 
 **开源与边界**：代码 MIT；15 个合成工作空间 CC0-1.0；AI4I 2020 为 CC BY 4.0。当前定位是申请/演示阶段的可复用开源工具，不是真实生产系统：不接真实工厂数据，不做第三方生产认证，不声称已多租户/SSO 生产部署。后续可通过工厂数据接入框架和身份/部署硬化继续完善。
 
@@ -42,7 +42,7 @@
 - **多用户**：本地 SQLite 账户、`viewer` / `engineer` / `admin` 角色、登录会话、用户管理 CLI/API、审计日志；Web UI 登录界面和只读账户限制。
 - **工厂数据接入**：CSV/JSONL 接入接口（CLI `ingest` + `POST /api/ingest`），标准 logs/maintenance 字段与校验；不包含真实工厂连接器。
 - **数值已冻结**：`min_checks_for_risk=8`、risk 0.70、stable 0.80、health 0.75、update 0.25、window 14、7 天/30 分钟/coverage 2、目标 80%/85%/focus 3、审核节点 2027-01-15、`passed = score >= 60% × max_score`。
-- **离线优先**：Demo、测试、校准均使用 ReferenceAgent，不调用网络模型。网络模型规则仍为只允许 `deepseek-flash` low；本轮未调用真实网络模型。
+- **离线优先**：Demo、测试、校准均使用 ReferenceAgent，不调用网络模型。网络模型规则为只允许 `deepseek-flash` low；已按用户审批完成一次单任务强模型 smoke（不是全量基线）。
 
 ## 2. 快速开始
 
@@ -167,6 +167,6 @@ runs/ exports/                     # 生成物（gitignore）
 - 15 个合成工作空间：CC0-1.0；全部由标准库确定性生成，无真实企业/员工/生产数据。
 - AI4I 2020：CC BY 4.0，引用 DOI 10.24432/C5HS5C；原始 CSV 与 `raw/SOURCE.md` 一并保留。AI4I 本身是合成工业基准数据；故障事件增强样本不代表真实发生率。
 - 未接入真实工厂数据/接口，未做第三方生产认证、SSO、企业目录、多租户或正式渗透测试；本地多用户/权限/审计只是可交付框架，不宣传为已认证。
-- 未调用网络模型；网络模型规则仅 `deepseek-flash` low，需用户明确审批。
+- 自动化测试与 Demo 不调用网络模型；已按用户审批执行一次 `deepseek-flash` low 单任务基线（17,901 tokens），未做 192 任务全量网络基线，也未调用其他网络模型。
 - 已推送到公开仓库 `xiyunSacire/PlantTrace`；公开仓库为当前干净快照，完整开发历史和旧私有 `StudyTrace` 仓库另行保留。
 - 历史五组复核：[deliverables/PlantTrace_FiveGroup_Review.md](<deliverables/PlantTrace_FiveGroup_Review.md>)；历史 CNC 试点复核：[deliverables/PlantTrace_CNC_Pilot_Review.md](<deliverables/PlantTrace_CNC_Pilot_Review.md>)；历史材料保留在仓库。

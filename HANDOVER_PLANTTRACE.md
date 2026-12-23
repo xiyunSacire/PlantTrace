@@ -22,7 +22,7 @@
 
 - 真实工厂数据未提供，**未编造/接入**；AI4I 是公开基准故障事件样本，不是真实工厂数据。
 - 未宣称第三方生产认证；本地多用户/权限/审计是本地可交付框架。
-- 未调用真实网络模型；网络模型规则仍为只允许 `deepseek-flash` low，需明确审批。
+- 已按用户审批执行一次 `deepseek-flash` low 单任务强模型基线（1/1，score 1.0，17,901 tokens）；未调用其他网络模型，未做全量网络基线。
 - 已推送至公开仓库 `xiyunSacire/PlantTrace` 的 `main`（干净快照，不含旧教育版历史/tag）；完整本地历史与旧私有 `StudyTrace` 仓库另行保留。
 - 按“临时产物保留”要求：历史 runs/exports/中间材料归档，不自动清理。
 
@@ -34,6 +34,7 @@
 - 校准：**16 × 12 × 4 = 768 个案例符合预期**。
 - 自动测试：**29/29 通过**（241.328 秒；离线；含认证 HTTP/RBAC、CSV/JSONL 接入、180+12 任务验收）。
 - 本地模型 smoke：`planttrace-qwen35-2b` 在 `cnc_001_weekly_health_diagnosis` 上 **0/1 未通过**（score 0.6111，`validation_failed`，7 项检查失败；prompt 15,973 / completion 1,998 tokens）；ReferenceAgent 1/1 通过。详情见 [PlantTrace_Rename_Local_Model_Test.md](<deliverables/PlantTrace_Rename_Local_Model_Test.md>)。
+- 强模型 smoke：`deepseek-flash-low` 在同一任务上 **1/1 通过**（score 1.0，18/18，1 次调用，17,901 tokens，其中 prompt 14,225 / completion 3,676）；未做全量网络基线。详情见 [PlantTrace_Strong_Model_Baseline.md](<deliverables/PlantTrace_Strong_Model_Baseline.md>)。
 - 最终导出：**192 Dataset、192 Bench、16 校准报告、16 静态报告**（192/192/16/16）。
 - 许可：180 份合成 Dataset/派生数据为 CC0-1.0；12 份 AI4I Dataset 为 CC-BY-4.0；代码 MIT。
 - 数值：冻结为第 5 节所列值；`passed = score >= 0.6 × max_score`。
@@ -126,5 +127,5 @@ AI4I 使用相同阈值/通过线；其 5 个模式来自 TWF/HDF/PWF/OSF/RNF。
 - 用户界面暂未提供用户管理、审计、工厂接入专用页面；目前通过 CLI/HTTP 管理。
 - 派生/公开设备受保护，不可通过 UI 删除；主设备模板仍可克隆新设备。
 - 阈值/质量目标冻结；如需调整，需重新生成全部 15+1 工作空间、运行、校准、导出、报告和测试。
-- 真实网络 smoke 未执行；若后续执行，只允许 `deepseek-flash` low 的一个小任务，不做全量网络基线。
+- 已完成一次 `deepseek-flash` low 单任务网络 smoke；未做全量网络基线，后续若扩展仍只用该模型做小任务。
 - 历史教育/旧公开数据资产保留在 tag 与仓库外归档，不进入当前主版本。

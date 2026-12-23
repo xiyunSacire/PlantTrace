@@ -7,7 +7,7 @@
 > 历史：CNC 试点 `55ed184`；五组首版 `703b8de`；五组复核包 `fbc2fa0`；教育快照 `studytrace-education-snapshot`（`8d41610`）。这些 hash/tag 属于本地完整历史/旧私有仓库；公开仓库为干净快照。
 > 最终复核附件提交见本轮最新 HEAD/交付回复。
 > 本地项目已完整改名为 PlantTrace（目录/包/CLI）；本地 Ollama qwen35-2b 单任务测试见 [PlantTrace_Rename_Local_Model_Test.md](<PlantTrace_Rename_Local_Model_Test.md>)。
-> 未调用真实网络模型；未接入真实工厂数据；未宣称第三方生产认证。
+> 已按审批执行一次 `deepseek-flash` low 单任务强模型基线（通过，未做全量网络基线）；未接入真实工厂数据；未宣称第三方生产认证。
 
 ## 1. 验收结论
 
@@ -22,6 +22,7 @@
 9. **改名**：项目目录/包/命令行已改为 `PlantTrace` / `planttrace`；全部运行时 `student→asset` 也已完成。保留 registry `classes` 键、本地完整历史和旧私有仓库；公开仓库为干净快照。
 10. **多用户/接入**：本地账户、角色、会话、审计、工厂 CSV/JSONL 接入框架完成并通过测试；浏览器验证管理员登录和只读账户限制。
 11. **本地模型 smoke**：`planttrace-qwen35-2b` 在 `cnc_001_weekly_health_diagnosis` 上未通过验证（score 0.6111，`validation_failed`）；ReferenceAgent 通过（1.0）。详见 [本地模型测试记录](<PlantTrace_Rename_Local_Model_Test.md>)。
+12. **强模型 smoke**：`deepseek-flash-low` 在同一任务上通过（score 1.0，18/18 检查，1 次调用，17,901 tokens）；未做全量网络基线。详见 [强模型单任务基线](<PlantTrace_Strong_Model_Baseline.md>)。
 
 ## 2. 最终 Demo 会话
 
@@ -111,8 +112,9 @@
 
 ## 6. 测试与运行摘要
 
-- 29 项测试通过，耗时 241.328 秒；无网络模型调用。
+- 29 项测试通过，耗时 241.328 秒；自动化测试/Demo 无网络模型调用。
 - 本地模型测试：`ollama-qwen35-2b` → `planttrace-qwen35-2b` 单任务未通过验证（score 0.6111，7 个检查失败；prompt 15,973 / completion 1,998 tokens）；ReferenceAgent 通过（1.0）。会话 `runs/baseline_20261222_122538/`，报告 `exports/baselines/baseline_20261222_122538/baseline.md`。
+- 强模型 smoke：`deepseek-flash-low` 同任务通过（score 1.0，18/18，1 次调用，17,901 tokens）；未做全量网络基线。会话 `runs/baseline_20261223_004439/`，详情见 [PlantTrace_Strong_Model_Baseline.md](<PlantTrace_Strong_Model_Baseline.md>)。
 - 最终批量运行：`run_demo.cmd`、`run_calibrate.cmd`、`run_report.cmd` 全部成功，生成 192/192/16/16 产物。
 - 最终文件检查：AI4I 12 份 Dataset 为 CC-BY-4.0，其余 180 份为 CC0-1.0；静态报告无教育字段/旧字段。
 - UI 服务在截图验证后停止；静态报告和产物保留。
@@ -129,7 +131,7 @@
 - **没有真实工厂数据**：工厂接入是标准 CSV/JSONL 框架；真实数据、PLC/SCADA/MES 连接器和授权映射未做。AI4I 是公开基准，不是真实工厂数据。
 - **没有第三方生产认证**：本地账户/权限/会话/审计不等同于认证。未做 SSO/OIDC、企业目录、MFA、多租户、静态库加密、审计轮转/SIEM、渗透测试或正式安全审查。
 - 用户管理、审计、工厂接入暂无专用 UI 页面；CLI 与 HTTP API 可用。
-- 没有调用真实网络模型；没有网络基线。仅 `deepseek-flash` low 的 smoke 仍需用户明确批准。
+- 已按用户审批执行一次 `deepseek-flash` low 单任务强模型 smoke（通过，17,901 tokens）；未做 192 任务全量网络基线，也未调用其他网络模型。自动化测试/Demo 仍为离线。
 - AI4I 是故障事件增强样本，不代表原始数据集或真实工厂故障流行率；不能用于真实生产决策。
 - 当前只有 AI4I 一个公开工业数据源；没有其他公开工业数据。
 - 旧失败案例复核数据未在 PlantTrace 重建；当前无 PlantTrace 失败案例复核数据。
@@ -139,5 +141,5 @@
 
 1. 用户复核实名文件、AI4I 许可/样本和本地认证配置方式；登录前先创建管理员。
 2. 若继续：提供真实工厂数据/接口与授权，明确身份/认证需求；选择是否补充用户管理/审计/接入 UI。
-3. 若明确批准网络 smoke，仅用 `deepseek-flash` low 做一个小任务；不做 192 任务全量网络基线。
+3. 网络 smoke 已完成一次（`deepseek-flash` low）；后续若扩展仍只用该模型做小任务，不做 192 任务全量网络基线。
 4. 如需其他公开工业数据，先核对许可和字段映射再另建独立工作空间。

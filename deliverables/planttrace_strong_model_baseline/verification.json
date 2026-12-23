@@ -1,0 +1,99 @@
+{
+  "task_id": "cnc_001_weekly_health_diagnosis",
+  "run_id": "cnc_001_weekly_health_diagnosis",
+  "verified_at": "2026-12-23T00:44:57+00:00",
+  "passed": true,
+  "score": 1.0,
+  "checks": [
+    {
+      "name": "run_meta exists",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "workspace exists",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "trajectory exists with steps",
+      "passed": true,
+      "detail": "steps=11"
+    },
+    {
+      "name": "input files unchanged",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "hidden reference exists",
+      "passed": true,
+      "detail": "F:\\Work Folder\\PlantTrace\\reference\\cnc_001_weekly_health_diagnosis_expected.json"
+    },
+    {
+      "name": "weekly output exists",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "task_id matches",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "asset_id matches",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "asset_type matches",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "period matches",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "total_checks",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "total_passed",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "overall_pass_rate",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "mode_stats match",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "high_risk_modes match expected order",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "stable_modes match expected order",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "recommendations cover high_risk skills",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "summary non-empty",
+      "passed": true,
+      "detail": ""
+    }
+  ]
+}
